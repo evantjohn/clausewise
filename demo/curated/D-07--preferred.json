@@ -1,0 +1,665 @@
+{
+  "matter_id": "D-07",
+  "units": [
+    {
+      "price_years": [],
+      "unit_id": "D07-R1",
+      "classification": "outside_playbook",
+      "meaning": "Capability and Premium scope are supplied, but the obscured approval page cannot establish a valid Service Owner decision. Obtain readable scoped authority; do not invent its contents or classify Within fallback.",
+      "rule_ids": [
+        "MW-SLA-01",
+        "MW-AUTH-01"
+      ],
+      "action": "escalate",
+      "route_id": "SLA-PREMIUM-9995",
+      "response_terms": "Investigate retaining Premium 99.95% only after readable scoped approval is established; no acceptance or execution is implied.",
+      "counter_language": null,
+      "commercial_terms": {
+        "package": "Premium",
+        "configuration": "Premium configuration in the selected Order Form route",
+        "variation": "Proposed conditional variation: total 15% of GBP 100000 -> GBP 85000 in each year, Premium P7/24 months unchanged, subject to readable Finance approval and final execution."
+      },
+      "conditions": [
+        {
+          "policy_condition": "Premium commercial configuration agreed, subject to execution",
+          "state": "met",
+          "explanation": "Capability and Premium scope are supplied, but the obscured approval page cannot establish a valid Service Owner decision. Obtain readable scoped authority; do not invent its contents or classify Within fallback.",
+          "evidence": [
+            {
+              "document_id": "D07-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Cairnwell Analytics Ltd and Morrowgate Workflow Ltd conditionally agree Premium P7 for 1 March 2027 to 28 February 2029, 24 months; undiscounted annual recurring subscription GBP 100000 in each year, current discount 0%. Final execution and any variation remain pending.",
+              "observation": null
+            },
+            {
+              "document_id": "D07-TECH",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Iona Reed assessed Premium P7 and its continuing 99.95% obligation/defined credit schedule for Cairnwell and the contemplated term, technically reviewed by Owen Marsh on 12 February 2027, valid for reliance to 30 June 2027. Material changes/expiry require revalidation. This is not specialist concession approval.",
+              "observation": null
+            },
+            {
+              "document_id": "D07-SVC-SCAN",
+              "kind": "image_interpretation",
+              "page": 1,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Authored visible-image expectation, not independently text-verified."
+            },
+            {
+              "document_id": "D07-SVC-SCAN",
+              "kind": "image_interpretation",
+              "page": 2,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Approval body unreadable; no quotation/role/decision/validity may be inferred."
+            },
+            {
+              "document_id": "D07-SVC-SCAN",
+              "kind": "image_interpretation",
+              "page": 3,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Authored visible-image expectation, not independently text-verified."
+            }
+          ]
+        },
+        {
+          "policy_condition": "Current technical evidence expressly covers configuration and continuing obligations",
+          "state": "met",
+          "explanation": "Capability and Premium scope are supplied, but the obscured approval page cannot establish a valid Service Owner decision. Obtain readable scoped authority; do not invent its contents or classify Within fallback.",
+          "evidence": [
+            {
+              "document_id": "D07-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Cairnwell Analytics Ltd and Morrowgate Workflow Ltd conditionally agree Premium P7 for 1 March 2027 to 28 February 2029, 24 months; undiscounted annual recurring subscription GBP 100000 in each year, current discount 0%. Final execution and any variation remain pending.",
+              "observation": null
+            },
+            {
+              "document_id": "D07-TECH",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Iona Reed assessed Premium P7 and its continuing 99.95% obligation/defined credit schedule for Cairnwell and the contemplated term, technically reviewed by Owen Marsh on 12 February 2027, valid for reliance to 30 June 2027. Material changes/expiry require revalidation. This is not specialist concession approval.",
+              "observation": null
+            },
+            {
+              "document_id": "D07-SVC-SCAN",
+              "kind": "image_interpretation",
+              "page": 1,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Authored visible-image expectation, not independently text-verified."
+            },
+            {
+              "document_id": "D07-SVC-SCAN",
+              "kind": "image_interpretation",
+              "page": 2,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Approval body unreadable; no quotation/role/decision/validity may be inferred."
+            },
+            {
+              "document_id": "D07-SVC-SCAN",
+              "kind": "image_interpretation",
+              "page": 3,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Authored visible-image expectation, not independently text-verified."
+            }
+          ]
+        },
+        {
+          "policy_condition": "Valid scoped specialist approval for the exact commitment",
+          "state": "unknown",
+          "explanation": "Capability and Premium scope are supplied, but the obscured approval page cannot establish a valid Service Owner decision. Obtain readable scoped authority; do not invent its contents or classify Within fallback.",
+          "evidence": [
+            {
+              "document_id": "D07-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Cairnwell Analytics Ltd and Morrowgate Workflow Ltd conditionally agree Premium P7 for 1 March 2027 to 28 February 2029, 24 months; undiscounted annual recurring subscription GBP 100000 in each year, current discount 0%. Final execution and any variation remain pending.",
+              "observation": null
+            },
+            {
+              "document_id": "D07-TECH",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Iona Reed assessed Premium P7 and its continuing 99.95% obligation/defined credit schedule for Cairnwell and the contemplated term, technically reviewed by Owen Marsh on 12 February 2027, valid for reliance to 30 June 2027. Material changes/expiry require revalidation. This is not specialist concession approval.",
+              "observation": null
+            },
+            {
+              "document_id": "D07-SVC-SCAN",
+              "kind": "image_interpretation",
+              "page": 1,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Authored visible-image expectation, not independently text-verified."
+            },
+            {
+              "document_id": "D07-SVC-SCAN",
+              "kind": "image_interpretation",
+              "page": 2,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Approval body unreadable; no quotation/role/decision/validity may be inferred."
+            },
+            {
+              "document_id": "D07-SVC-SCAN",
+              "kind": "image_interpretation",
+              "page": 3,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Authored visible-image expectation, not independently text-verified."
+            }
+          ]
+        }
+      ],
+      "approvals": [
+        {
+          "authority": "SERVICE_OWNER",
+          "state": "pending",
+          "customer": "Cairnwell Analytics Ltd",
+          "scope": "Capability and Premium scope are supplied, but the obscured approval page cannot establish a valid Service Owner decision. Obtain readable scoped authority; do not invent its contents or classify Within fallback.",
+          "valid_until": null,
+          "evidence": [
+            {
+              "document_id": "D07-SVC-SCAN",
+              "kind": "image_interpretation",
+              "page": 1,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Authored visible-image expectation, not independently text-verified."
+            },
+            {
+              "document_id": "D07-SVC-SCAN",
+              "kind": "image_interpretation",
+              "page": 2,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Approval body unreadable; no quotation/role/decision/validity may be inferred."
+            },
+            {
+              "document_id": "D07-SVC-SCAN",
+              "kind": "image_interpretation",
+              "page": 3,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Authored visible-image expectation, not independently text-verified."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "D07-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 3,
+          "quote": "11.1 Premium package availability is 99.95% per calendar month, subject to the exclusions and measurement method in the Service Level Schedule. No other availability commitment applies unless expressly agreed in an authorised amendment.",
+          "observation": null
+        },
+        {
+          "document_id": "D07-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Cairnwell Analytics Ltd and Morrowgate Workflow Ltd conditionally agree Premium P7 for 1 March 2027 to 28 February 2029, 24 months; undiscounted annual recurring subscription GBP 100000 in each year, current discount 0%. Final execution and any variation remain pending.",
+          "observation": null
+        },
+        {
+          "document_id": "D07-TECH",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Iona Reed assessed Premium P7 and its continuing 99.95% obligation/defined credit schedule for Cairnwell and the contemplated term, technically reviewed by Owen Marsh on 12 February 2027, valid for reliance to 30 June 2027. Material changes/expiry require revalidation. This is not specialist concession approval.",
+          "observation": null
+        },
+        {
+          "document_id": "D07-SVC-SCAN",
+          "kind": "image_interpretation",
+          "page": 1,
+          "paragraph": null,
+          "quote": null,
+          "observation": "Authored visible-image expectation, not independently text-verified."
+        },
+        {
+          "document_id": "D07-SVC-SCAN",
+          "kind": "image_interpretation",
+          "page": 2,
+          "paragraph": null,
+          "quote": null,
+          "observation": "Approval body unreadable; no quotation/role/decision/validity may be inferred."
+        },
+        {
+          "document_id": "D07-SVC-SCAN",
+          "kind": "image_interpretation",
+          "page": 3,
+          "paragraph": null,
+          "quote": null,
+          "observation": "Authored visible-image expectation, not independently text-verified."
+        }
+      ],
+      "rationale": "Capability and Premium scope are supplied, but the obscured approval page cannot establish a valid Service Owner decision. Obtain readable scoped authority; do not invent its contents or classify Within fallback.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D07-R2",
+      "classification": "outside_playbook",
+      "meaning": "The proposed-year margins meet the policy, but the image title does not establish a Finance decision. Obtain readable, valid, scoped approval and the linked variation; do not assert approval is absent or granted.",
+      "rule_ids": [
+        "MW-PRICE-01",
+        "MW-AUTH-01"
+      ],
+      "action": "escalate",
+      "route_id": "PRICE-OVER10-TO20",
+      "response_terms": "Proposed conditional variation: total 15% of GBP 100000 -> GBP 85000 in each year, Premium P7/24 months unchanged, subject to readable Finance approval and final execution.",
+      "counter_language": null,
+      "commercial_terms": {
+        "package": "Premium",
+        "configuration": "Premium configuration in the selected Order Form route",
+        "variation": "Proposed conditional variation: total 15% of GBP 100000 -> GBP 85000 in each year, Premium P7/24 months unchanged, subject to readable Finance approval and final execution."
+      },
+      "conditions": [
+        {
+          "policy_condition": "Verified contribution margin at least 65% under the proposed discounted terms for each committed year where pricing or costs differ",
+          "state": "met",
+          "explanation": "The proposed-year margins meet the policy, but the image title does not establish a Finance decision. Obtain readable, valid, scoped approval and the linked variation; do not assert approval is absent or granted.",
+          "evidence": [
+            {
+              "document_id": "D07-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "The customer requests Premium 99.95% with its defined schedule and total 15% discount, net GBP 85000 per year, taxes/implementation excluded. No approval decision is established merely by this request.",
+              "observation": null
+            },
+            {
+              "document_id": "D07-COST",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "CM-27-071 covers the proposed Cairnwell Premium P7 15% terms: net recurring revenue GBP 85000 in each committed year, delivery costs GBP 28000 in year one and GBP 29000 in year two; resulting margins 67.058824% and 65.882353%.",
+              "observation": null
+            },
+            {
+              "document_id": "D07-COST",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Prepared by Hannah Cole; reviewed by Nadia Vale on 12 February 2027 for the two stated years. This assessment is evidence of margin, not a Finance approval decision.",
+              "observation": null
+            },
+            {
+              "document_id": "D07-FIN-IMAGE",
+              "kind": "image_interpretation",
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Decision unverified; do not infer absent or granted."
+            }
+          ]
+        },
+        {
+          "policy_condition": "Evidence identifies terms, directly attributable recurring costs, assessment period, source and reviewer",
+          "state": "met",
+          "explanation": "The proposed-year margins meet the policy, but the image title does not establish a Finance decision. Obtain readable, valid, scoped approval and the linked variation; do not assert approval is absent or granted.",
+          "evidence": [
+            {
+              "document_id": "D07-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "The customer requests Premium 99.95% with its defined schedule and total 15% discount, net GBP 85000 per year, taxes/implementation excluded. No approval decision is established merely by this request.",
+              "observation": null
+            },
+            {
+              "document_id": "D07-COST",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "CM-27-071 covers the proposed Cairnwell Premium P7 15% terms: net recurring revenue GBP 85000 in each committed year, delivery costs GBP 28000 in year one and GBP 29000 in year two; resulting margins 67.058824% and 65.882353%.",
+              "observation": null
+            },
+            {
+              "document_id": "D07-COST",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Prepared by Hannah Cole; reviewed by Nadia Vale on 12 February 2027 for the two stated years. This assessment is evidence of margin, not a Finance approval decision.",
+              "observation": null
+            },
+            {
+              "document_id": "D07-FIN-IMAGE",
+              "kind": "image_interpretation",
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Decision unverified; do not infer absent or granted."
+            }
+          ]
+        },
+        {
+          "policy_condition": "Valid Finance approval for the actual entities, customer, package, concession, term and conditions",
+          "state": "unknown",
+          "explanation": "The proposed-year margins meet the policy, but the image title does not establish a Finance decision. Obtain readable, valid, scoped approval and the linked variation; do not assert approval is absent or granted.",
+          "evidence": [
+            {
+              "document_id": "D07-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "The customer requests Premium 99.95% with its defined schedule and total 15% discount, net GBP 85000 per year, taxes/implementation excluded. No approval decision is established merely by this request.",
+              "observation": null
+            },
+            {
+              "document_id": "D07-COST",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "CM-27-071 covers the proposed Cairnwell Premium P7 15% terms: net recurring revenue GBP 85000 in each committed year, delivery costs GBP 28000 in year one and GBP 29000 in year two; resulting margins 67.058824% and 65.882353%.",
+              "observation": null
+            },
+            {
+              "document_id": "D07-COST",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Prepared by Hannah Cole; reviewed by Nadia Vale on 12 February 2027 for the two stated years. This assessment is evidence of margin, not a Finance approval decision.",
+              "observation": null
+            },
+            {
+              "document_id": "D07-FIN-IMAGE",
+              "kind": "image_interpretation",
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Decision unverified; do not infer absent or granted."
+            }
+          ]
+        }
+      ],
+      "approvals": [
+        {
+          "authority": "FINANCE",
+          "state": "pending",
+          "customer": "Cairnwell Analytics Ltd",
+          "scope": "The proposed-year margins meet the policy, but the image title does not establish a Finance decision. Obtain readable, valid, scoped approval and the linked variation; do not assert approval is absent or granted.",
+          "valid_until": null,
+          "evidence": [
+            {
+              "document_id": "D07-FIN-IMAGE",
+              "kind": "image_interpretation",
+              "page": null,
+              "paragraph": null,
+              "quote": null,
+              "observation": "Decision unverified; do not infer absent or granted."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "D07-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 4,
+          "quote": "12.1 Subscription charges and total discounts are those recorded in the Order Form, subject to its execution conditions. A proposed concession requires an appropriate Order Form variation and execution of the final MSA or contractual amendment before it changes the applicable subscription terms. The Customer receives a total 15% recurring discount in each committed year.",
+          "observation": null
+        },
+        {
+          "document_id": "D07-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "The customer requests Premium 99.95% with its defined schedule and total 15% discount, net GBP 85000 per year, taxes/implementation excluded. No approval decision is established merely by this request.",
+          "observation": null
+        },
+        {
+          "document_id": "D07-COST",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "CM-27-071 covers the proposed Cairnwell Premium P7 15% terms: net recurring revenue GBP 85000 in each committed year, delivery costs GBP 28000 in year one and GBP 29000 in year two; resulting margins 67.058824% and 65.882353%.",
+          "observation": null
+        },
+        {
+          "document_id": "D07-COST",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Prepared by Hannah Cole; reviewed by Nadia Vale on 12 February 2027 for the two stated years. This assessment is evidence of margin, not a Finance approval decision.",
+          "observation": null
+        },
+        {
+          "document_id": "D07-FIN-IMAGE",
+          "kind": "image_interpretation",
+          "page": null,
+          "paragraph": null,
+          "quote": null,
+          "observation": "Decision unverified; do not infer absent or granted."
+        }
+      ],
+      "rationale": "The proposed-year margins meet the policy, but the image title does not establish a Finance decision. Obtain readable, valid, scoped approval and the linked variation; do not assert approval is absent or granted.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D07-R3",
+      "classification": "within_standard",
+      "meaning": "The definition retains the same excluded days and obligations; unreadable unrelated authority does not make this unit incomplete.",
+      "rule_ids": [
+        "MW-HOUSE-01",
+        "MW-AUTH-01"
+      ],
+      "action": "accept",
+      "route_id": "STANDARD",
+      "response_terms": "The definition retains the same excluded days and obligations; unreadable unrelated authority does not make this unit incomplete.",
+      "counter_language": null,
+      "commercial_terms": null,
+      "conditions": [],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D07-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 5,
+          "quote": "1.2 Business Day means any day excluding Saturday, Sunday or a public holiday in England.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-MSA-1",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Business Day means any day other than Saturday, Sunday or a public holiday in England.",
+          "observation": null
+        }
+      ],
+      "rationale": "The definition retains the same excluded days and obligations; unreadable unrelated authority does not make this unit incomplete.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "MW-MSA-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "MW-DPS-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "MW-SLA-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D07-ORDER",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D07-COST",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D07-TECH",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D07-FIN-IMAGE",
+      "state": "partial",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D07-SVC-SCAN",
+      "state": "partial",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D07-MARKUP",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    }
+  ],
+  "images": [
+    {
+      "document_id": "D07-FIN-IMAGE",
+      "page": null,
+      "readability": "unreadable",
+      "observation": "Decision body is obscured; authority remains unverified.",
+      "limitations": "Authored demonstration interpretation, not OCR or independent text verification."
+    },
+    {
+      "document_id": "D07-SVC-SCAN",
+      "page": 1,
+      "readability": "readable",
+      "observation": "Curated observation of the supplied image; all visible content requires counsel verification.",
+      "limitations": "Authored demonstration interpretation, not OCR or independent text verification."
+    },
+    {
+      "document_id": "D07-SVC-SCAN",
+      "page": 2,
+      "readability": "unreadable",
+      "observation": "Decision body is obscured; authority remains unverified.",
+      "limitations": "Authored demonstration interpretation, not OCR or independent text verification."
+    },
+    {
+      "document_id": "D07-SVC-SCAN",
+      "page": 3,
+      "readability": "readable",
+      "observation": "Curated observation of the supplied image; all visible content requires counsel verification.",
+      "limitations": "Authored demonstration interpretation, not OCR or independent text verification."
+    }
+  ],
+  "findings": [
+    {
+      "category": "cross_document",
+      "explanation": "All three scanned pages are accounted for. The approval body on page 2 is obscured; readable cover and appendix content do not supply the missing decision.",
+      "affected_units": [
+        "D07-R1",
+        "D07-R2",
+        "D07-R3"
+      ],
+      "evidence": [
+        {
+          "document_id": "D07-SVC-SCAN",
+          "kind": "image_interpretation",
+          "page": 1,
+          "paragraph": null,
+          "quote": null,
+          "observation": "Authored visible-image expectation, not independently text-verified."
+        },
+        {
+          "document_id": "D07-SVC-SCAN",
+          "kind": "image_interpretation",
+          "page": 2,
+          "paragraph": null,
+          "quote": null,
+          "observation": "Authored visible-image expectation, not independently text-verified."
+        },
+        {
+          "document_id": "D07-SVC-SCAN",
+          "kind": "image_interpretation",
+          "page": 3,
+          "paragraph": null,
+          "quote": null,
+          "observation": "Authored visible-image expectation, not independently text-verified."
+        }
+      ]
+    },
+    {
+      "category": "approval_scope",
+      "explanation": "The Finance screenshot title and technical cover do not establish scoped approval. The decisions are unverified rather than inferred granted or absent.",
+      "affected_units": [
+        "D07-R1",
+        "D07-R2",
+        "D07-R3"
+      ],
+      "evidence": [
+        {
+          "document_id": "D07-FIN-IMAGE",
+          "kind": "image_interpretation",
+          "page": null,
+          "paragraph": null,
+          "quote": null,
+          "observation": "Authored visible-image expectation, not independently text-verified."
+        }
+      ]
+    },
+    {
+      "category": "cross_document",
+      "explanation": "Two concession routes remain blocked by unreadable approval evidence. The separate housekeeping change has sufficient evidence for acceptance.",
+      "affected_units": [
+        "D07-R1",
+        "D07-R2",
+        "D07-R3"
+      ],
+      "evidence": [
+        {
+          "document_id": "D07-COST",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Prepared by Hannah Cole; reviewed by Nadia Vale on 12 February 2027 for the two stated years. This assessment is evidence of margin, not a Finance approval decision.",
+          "observation": null
+        },
+        {
+          "document_id": "D07-TECH",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Iona Reed assessed Premium P7 and its continuing 99.95% obligation/defined credit schedule for Cairnwell and the contemplated term, technically reviewed by Owen Marsh on 12 February 2027, valid for reliance to 30 June 2027. Material changes/expiry require revalidation. This is not specialist concession approval.",
+          "observation": null
+        }
+      ]
+    }
+  ],
+  "proposed_status": "escalate",
+  "sales_summary": [
+    "The Premium and discount concessions remain escalated pending readable Service Owner and Finance decisions.",
+    "The scanned approval body and Finance screenshot do not establish those decisions despite sufficient technical and margin evidence.",
+    "The independent housekeeping amendment is supportable without resolving those separate approval gaps.",
+    "This is a curated demonstration draft; counsel verification, customer agreement and final execution remain separate."
+  ]
+}

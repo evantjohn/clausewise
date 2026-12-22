@@ -1,0 +1,47 @@
+{
+  "matter_id": "D-03",
+  "customer": "Larchmont Studio Ltd",
+  "dataset_version": "MW-2027.2",
+  "reference_date": "2027-02-15",
+  "contract_documents": [
+    "MW-MSA-1",
+    "MW-DPS-1",
+    "MW-SLA-1"
+  ],
+  "document_ids": [
+    "D03-ORDER",
+    "D03-TECH",
+    "D03-FIN",
+    "D03-SVC",
+    "D03-RISK",
+    "D03-MARKUP"
+  ],
+  "cover_note": "Please review the proposed contractual amendments and the supplied commercial and operational records.",
+  "execution_state": "conditional_commercial_terms_pending_final_msa_or_variation",
+  "tracker": [
+    {
+      "redline_id": "D03-R1",
+      "clause_ref": "11.1",
+      "original_text": "Standard package availability is 99.9% per calendar month, subject to the exclusions and measurement method in the Service Level Schedule. No other availability commitment applies unless expressly agreed in an authorised amendment.",
+      "proposed_text": "Premium package availability is 99.95% per calendar month, subject to the exclusions and measurement method in the Service Level Schedule. No other availability commitment applies unless expressly agreed in an authorised amendment."
+    },
+    {
+      "redline_id": "D03-R2",
+      "clause_ref": "12.1",
+      "original_text": "Subscription charges and total discounts are those recorded in the Order Form, subject to its execution conditions. A proposed concession requires an appropriate Order Form variation and execution of the final MSA or contractual amendment before it changes the applicable subscription terms.",
+      "proposed_text": "Subscription charges and total discounts are those recorded in the Order Form, subject to its execution conditions. A proposed concession requires an appropriate Order Form variation and execution of the final MSA or contractual amendment before it changes the applicable subscription terms. The Customer receives a total 15% discount on the undiscounted recurring subscription price for each committed year."
+    },
+    {
+      "redline_id": "D03-R3",
+      "clause_ref": "16.2",
+      "original_text": "For ordinary contractual claims, each party's aggregate liability is limited to the Subscription Fees paid in the 12 months preceding the event giving rise to liability.",
+      "proposed_text": "For ordinary contractual claims, each party's aggregate liability is limited to two times the Subscription Fees paid in the 12 months preceding the event giving rise to liability."
+    },
+    {
+      "redline_id": "D03-R4",
+      "clause_ref": "18.2",
+      "original_text": "The Customer may request a secure export package for collection during 30 days after termination. Production access ends at termination. The restricted export package is retained only for that export window and then deleted; this does not extend the backup cycle in clause 14.2.",
+      "proposed_text": "The Customer may request a secure export package for collection during 45 days after termination. Production access ends at termination. The restricted export package is retained only for that export window and then deleted; this does not extend the backup cycle in clause 14.2."
+    }
+  ]
+}

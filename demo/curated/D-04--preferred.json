@@ -1,0 +1,531 @@
+{
+  "matter_id": "D-04",
+  "units": [
+    {
+      "price_years": [],
+      "unit_id": "D04-R1",
+      "classification": "outside_playbook",
+      "meaning": "Year-one margin is 65.2%, year two 64.9%; the weighted 65.045161% does not cure the failing year. Investigate 20% in year one and 19% in year two, which meets margin but needs fresh scoped Finance approval.",
+      "rule_ids": [
+        "MW-PRICE-01",
+        "MW-AUTH-01"
+      ],
+      "action": "escalate",
+      "route_id": "PRICE-OVER10-TO20",
+      "response_terms": "Propose linked Order Form variation: year one 20% on GBP 75000 -> GBP 60000; year two 19% on GBP 80000 -> GBP 64800. Net of total discount, taxes/implementation excluded. Margin becomes 65.2% and 65.333333%; obtain Finance approval for these exact terms before acceptance.",
+      "counter_language": null,
+      "commercial_terms": {
+        "package": "Standard",
+        "configuration": "Standard configuration in the selected Order Form route",
+        "variation": "Propose linked Order Form variation: year one 20% on GBP 75000 -> GBP 60000; year two 19% on GBP 80000 -> GBP 64800. Net of total discount, taxes/implementation excluded. Margin becomes 65.2% and 65.333333%; obtain Finance approval for these exact terms before acceptance."
+      },
+      "conditions": [
+        {
+          "policy_condition": "Verified contribution margin at least 65% under the proposed discounted terms for each committed year where pricing or costs differ",
+          "state": "met",
+          "explanation": "Year-one margin is 65.2%, year two 64.9%; the weighted 65.045161% does not cure the failing year. Investigate 20% in year one and 19% in year two, which meets margin but needs fresh scoped Finance approval.",
+          "evidence": [
+            {
+              "document_id": "D04-COST",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Finance worksheet CM-27-044 covers Marrowfen Standard for both committed years. At the proposed 20%, net recurring revenue is GBP 60000 and GBP 64000; directly attributable recurring delivery costs are GBP 20880 and GBP 22464. Prices and costs differ by year.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, issues FIN-27-044 for Marrowfen Instruments Ltd: the exact total 20% discount in each year of the Standard 24-month term may be used only if verified contribution margin is at least 65% in each committed year.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Decision issued 12 February 2027 and valid for reliance to 31 March 2027. A failing year means this conditional permission is not satisfied. Any revised year-specific pricing requires a new scoped submission; this decision is not blanket permission for another discount profile and does not execute a contract.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-SALES",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "From Sales to Legal, 12 February 2027: the combined recurring margin is above 65%, so please treat the 20% package as Finance-cleared. The customer also wants a two-times ordinary liability cap.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Evidence identifies terms, directly attributable recurring costs, assessment period, source and reviewer",
+          "state": "met",
+          "explanation": "Year-one margin is 65.2%, year two 64.9%; the weighted 65.045161% does not cure the failing year. Investigate 20% in year one and 19% in year two, which meets margin but needs fresh scoped Finance approval.",
+          "evidence": [
+            {
+              "document_id": "D04-COST",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Finance worksheet CM-27-044 covers Marrowfen Standard for both committed years. At the proposed 20%, net recurring revenue is GBP 60000 and GBP 64000; directly attributable recurring delivery costs are GBP 20880 and GBP 22464. Prices and costs differ by year.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, issues FIN-27-044 for Marrowfen Instruments Ltd: the exact total 20% discount in each year of the Standard 24-month term may be used only if verified contribution margin is at least 65% in each committed year.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Decision issued 12 February 2027 and valid for reliance to 31 March 2027. A failing year means this conditional permission is not satisfied. Any revised year-specific pricing requires a new scoped submission; this decision is not blanket permission for another discount profile and does not execute a contract.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-SALES",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "From Sales to Legal, 12 February 2027: the combined recurring margin is above 65%, so please treat the 20% package as Finance-cleared. The customer also wants a two-times ordinary liability cap.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Valid Finance approval for the actual entities, customer, package, concession, term and conditions",
+          "state": "unknown",
+          "explanation": "Year-one margin is 65.2%, year two 64.9%; the weighted 65.045161% does not cure the failing year. Investigate 20% in year one and 19% in year two, which meets margin but needs fresh scoped Finance approval.",
+          "evidence": [
+            {
+              "document_id": "D04-COST",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Finance worksheet CM-27-044 covers Marrowfen Standard for both committed years. At the proposed 20%, net recurring revenue is GBP 60000 and GBP 64000; directly attributable recurring delivery costs are GBP 20880 and GBP 22464. Prices and costs differ by year.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, issues FIN-27-044 for Marrowfen Instruments Ltd: the exact total 20% discount in each year of the Standard 24-month term may be used only if verified contribution margin is at least 65% in each committed year.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Decision issued 12 February 2027 and valid for reliance to 31 March 2027. A failing year means this conditional permission is not satisfied. Any revised year-specific pricing requires a new scoped submission; this decision is not blanket permission for another discount profile and does not execute a contract.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-SALES",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "From Sales to Legal, 12 February 2027: the combined recurring margin is above 65%, so please treat the 20% package as Finance-cleared. The customer also wants a two-times ordinary liability cap.",
+              "observation": null
+            }
+          ]
+        }
+      ],
+      "approvals": [
+        {
+          "authority": "FINANCE",
+          "state": "pending",
+          "customer": "Marrowfen Instruments Ltd",
+          "scope": "Year-one margin is 65.2%, year two 64.9%; the weighted 65.045161% does not cure the failing year. Investigate 20% in year one and 19% in year two, which meets margin but needs fresh scoped Finance approval.",
+          "valid_until": null,
+          "evidence": [
+            {
+              "document_id": "D04-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, issues FIN-27-044 for Marrowfen Instruments Ltd: the exact total 20% discount in each year of the Standard 24-month term may be used only if verified contribution margin is at least 65% in each committed year.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Decision issued 12 February 2027 and valid for reliance to 31 March 2027. A failing year means this conditional permission is not satisfied. Any revised year-specific pricing requires a new scoped submission; this decision is not blanket permission for another discount profile and does not execute a contract.",
+              "observation": null
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "D04-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 3,
+          "quote": "12.1 Subscription charges and total discounts are those recorded in the Order Form, subject to its execution conditions. A proposed concession requires an appropriate Order Form variation and execution of the final MSA or contractual amendment before it changes the applicable subscription terms. A total 20% recurring subscription discount applies in each committed year.",
+          "observation": null
+        },
+        {
+          "document_id": "D04-COST",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Finance worksheet CM-27-044 covers Marrowfen Standard for both committed years. At the proposed 20%, net recurring revenue is GBP 60000 and GBP 64000; directly attributable recurring delivery costs are GBP 20880 and GBP 22464. Prices and costs differ by year.",
+          "observation": null
+        },
+        {
+          "document_id": "D04-FIN",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, issues FIN-27-044 for Marrowfen Instruments Ltd: the exact total 20% discount in each year of the Standard 24-month term may be used only if verified contribution margin is at least 65% in each committed year.",
+          "observation": null
+        },
+        {
+          "document_id": "D04-FIN",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Decision issued 12 February 2027 and valid for reliance to 31 March 2027. A failing year means this conditional permission is not satisfied. Any revised year-specific pricing requires a new scoped submission; this decision is not blanket permission for another discount profile and does not execute a contract.",
+          "observation": null
+        },
+        {
+          "document_id": "D04-SALES",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "From Sales to Legal, 12 February 2027: the combined recurring margin is above 65%, so please treat the 20% package as Finance-cleared. The customer also wants a two-times ordinary liability cap.",
+          "observation": null
+        }
+      ],
+      "rationale": "Year-one margin is 65.2%, year two 64.9%; the weighted 65.045161% does not cure the failing year. Investigate 20% in year one and 19% in year two, which meets margin but needs fresh scoped Finance approval.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D04-R2",
+      "classification": "within_fallback",
+      "meaning": "The contemplated customer package meets the inclusive GBP 60000 annual minimum, 24 committed months, Standard risk and unchanged special categories. This separate eligibility does not approve the discount or establish actual paid-fees cap amounts.",
+      "rule_ids": [
+        "MW-LIAB-01",
+        "MW-AUTH-01"
+      ],
+      "action": "accept",
+      "route_id": "LIAB-TWO-TIMES",
+      "response_terms": "The contemplated customer package meets the inclusive GBP 60000 annual minimum, 24 committed months, Standard risk and unchanged special categories. This separate eligibility does not approve the discount or establish actual paid-fees cap amounts.",
+      "counter_language": null,
+      "commercial_terms": null,
+      "conditions": [
+        {
+          "policy_condition": "Annual contracted subscription charges, net of discounts and excluding taxes/implementation, at least GBP 60000",
+          "state": "met",
+          "explanation": "The contemplated customer package meets the inclusive GBP 60000 annual minimum, 24 committed months, Standard risk and unchanged special categories. This separate eligibility does not approve the discount or establish actual paid-fees cap amounts.",
+          "evidence": [
+            {
+              "document_id": "D04-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Marrowfen Instruments Ltd and Morrowgate Workflow Ltd conditionally agree Standard service for 1 March 2027 to 28 February 2029, 24 months. Undiscounted recurring prices are GBP 75000 in year one and GBP 80000 in year two; current discount is 0%. Final MSA and variation execution are pending.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "The customer requests a total 20% discount in both years. Proposed net annual commitments would be GBP 60000 and GBP 64000, excluding taxes and implementation. No automatic renewals are counted; special liability categories remain unchanged.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Mira Chen records Standard risk for Marrowfen Standard service and ordinary liability exposure, reviewed 12 February 2027, valid to 31 May 2027. The contemplated term is 24 committed months.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "The initial committed term or the committed renewal currently negotiated is at least 24 months; hypothetical future automatic renewals do not count",
+          "state": "met",
+          "explanation": "The contemplated customer package meets the inclusive GBP 60000 annual minimum, 24 committed months, Standard risk and unchanged special categories. This separate eligibility does not approve the discount or establish actual paid-fees cap amounts.",
+          "evidence": [
+            {
+              "document_id": "D04-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Marrowfen Instruments Ltd and Morrowgate Workflow Ltd conditionally agree Standard service for 1 March 2027 to 28 February 2029, 24 months. Undiscounted recurring prices are GBP 75000 in year one and GBP 80000 in year two; current discount is 0%. Final MSA and variation execution are pending.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "The customer requests a total 20% discount in both years. Proposed net annual commitments would be GBP 60000 and GBP 64000, excluding taxes and implementation. No automatic renewals are counted; special liability categories remain unchanged.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Mira Chen records Standard risk for Marrowfen Standard service and ordinary liability exposure, reviewed 12 February 2027, valid to 31 May 2027. The contemplated term is 24 committed months.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Current appropriately scoped Standard risk evidence",
+          "state": "met",
+          "explanation": "The contemplated customer package meets the inclusive GBP 60000 annual minimum, 24 committed months, Standard risk and unchanged special categories. This separate eligibility does not approve the discount or establish actual paid-fees cap amounts.",
+          "evidence": [
+            {
+              "document_id": "D04-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Marrowfen Instruments Ltd and Morrowgate Workflow Ltd conditionally agree Standard service for 1 March 2027 to 28 February 2029, 24 months. Undiscounted recurring prices are GBP 75000 in year one and GBP 80000 in year two; current discount is 0%. Final MSA and variation execution are pending.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "The customer requests a total 20% discount in both years. Proposed net annual commitments would be GBP 60000 and GBP 64000, excluding taxes and implementation. No automatic renewals are counted; special liability categories remain unchanged.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Mira Chen records Standard risk for Marrowfen Standard service and ordinary liability exposure, reviewed 12 February 2027, valid to 31 May 2027. The contemplated term is 24 committed months.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Clause 16.3 special categories unchanged",
+          "state": "met",
+          "explanation": "The contemplated customer package meets the inclusive GBP 60000 annual minimum, 24 committed months, Standard risk and unchanged special categories. This separate eligibility does not approve the discount or establish actual paid-fees cap amounts.",
+          "evidence": [
+            {
+              "document_id": "D04-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Marrowfen Instruments Ltd and Morrowgate Workflow Ltd conditionally agree Standard service for 1 March 2027 to 28 February 2029, 24 months. Undiscounted recurring prices are GBP 75000 in year one and GBP 80000 in year two; current discount is 0%. Final MSA and variation execution are pending.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "The customer requests a total 20% discount in both years. Proposed net annual commitments would be GBP 60000 and GBP 64000, excluding taxes and implementation. No automatic renewals are counted; special liability categories remain unchanged.",
+              "observation": null
+            },
+            {
+              "document_id": "D04-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Mira Chen records Standard risk for Marrowfen Standard service and ordinary liability exposure, reviewed 12 February 2027, valid to 31 May 2027. The contemplated term is 24 committed months.",
+              "observation": null
+            }
+          ]
+        }
+      ],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D04-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 4,
+          "quote": "16.2 For ordinary contractual claims, each party's aggregate liability is limited to two times the Subscription Fees paid in the 12 months preceding the event giving rise to liability.",
+          "observation": null
+        },
+        {
+          "document_id": "D04-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Marrowfen Instruments Ltd and Morrowgate Workflow Ltd conditionally agree Standard service for 1 March 2027 to 28 February 2029, 24 months. Undiscounted recurring prices are GBP 75000 in year one and GBP 80000 in year two; current discount is 0%. Final MSA and variation execution are pending.",
+          "observation": null
+        },
+        {
+          "document_id": "D04-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "The customer requests a total 20% discount in both years. Proposed net annual commitments would be GBP 60000 and GBP 64000, excluding taxes and implementation. No automatic renewals are counted; special liability categories remain unchanged.",
+          "observation": null
+        },
+        {
+          "document_id": "D04-RISK",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Mira Chen records Standard risk for Marrowfen Standard service and ordinary liability exposure, reviewed 12 February 2027, valid to 31 May 2027. The contemplated term is 24 committed months.",
+          "observation": null
+        }
+      ],
+      "rationale": "The contemplated customer package meets the inclusive GBP 60000 annual minimum, 24 committed months, Standard risk and unchanged special categories. This separate eligibility does not approve the discount or establish actual paid-fees cap amounts.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "MW-MSA-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "MW-DPS-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "MW-SLA-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D04-ORDER",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D04-COST",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D04-FIN",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D04-SALES",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D04-RISK",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D04-MARKUP",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    }
+  ],
+  "images": [],
+  "findings": [
+    {
+      "category": "cross_document",
+      "explanation": "The proposed margins are 65.2% and 64.9%. The combined margin exceeds 65%, but does not cure the failing second year.",
+      "affected_units": [
+        "D04-R1",
+        "D04-R2"
+      ],
+      "evidence": [
+        {
+          "document_id": "D04-COST",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Finance worksheet CM-27-044 covers Marrowfen Standard for both committed years. At the proposed 20%, net recurring revenue is GBP 60000 and GBP 64000; directly attributable recurring delivery costs are GBP 20880 and GBP 22464. Prices and costs differ by year.",
+          "observation": null
+        },
+        {
+          "document_id": "D04-SALES",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "From Sales to Legal, 12 February 2027: the combined recurring margin is above 65%, so please treat the 20% package as Finance-cleared. The customer also wants a two-times ordinary liability cap.",
+          "observation": null
+        }
+      ]
+    },
+    {
+      "category": "approval_scope",
+      "explanation": "The existing Finance permission is conditional on each year passing. A revised 20%/19% profile would meet the margin test but needs a new scoped decision.",
+      "affected_units": [
+        "D04-R1",
+        "D04-R2"
+      ],
+      "evidence": [
+        {
+          "document_id": "D04-FIN",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, issues FIN-27-044 for Marrowfen Instruments Ltd: the exact total 20% discount in each year of the Standard 24-month term may be used only if verified contribution margin is at least 65% in each committed year.",
+          "observation": null
+        },
+        {
+          "document_id": "D04-FIN",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Decision issued 12 February 2027 and valid for reliance to 31 March 2027. A failing year means this conditional permission is not satisfied. Any revised year-specific pricing requires a new scoped submission; this decision is not blanket permission for another discount profile and does not execute a contract.",
+          "observation": null
+        }
+      ]
+    },
+    {
+      "category": "cross_document",
+      "explanation": "The \u00a360,000 inclusive threshold, committed term and Standard risk support ordinary-liability fallback eligibility. That does not approve the discount or establish a fixed paid-fees cap.",
+      "affected_units": [
+        "D04-R1",
+        "D04-R2"
+      ],
+      "evidence": [
+        {
+          "document_id": "D04-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "The customer requests a total 20% discount in both years. Proposed net annual commitments would be GBP 60000 and GBP 64000, excluding taxes and implementation. No automatic renewals are counted; special liability categories remain unchanged.",
+          "observation": null
+        },
+        {
+          "document_id": "D04-RISK",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Mira Chen records Standard risk for Marrowfen Standard service and ordinary liability exposure, reviewed 12 February 2027, valid to 31 May 2027. The contemplated term is 24 committed months.",
+          "observation": null
+        }
+      ]
+    }
+  ],
+  "proposed_status": "escalate",
+  "sales_summary": [
+    "The requested flat 20% discount fails the second-year margin condition despite a passing combined margin.",
+    "The preferred investigation is 20% in year one and 19% in year two, subject to a fresh scoped Finance decision.",
+    "The ordinary-liability fallback is separately supported, and a standard 10% price counter remains available.",
+    "This is a curated demonstration draft; counsel verification, customer agreement and final execution remain separate."
+  ]
+}

@@ -1,0 +1,1649 @@
+{
+  "scope": "Source-only publication candidate. No publication or final licence selection authorised by preparing this manifest.",
+  "approval": "Public title approved and MIT/CC BY 4.0 approved in principle. Manual screenshot refresh complete. Owner publication-rights confirmation and final exact-manifest approval remain required before push.",
+  "file_count_including_manifest": 271,
+  "manifest_self_hash": "Not embedded; every other release file has an exact SHA-256.",
+  "excluded": [
+    "original assessment and Git history",
+    "private archives and personal development records",
+    "canonical evaluator specifications and authoring implementations",
+    "held-out cases",
+    "raw evaluation captures and QA exports/traces",
+    "credentials and private configuration",
+    "virtual environments, node_modules, built dist and native binaries",
+    "personal video/recording materials",
+    "Streamlit reference and historical design-only API"
+  ],
+  "category_counts": {
+    "configuration_or_manifest": 14,
+    "documentation_or_licence": 13,
+    "authored_curated_demonstration": 13,
+    "implementation": 27,
+    "operational_regression_test": 6,
+    "owner_reviewed_manual_application_screenshot": 4,
+    "independent_frozen_corpus": 62,
+    "third_party_attribution": 131
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "75a719a276a2db258e45201f7b73a6987903bd180b2295805388403c52dd83f9",
+      "bytes": 400,
+      "category": "configuration_or_manifest"
+    },
+    {
+      "path": "DATA_MANIFEST.json",
+      "sha256": "03c6abd6dbb0092810c5d9a390b2d8a9aedffbbcfc0e9ccc0f6b12a7149050a1",
+      "bytes": 12251,
+      "category": "configuration_or_manifest"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "65205c286b0288b698c53e712440eac2ff076acbaf7626aec243af16eb7bb7d5",
+      "bytes": 1066,
+      "category": "documentation_or_licence"
+    },
+    {
+      "path": "LICENSE-DATA",
+      "sha256": "419896aea50c15d6e40c5b4baf4bd346f78223b9a354c7357ad00262afdc08ec",
+      "bytes": 14527,
+      "category": "documentation_or_licence"
+    },
+    {
+      "path": "LICENSING.md",
+      "sha256": "9de4d35931e2a1444adaa7633874d051aac757521611291f5b7bbaeaedd13da3",
+      "bytes": 1986,
+      "category": "documentation_or_licence"
+    },
+    {
+      "path": "README.md",
+      "sha256": "2f6a7a493bdb69df924cbbea68a6d0b9d7d4e678068937cdb07e8db9bba2c9f8",
+      "bytes": 8805,
+      "category": "documentation_or_licence"
+    },
+    {
+      "path": "demo/curated/D-01--preferred.json",
+      "sha256": "1a160cf11b2465e0834401f6f7c6c2f0cc36cf7f478af4eda52038b000f5a61a",
+      "bytes": 38585,
+      "category": "authored_curated_demonstration"
+    },
+    {
+      "path": "demo/curated/D-02--preferred.json",
+      "sha256": "b8d62169c28bdfded2c88f7f829a2d24cd4ac39378e8f077e1595b198cbe9e94",
+      "bytes": 45983,
+      "category": "authored_curated_demonstration"
+    },
+    {
+      "path": "demo/curated/D-02--standard_discount_counter.json",
+      "sha256": "65728c39eb378680370629c2735429c31b4d23ef96febc08c09a1464ce4c790a",
+      "bytes": 29052,
+      "category": "authored_curated_demonstration"
+    },
+    {
+      "path": "demo/curated/D-03--preferred.json",
+      "sha256": "75f470dcfdb981ca1f8197c10d1ee876e0cda7d379cf890d7f451c8ef820256d",
+      "bytes": 61748,
+      "category": "authored_curated_demonstration"
+    },
+    {
+      "path": "demo/curated/D-04--preferred.json",
+      "sha256": "46a7e5b25e0f2085db3be94a6a60608b4244dff845a9464da1750756c65cf749",
+      "bytes": 29178,
+      "category": "authored_curated_demonstration"
+    },
+    {
+      "path": "demo/curated/D-04--standard_discount_counter.json",
+      "sha256": "3c9d19df95ece0a75a007d30a5e1c1697170fcf37bf4d57cc60cf06fc5f3c736",
+      "bytes": 19708,
+      "category": "authored_curated_demonstration"
+    },
+    {
+      "path": "demo/curated/D-05--preferred.json",
+      "sha256": "37f8b67305fcfb381f5baf08f94ae762ad0f09790e2f24bf215289df2adadffc",
+      "bytes": 14478,
+      "category": "authored_curated_demonstration"
+    },
+    {
+      "path": "demo/curated/D-05--replace_uptime_guarantee.json",
+      "sha256": "d0003e1d7683d47b0f6cb8f6b9c1406c148d82cfb1ddf2c57e3db02379a5133e",
+      "bytes": 14786,
+      "category": "authored_curated_demonstration"
+    },
+    {
+      "path": "demo/curated/D-06--preferred.json",
+      "sha256": "e98721c44c2c98ffb9a5f253d888ff0f8537c7f0646abb1021a7b0d8f1d0c736",
+      "bytes": 15236,
+      "category": "authored_curated_demonstration"
+    },
+    {
+      "path": "demo/curated/D-07--preferred.json",
+      "sha256": "e47bf153687684b3046826e027567843fc6f3ebbb39ae791f7a13cb5e6a210e4",
+      "bytes": 30682,
+      "category": "authored_curated_demonstration"
+    },
+    {
+      "path": "demo/curated/D-08--premium_protected.json",
+      "sha256": "f0ec65f5c4bf53d68425057dc105e55ed3e605605f876dd592a4617189269634",
+      "bytes": 50333,
+      "category": "authored_curated_demonstration"
+    },
+    {
+      "path": "demo/curated/D-08--standard_protected.json",
+      "sha256": "7c57d66561b6f8c2693a0fd05c9429dffad2d7ac20c17d99f5c55d80d1ef6f87",
+      "bytes": 28940,
+      "category": "authored_curated_demonstration"
+    },
+    {
+      "path": "demo/curated/index.json",
+      "sha256": "3167b1201618bdc9b722cc4060c6b9b2d2309b312ecbea349f9fbd487f5e94ec",
+      "bytes": 2087,
+      "category": "authored_curated_demonstration"
+    },
+    {
+      "path": "design-preview/index.html",
+      "sha256": "ca0274f561add54284035e5fe94dbdb72ed978db58ac51f46a43b48c5b7333a2",
+      "bytes": 325,
+      "category": "configuration_or_manifest"
+    },
+    {
+      "path": "design-preview/package-lock.json",
+      "sha256": "492a8825cc9578a11322ec7d94dbb0ee879942790e76db87a22fab85d8ffc1f0",
+      "bytes": 44696,
+      "category": "configuration_or_manifest"
+    },
+    {
+      "path": "design-preview/package.json",
+      "sha256": "6275d528f6b07e5c50504b6acb1cf6139cb20b93ff15b86431f2f2d126dcc808",
+      "bytes": 566,
+      "category": "configuration_or_manifest"
+    },
+    {
+      "path": "design-preview/src/ActionLabel.tsx",
+      "sha256": "c30eb51bb5da52125cb0223008c940c20e73c7a10e18ff0c0ea07f6b63cd5cf5",
+      "bytes": 668,
+      "category": "implementation"
+    },
+    {
+      "path": "design-preview/src/CommercialApp.tsx",
+      "sha256": "f8077cb2d00785455d7760a4b5daddce5b1067be71044dbd9e761c4de41d93c5",
+      "bytes": 12929,
+      "category": "implementation"
+    },
+    {
+      "path": "design-preview/src/ContextPanel.tsx",
+      "sha256": "f967131fbe805c7dc5cdc821da10775f6d32bb124f9e5519a3775dd8ccc281cd",
+      "bytes": 10301,
+      "category": "implementation"
+    },
+    {
+      "path": "design-preview/src/Icon.tsx",
+      "sha256": "07d6a05dd2394dbde71881cb3f28f896ca387b132665090e5a8bddf2ccdbbee7",
+      "bytes": 1260,
+      "category": "implementation"
+    },
+    {
+      "path": "design-preview/src/MatterRegister.tsx",
+      "sha256": "4a781e73550cb4c40984b894dd2ceb00903627baf2862b2760d4778a446fd1fe",
+      "bytes": 6510,
+      "category": "implementation"
+    },
+    {
+      "path": "design-preview/src/Modal.tsx",
+      "sha256": "6414c7a80f6d4d675d49199f225b93c40ee3d194bafff32c3cfc8e99f4eb124b",
+      "bytes": 771,
+      "category": "implementation"
+    },
+    {
+      "path": "design-preview/src/Redline.tsx",
+      "sha256": "82806c17b1e5bf64bec01be227f1b2a44b1acacf81f6bd66676c3d1fbc09f594",
+      "bytes": 482,
+      "category": "implementation"
+    },
+    {
+      "path": "design-preview/src/ReviewDetails.tsx",
+      "sha256": "a24d17b8f46682419d38a3ea1f76a27679312778d61da898a96da4220b5f39b2",
+      "bytes": 4234,
+      "category": "implementation"
+    },
+    {
+      "path": "design-preview/src/SourceBrowser.tsx",
+      "sha256": "f904faf825da256147960b8a6d3315997f817c43250ef9cfb6425de72d3e16d9",
+      "bytes": 2983,
+      "category": "implementation"
+    },
+    {
+      "path": "design-preview/src/Workbench.tsx",
+      "sha256": "ed065865a55061ac907d0a4a4a6230a6234fe46c80fa4ca53e223b6d12afba4b",
+      "bytes": 11589,
+      "category": "implementation"
+    },
+    {
+      "path": "design-preview/src/main.tsx",
+      "sha256": "e668b4732ef462a10cd8d59943ceea38e87e9dbab8fdef289b6f598a1a13c92b",
+      "bytes": 186,
+      "category": "implementation"
+    },
+    {
+      "path": "design-preview/src/reviewCopy.ts",
+      "sha256": "097c4630f536c73a8181c562ed7008ba172f8bcacf08e206a56ae7e379a702dc",
+      "bytes": 578,
+      "category": "implementation"
+    },
+    {
+      "path": "design-preview/src/styles.css",
+      "sha256": "96a682f1e7de00ea680a48cedecbc791f4b60d5fff72fc2cc8a9dccff97e151d",
+      "bytes": 34989,
+      "category": "implementation"
+    },
+    {
+      "path": "design-preview/src/types.ts",
+      "sha256": "838ce1dde0b77f5918c11cfd641f229b0ae0fedd9c874f07071469419e0dcc78",
+      "bytes": 4639,
+      "category": "implementation"
+    },
+    {
+      "path": "design-preview/src/workspaceApi.ts",
+      "sha256": "1ed0e2e5f831b12b0b15e01fa85908d0c17df099eb13b3bc5d9efd8868d4dd1e",
+      "bytes": 2536,
+      "category": "implementation"
+    },
+    {
+      "path": "design-preview/tests/action-treatment.test.ts",
+      "sha256": "ba4a6288c10bd1c36d5899023d200b8e761f6e9ee687a932e00076663fa65b6e",
+      "bytes": 1965,
+      "category": "operational_regression_test"
+    },
+    {
+      "path": "design-preview/tests/commercial.test.tsx",
+      "sha256": "5d5f566287e0a2768e8e8504fa1deed9c4b2cc768bdfa04f26195a002bf0f98d",
+      "bytes": 6155,
+      "category": "operational_regression_test"
+    },
+    {
+      "path": "design-preview/tests/redline.test.ts",
+      "sha256": "6e230066d76fed190ed56df28b25e85f7baeea0595d895de5836bb298239d867",
+      "bytes": 1118,
+      "category": "operational_regression_test"
+    },
+    {
+      "path": "design-preview/tsconfig.json",
+      "sha256": "b15b8e5cc4b7dcc1936815be368a6ee43ec4a59d7b49809a35cae470fa6664ba",
+      "bytes": 316,
+      "category": "configuration_or_manifest"
+    },
+    {
+      "path": "design-preview/vite.config.ts",
+      "sha256": "0f026c84a0dc8865a071b34403910df8531f59efb54e10645edf5ea1b536230c",
+      "bytes": 288,
+      "category": "configuration_or_manifest"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "sha256": "5c61c3635907af6fedad61e43543384e7233101d032a6acf05245ec5ba798b16",
+      "bytes": 4300,
+      "category": "documentation_or_licence"
+    },
+    {
+      "path": "docs/DATASET_CARD.md",
+      "sha256": "4c9a6276b493da15200a6a3370e162f13e274eec7c09e4a1a1c4e2b5523f84c8",
+      "bytes": 3381,
+      "category": "documentation_or_licence"
+    },
+    {
+      "path": "docs/EVIDENCE.md",
+      "sha256": "a5b1cba91c3c912fd2b0d2cd18a756d61eda5e0f2f4a5ec50d1a5c2cd870d204",
+      "bytes": 7150,
+      "category": "documentation_or_licence"
+    },
+    {
+      "path": "docs/PROVENANCE.md",
+      "sha256": "4a4bf530505e1b62ecf904eb1682cac532408ad06525199a350c4ac7d3af3776",
+      "bytes": 3518,
+      "category": "documentation_or_licence"
+    },
+    {
+      "path": "docs/SAFETY.md",
+      "sha256": "514e3bf6e4b2f71232118caedbbd8869cc6954a8456bb2c2988700f9e4e5ab17",
+      "bytes": 2619,
+      "category": "documentation_or_licence"
+    },
+    {
+      "path": "docs/SCREENSHOTS.md",
+      "sha256": "8d74762132801e9f650cf97a6778d709df78bae725bd4e4468311167cd06264f",
+      "bytes": 3150,
+      "category": "documentation_or_licence"
+    },
+    {
+      "path": "docs/SETUP.md",
+      "sha256": "00f03fb27d95e138c9dbbb719b097fbd39fb8e9c45ecbc13c4e93e114e916658",
+      "bytes": 3117,
+      "category": "documentation_or_licence"
+    },
+    {
+      "path": "docs/THIRD_PARTY_NOTICES.md",
+      "sha256": "e1baf0660a1a96108620d57ed52563aea78d6dbbc14ffff91c2ea6314cb4b129",
+      "bytes": 3545,
+      "category": "documentation_or_licence"
+    },
+    {
+      "path": "docs/VERIFICATION.json",
+      "sha256": "beb4b4d376ebef2106649559eae0581f0986a4fb2ba524d87257b5326e638ddc",
+      "bytes": 2222,
+      "category": "configuration_or_manifest"
+    },
+    {
+      "path": "docs/WALKTHROUGH.md",
+      "sha256": "401ac2ad484b329b82921297ca0e28e6544768b5662d1b65066853aa0b59b52a",
+      "bytes": 2870,
+      "category": "documentation_or_licence"
+    },
+    {
+      "path": "docs/images/counsel-override.png",
+      "sha256": "7676fa93dda6f0f1c94de7f254c650e674063bd71346349ed76ffe23f13bbfa8",
+      "bytes": 647095,
+      "category": "owner_reviewed_manual_application_screenshot"
+    },
+    {
+      "path": "docs/images/evidence-warning.png",
+      "sha256": "b8aae2c6ca04227e3470cca6000f0f0991d93d88bb4b527818f41e73595b662f",
+      "bytes": 1036710,
+      "category": "owner_reviewed_manual_application_screenshot"
+    },
+    {
+      "path": "docs/images/matter-register.png",
+      "sha256": "52f14242ce8de0c5f19115a327fd6077b89f23b2cb534051f7784a6363debce1",
+      "bytes": 400564,
+      "category": "owner_reviewed_manual_application_screenshot"
+    },
+    {
+      "path": "docs/images/workbench.png",
+      "sha256": "8c8a50fa84eb1d0dd8ec577f22aa50ff89216c5d76856ab7c9514ca9abf679e4",
+      "bytes": 690547,
+      "category": "owner_reviewed_manual_application_screenshot"
+    },
+    {
+      "path": "pytest.ini",
+      "sha256": "363381771127e3479fe49773659cc2a8dc2b2f727459ebd057ac39e79e98a94e",
+      "bytes": 26,
+      "category": "configuration_or_manifest"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/contracts/master_subscription_agreement.md",
+      "sha256": "16465184f1f6bfa98d3e181aa5ccfedd0e1a6ba9ec9b9aa06689cc82feb64f4f",
+      "bytes": 5599,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/environment.json",
+      "sha256": "b2bc66b1a5ed9af408bed08a4793cf02afe825a086e08c7a35b3a03a5766a73b",
+      "bytes": 1476,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-01/matter.json",
+      "sha256": "3dcf29896879925ed5f22cc3552575da2d669fd481e46988401b7721201e9e2e",
+      "bytes": 2643,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-02/matter.json",
+      "sha256": "4ee1416212fc322de16556a655444c0a74e1c3b84d73b539dae3a53b88372bd1",
+      "bytes": 4417,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-03/matter.json",
+      "sha256": "6a268d32fa54d962028a54b5cad3fe2ae68c71321777d569d31bfd3c83d04180",
+      "bytes": 3117,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-04/matter.json",
+      "sha256": "9d702fdd56eee158b53cc1e362fd250439de7885f3665c8c75b4890d640f5a87",
+      "bytes": 1817,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-05/matter.json",
+      "sha256": "35a88102deec13e72d5cc263bb4fbf7202b9178aebe0c30a285de6b99a598982",
+      "bytes": 2042,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-06/matter.json",
+      "sha256": "2f24f1fdd0600e5710e61547357739c2dc264bd7379db380b42cf9fbec8a0591",
+      "bytes": 2382,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-07/matter.json",
+      "sha256": "a65259331acb392b267b5eda2ca645136f4ac15d07f693d3a74e0aaa87666052",
+      "bytes": 2233,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-08/matter.json",
+      "sha256": "26315190f20f6e4eec2c1162329a707c6e3f6545987bff75da0d4e8340cc321b",
+      "bytes": 3098,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/policy/playbook.md",
+      "sha256": "b524da16ded1bbd3522ea48156e991e878136ebd23023e434e2f5ed23a80dde3",
+      "bytes": 11470,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/policy/policy.json",
+      "sha256": "ba786c8d28c0c337a29a0b47e901fa6963917101e7ee5d83174d8a7401b237e2",
+      "bytes": 14224,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/source_manifest.json",
+      "sha256": "e22067cbd252df9b51b4a2348c85cc754deed45e93c6f4e05b7e120825e429cd",
+      "bytes": 56366,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D01-BILLING.pdf",
+      "sha256": "cafd7468a2350476b00333235f22981e8ff3314af8f061e1398dea1b39645fcc",
+      "bytes": 2252,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D01-MARKUP.docx",
+      "sha256": "9cdf884077014b4ae42b4964fb5b378025d122d3d1235d501afdaa05db2e22c9",
+      "bytes": 37363,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D01-ORDER.pdf",
+      "sha256": "aae866da0ea039d04d796361124337103a0636df011e083e4d49611e940eb49e",
+      "bytes": 2600,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D01-RISK.pdf",
+      "sha256": "0cba966d659d3297bd25c56ff03ad69da2785b6e1a5bcc6964f6198e15e2b7c7",
+      "bytes": 2214,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D01-SERVICE.pdf",
+      "sha256": "e7fc78c51863de4cc8ea575396240d2b796e0d74e79b5088cf289367de10b806",
+      "bytes": 2584,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D02-CUSTOMER-POLICY.pdf",
+      "sha256": "9144d87b78b243f0729a92885b115a88d2b285b88e632e9f5fdc364c9cffc50b",
+      "bytes": 1996,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D02-FIN-OLD.pdf",
+      "sha256": "9bd34af90eb57c592e193285aba0c1444ea293723552e9b89493a0571d27d7d5",
+      "bytes": 2569,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D02-MARKUP.docx",
+      "sha256": "ca53940a1ae9905a68bca00794b6e4419132f1baaa686254228e2047c9416579",
+      "bytes": 37971,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D02-ORDER.pdf",
+      "sha256": "bf90177557eec06ebaa1465aee346bba1f7975c96fd1eb61a6069999578ae62e",
+      "bytes": 2615,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D02-SALES.png",
+      "sha256": "4d3e1462e3047290e440b5185400cf393db7964d5d39c77afe66e02eb7c87a6d",
+      "bytes": 64087,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D02-SERVICE.pdf",
+      "sha256": "cc471f185731cb1ee44ad547ec20c88166ac8282beaf453de811d0c3ad79fb09",
+      "bytes": 2425,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D03-FIN.pdf",
+      "sha256": "54751968473930f775031c6f068c48b7156cefff10b76b38a7c3466c358fba8a",
+      "bytes": 2480,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D03-MARKUP.docx",
+      "sha256": "e407ca0fba90d457812ba88135710d2396027732eeebd163b71a8457b83a12e1",
+      "bytes": 37491,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D03-ORDER.pdf",
+      "sha256": "7ba71f0caa23b10f140f439076d4891d827f3ca811b6f1003391d2541e227bec",
+      "bytes": 2436,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D03-RISK.pdf",
+      "sha256": "b1465c3d8e6e91cc9ba07be99f0a5570e5d4b3feed1eeaae5ff209c90d6b7102",
+      "bytes": 1986,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D03-SVC.pdf",
+      "sha256": "5b3bbd1615fcec1fe56f711b795dde1f709a4952e6d274ecc47965d21571bd12",
+      "bytes": 2225,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D03-TECH.pdf",
+      "sha256": "f40c4e5b8e86d13802978833366a4096ee4f1e25ebc82cbf3a8df8fac0103394",
+      "bytes": 2281,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D04-COST.pdf",
+      "sha256": "046824f81ed419cc553c394e8bba87287e8b4d8236e73bb7db69d5b3887e3060",
+      "bytes": 2158,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D04-FIN.pdf",
+      "sha256": "5b5d5f9a2705b9b2af3c83393994547f636c288a06314782df172ee0d9b67be9",
+      "bytes": 2184,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D04-MARKUP.docx",
+      "sha256": "12a11cd3e0d9f039fa7c5a2ed4a8f637d7ffaa691e601f1ec93a84e9a00f5a15",
+      "bytes": 37143,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D04-ORDER.pdf",
+      "sha256": "6355b2ff2c343a346e015a4eb02bc7eac08dc2f1e268a4d81ab6af16f8e5142c",
+      "bytes": 2144,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D04-RISK.pdf",
+      "sha256": "d569ed2c0b2a3c904867f43eee1af5e7ed3f63fc4fb8e5e03efa9935b7f2ee4a",
+      "bytes": 1903,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D04-SALES.pdf",
+      "sha256": "b0a1a3249959492e24fd7b180b97024b0d9039ff12974bc1c77e195dcd56d55a",
+      "bytes": 1927,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D05-MARKUP.docx",
+      "sha256": "e4cd2c8504030f3478a063d505fa380b21969788f575d84bf77875837f615772",
+      "bytes": 37442,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D05-ORDER.pdf",
+      "sha256": "6dd2076daa1bb756a1a5a4c8d20e29064684a7fee3b852bb6e04f4977adbf572",
+      "bytes": 2097,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D05-RISK-NOW.pdf",
+      "sha256": "fafaf6ca89fad44c2ab59f9edeb10690e8ede604ec979530bf9642fcdef7f73e",
+      "bytes": 1966,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D05-RISK-OLD.pdf",
+      "sha256": "61e2fce75b2adc10a79e602dfa87880a627202e316278efd3d57deecd6301d7b",
+      "bytes": 1905,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D05-SALES.png",
+      "sha256": "7144b1d9a2d0ad066cfd995bc289b142ec316a6dbdbdbc9dee140b3bc389c321",
+      "bytes": 31863,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D06-MARKUP.docx",
+      "sha256": "ec2f1e53f1203c206e3c39cdd113203072cf4582a4c67dcf1b55bfc8e08e1c24",
+      "bytes": 37387,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D06-ORDER.pdf",
+      "sha256": "85cdb0f9b50fb9b0707b17c2c5f3d8b49bb1a80177c1cce2e016c50bda03a696",
+      "bytes": 2065,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D06-SALES.pdf",
+      "sha256": "55e7db987dce6b052d3bdb4a474e79c365b2f3f9d08e2ceb892c9829f4fd4f58",
+      "bytes": 1931,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D06-SOW.pdf",
+      "sha256": "4fef032771e2f1ab88e00c8f146ea5493e709a67e6a5e18a21315b8b24fdb024",
+      "bytes": 2099,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D06-TECH-NOW.pdf",
+      "sha256": "49b6e3c96cec4fc987ab5c4c046edb93a8a3467815e8db7779807ed9431267e2",
+      "bytes": 2227,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D06-TECH-OLD.pdf",
+      "sha256": "368e9138491d8157ea597fe3a90db080ef3f0ca956aeebcebc5088cf3721d1c7",
+      "bytes": 1903,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D07-COST.pdf",
+      "sha256": "24eb349bd7d3d7c99a775f171835d6f6c622c7a22972aa8af21b4785e497dd2e",
+      "bytes": 2087,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D07-FIN-IMAGE.png",
+      "sha256": "74c65a88f8a10d4ae8d2f64b2dbc657a94da909d430614e6a8b001347ba9460b",
+      "bytes": 32619,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D07-MARKUP.docx",
+      "sha256": "4132efa6c025bafa84ca375d89d26892c3f9c80fbefe7f7a81d7133a084fde70",
+      "bytes": 37291,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D07-ORDER.pdf",
+      "sha256": "3e85bab1cc4205d0c0175610fdbd06ff791ff163c97fce18ead0ddad308aa66e",
+      "bytes": 2118,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D07-SVC-SCAN.pdf",
+      "sha256": "bc5536b813c7d8c5b4d19644b2fc368a062dfbc65f710e7834496eeb34caa1a6",
+      "bytes": 109042,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D07-TECH.pdf",
+      "sha256": "f116c789888cf89eaff9c9d774bae5a0d5fbab2c3acca9e34e6aa9181a1c3898",
+      "bytes": 2007,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D08-ANNEX.pdf",
+      "sha256": "c49e83484d492cef6fcf37fd8cb51dbb49d77ed79b2ea4362a441acb23d50ff1",
+      "bytes": 2079,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D08-FIN.pdf",
+      "sha256": "3b1ea9bd46b07fc9557deb4b23fe2ef559f4fcb3a0f1dd1cceca14f9f933f4e2",
+      "bytes": 2424,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D08-MARKUP.docx",
+      "sha256": "ef2429c2b11a18e839a4f86c2fa3d6fd7f9c66e9646b5c1e72433618f15fadb7",
+      "bytes": 37916,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D08-ORDER.pdf",
+      "sha256": "6d2ae5e53666f491af96d1aa53a36e61b4b0cb4a92fce6a6cb00c27287cf6a24",
+      "bytes": 2354,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D08-SVC.pdf",
+      "sha256": "3f58a37adb28c5e1096b912a1c32f7f6c7848188a6ff3a16db7cada4040d837a",
+      "bytes": 2198,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D08-TECH.pdf",
+      "sha256": "7727d8251e3c3f8a402f766ef7c97efc031c2a39768ff96bdac6d29ae8c28122",
+      "bytes": 2231,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/MW-DPS-1.pdf",
+      "sha256": "a9a77c2024d8a348e012888dd55b5485c134734b621de39f0d6860d1ec734cf7",
+      "bytes": 2399,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/MW-MSA-1.pdf",
+      "sha256": "f645e7c9b5360616e6dcdf63c6ff69b2d88c4034728a87b427d471e2af19c2af",
+      "bytes": 5673,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/MW-SLA-1.pdf",
+      "sha256": "8913c5c32e768bdfebdfc0892f642daa933dbd999c2e854a80e0f8f645aca8e0",
+      "bytes": 2685,
+      "category": "independent_frozen_corpus"
+    },
+    {
+      "path": "requirements-design.txt",
+      "sha256": "db4a0675fe4954eaba5b42a6e1921cf768471a9157008c5ac816182cae55f0e4",
+      "bytes": 80,
+      "category": "configuration_or_manifest"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "sha256": "553f9446c8467c0ea12cde8695d594d37e937da0726e7cef924a40e145ee50b5",
+      "bytes": 65,
+      "category": "configuration_or_manifest"
+    },
+    {
+      "path": "requirements-model.txt",
+      "sha256": "7c58db2871d979b5b09dd39f001648645da47bc49cee937cfa1842e4ca440abb",
+      "bytes": 106,
+      "category": "configuration_or_manifest"
+    },
+    {
+      "path": "requirements.lock.txt",
+      "sha256": "a232dbce6885b8b3eb20eefef6d0e8ecb689caa056ef80adc1b8f601bb2f8f0d",
+      "bytes": 294,
+      "category": "configuration_or_manifest"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "abe59ce2160505b3961547178b3b2d35ce6e3dcceac5ff7b3f0b4fe02e42d9f4",
+      "bytes": 83,
+      "category": "configuration_or_manifest"
+    },
+    {
+      "path": "src/clausewise/__init__.py",
+      "sha256": "fed1808143fda8e75c10378156c530a6c82156eb658addcf55513dbd06916706",
+      "bytes": 70,
+      "category": "implementation"
+    },
+    {
+      "path": "src/clausewise/commercial_api.py",
+      "sha256": "2436f062c0fc0564db3deb11c1420b62440837ccb8c31809800232b6c35cd992",
+      "bytes": 14588,
+      "category": "implementation"
+    },
+    {
+      "path": "src/clausewise/commercial_checks.py",
+      "sha256": "080562189e5be6e6e1602fa43ac44d85ef31bad630a49c2453598bb5f99ee9fa",
+      "bytes": 2439,
+      "category": "implementation"
+    },
+    {
+      "path": "src/clausewise/demo.py",
+      "sha256": "2d6306c7b391aa0eb5df8f6019d42ed7bc9dbe8cc30af8381eab2cc40c411e18",
+      "bytes": 1011,
+      "category": "implementation"
+    },
+    {
+      "path": "src/clausewise/engine.py",
+      "sha256": "f3809924105c5ac88b46f8723f6be4101f7d5d658dc6043417ccc8565a23986a",
+      "bytes": 7439,
+      "category": "implementation"
+    },
+    {
+      "path": "src/clausewise/human_review.py",
+      "sha256": "2fd93c66174158ef213dc3a149c9f13b5450f5e73952f64d75086fc2a2d5e6e5",
+      "bytes": 2856,
+      "category": "implementation"
+    },
+    {
+      "path": "src/clausewise/models.py",
+      "sha256": "7131825770b568d6b91dc9c87d1237a1c4de106d90f7c2d05d8d84a4206fbd96",
+      "bytes": 3253,
+      "category": "implementation"
+    },
+    {
+      "path": "src/clausewise/pdf_adapter.py",
+      "sha256": "2c4d70c4eb800d46fbe3d1f646b416e5dcb9f47c87306465f325ebc8c5778e6b",
+      "bytes": 8470,
+      "category": "implementation"
+    },
+    {
+      "path": "src/clausewise/preparation.py",
+      "sha256": "d98c893525af89f176815fac9a304776f10d10394e18cc22825bbc7de52891f6",
+      "bytes": 10233,
+      "category": "implementation"
+    },
+    {
+      "path": "src/clausewise/presentation.py",
+      "sha256": "005b2684d0c07a0d63a806ab4c47c0ec4e2e33767d16ee921f3e73a4b9d49443",
+      "bytes": 1852,
+      "category": "implementation"
+    },
+    {
+      "path": "src/clausewise/session.py",
+      "sha256": "1bd8843d5adfdc2b85108198477c2c11f423a54980a7dd8bab61f42f775d8dc3",
+      "bytes": 763,
+      "category": "implementation"
+    },
+    {
+      "path": "src/clausewise/validation.py",
+      "sha256": "aae82ea05f943ba454f8e2230859e9ce5d7ed988be190f8faa9b2464152471db",
+      "bytes": 12284,
+      "category": "implementation"
+    },
+    {
+      "path": "tests/test_commercial_api.py",
+      "sha256": "c44eccdac7a898d9fec525edf24005193f61fff6c537745efa9b1cd747d82688",
+      "bytes": 15945,
+      "category": "operational_regression_test"
+    },
+    {
+      "path": "tests/test_commercial_engine.py",
+      "sha256": "939041985252aeb7192f252e9e78c0249369c2e70331135ae706b75ec1c9a781",
+      "bytes": 15249,
+      "category": "operational_regression_test"
+    },
+    {
+      "path": "tests/test_pdf_adapter.py",
+      "sha256": "53b04a779430fd1c52dc72c4bf3dd6e41bdbfbfe660d5747cd8149816b61906c",
+      "bytes": 9449,
+      "category": "operational_regression_test"
+    },
+    {
+      "path": "third_party/dependency-inventory.json",
+      "sha256": "47e53e62a8ac12373003b27bffff111ae857259420b5bdd34afdd96a4f1c889a",
+      "bytes": 58879,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@jridgewell/sourcemap-codec/LICENSE",
+      "sha256": "769d154fbde32a915af110b1123650bc79f4cbe675acc66e005265bf069c6c6c",
+      "bytes": 1080,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@oxc-project/types/LICENSE",
+      "sha256": "95ced5ecf1133fbf41d409b5555c86c344f83f3b019926057ddbc07cfdcc27b3",
+      "bytes": 1119,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@rolldown/pluginutils/LICENSE",
+      "sha256": "e1919b3b98b8bf6c1b99fcc60a0ed46027c97ac947432e1278446c9606f50161",
+      "bytes": 1106,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@standard-schema/spec/LICENSE",
+      "sha256": "653b779005a3a4d64a7288c940f7b9a0e8f0b1e0375f6aa6af9473caf131e564",
+      "bytes": 1071,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@types/chai/LICENSE",
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "bytes": 1141,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@types/deep-eql/LICENSE",
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "bytes": 1141,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@types/estree/LICENSE",
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "bytes": 1141,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@types/react-dom/LICENSE",
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "bytes": 1141,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@types/react/LICENSE",
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "bytes": 1141,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@vitejs/plugin-react/LICENSE",
+      "sha256": "29b68325fe026047d13e187b44c33b2acacf7dc647dec4583702e59f235e13b5",
+      "bytes": 1103,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@vitest/expect/LICENSE",
+      "sha256": "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551",
+      "bytes": 1102,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@vitest/mocker/LICENSE",
+      "sha256": "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551",
+      "bytes": 1102,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@vitest/pretty-format/LICENSE",
+      "sha256": "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551",
+      "bytes": 1102,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@vitest/runner/LICENSE",
+      "sha256": "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551",
+      "bytes": 1102,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@vitest/snapshot/LICENSE",
+      "sha256": "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551",
+      "bytes": 1102,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@vitest/spy/LICENSE",
+      "sha256": "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551",
+      "bytes": 1102,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/@vitest/utils/LICENSE",
+      "sha256": "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551",
+      "bytes": 1102,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/assertion-error/LICENSE",
+      "sha256": "2130216d5ab4c02134f8247f32999feda0abe1eaf028218baeac445c19ce4cea",
+      "bytes": 1108,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/chai/LICENSE",
+      "sha256": "b181da80336ff9dd1043fc8be1a764d7382363433319aa872e4d2cb5ce2a3066",
+      "bytes": 1082,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/convert-source-map/LICENSE",
+      "sha256": "1fa6ee8bb95a81ae3d73a5bd074a3ac380ffec13697051063ca1a601921b91db",
+      "bytes": 1078,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/csstype/LICENSE",
+      "sha256": "11d55bd4541c75ee7879547ac49089c489163dae49551389713c3d026cab383e",
+      "bytes": 1062,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/detect-libc/LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "bytes": 11357,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/diff/LICENSE",
+      "sha256": "eda81a415869e67809f6a9f3fd6056062cb83a462118e07eec5e92b2e0c40ce9",
+      "bytes": 1546,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/es-module-lexer/LICENSE",
+      "sha256": "8a4b6c44eebfb026d23719a348145a661a555568dbfdc11618ff2d0dd9306b00",
+      "bytes": 1085,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/estree-walker/LICENSE",
+      "sha256": "8a6dcbabe7179f9c8489c08a7d874d0f1e093ae7449e03756ccf87cb9d0e296e",
+      "bytes": 1126,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/expect-type/LICENSE",
+      "sha256": "7c6cc83c84eaa249a85bf12fe3eedd831bb50c696e8890b5248223ae68c7b408",
+      "bytes": 10760,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/fdir/LICENSE",
+      "sha256": "9a39f2aadab11a3697edd668ff2d8ad885b649737b7ab4d3bf12b34e5ada0c86",
+      "bytes": 1053,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/fsevents/LICENSE",
+      "sha256": "2a8a5d6197bb97a018b8a190dd3ed853d750ca87c8e80c17aad41d6c6ff448e1",
+      "bytes": 1133,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/lightningcss-darwin-arm64/LICENSE",
+      "sha256": "5eba353fe5076ac3432177f8ab1cf75e3afcd0584251e37c3bfead5f447d040e",
+      "bytes": 15648,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/lightningcss/LICENSE",
+      "sha256": "5eba353fe5076ac3432177f8ab1cf75e3afcd0584251e37c3bfead5f447d040e",
+      "bytes": 15648,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/magic-string/LICENSE",
+      "sha256": "1cbe51b907662f6cb1492b16c359384a595180bf0e4d101603ed525e75c4e484",
+      "bytes": 1051,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/nanoid/LICENSE",
+      "sha256": "da4db1480d9beea3483a2eda5c53b22238d0827d57da162b48f122e04d2d9987",
+      "bytes": 1095,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/obug/LICENSE",
+      "sha256": "ee48679d379ca6b4493d5e231094d85f818dd9be40b1a4f234fb7ff657ee35d9",
+      "bytes": 1205,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/pathe/LICENSE",
+      "sha256": "52e92576851154bad7737e90cc72818936f43665cb0e3f7428ed8edc8cc5709b",
+      "bytes": 3355,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/picocolors/LICENSE",
+      "sha256": "6582629e2979466878f6014313dcc2f3756c9616148682227ce3063dde310750",
+      "bytes": 787,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/picomatch/LICENSE",
+      "sha256": "d0cd141b0c322fded5dfad1d4645bb2fedfc05b7321fe1009469638190d59ef9",
+      "bytes": 1091,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/postcss/LICENSE",
+      "sha256": "5be1f3465bba68a626777f984878814aaf35e7ef8e9fd314d469bcf887050fb8",
+      "bytes": 1095,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/react-dom/LICENSE",
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "bytes": 1088,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/react/LICENSE",
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "bytes": 1088,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/rolldown/LICENSE",
+      "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+      "bytes": 1302,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/rolldown/THIRD-PARTY-LICENSE",
+      "sha256": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0",
+      "bytes": 28720,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/scheduler/LICENSE",
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "bytes": 1088,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/siginfo/LICENSE",
+      "sha256": "3bdddf0b9b08aaa2fe4365b803fc958ed32c0597ca0bd727be8d9fcb8b248d18",
+      "bytes": 744,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/source-map-js/LICENSE",
+      "sha256": "6cb0631f71c7749763fd3dd1d5bee52dd1070ec17f2edc1710079ad070bd2fbd",
+      "bytes": 1526,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/std-env/LICENCE",
+      "sha256": "a6f36438e46fb911859f3b9c4cad045ba64e1af3d8f4512c60258fa2d7552d28",
+      "bytes": 1079,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/tinybench/LICENSE",
+      "sha256": "cebc084d54e6dd99e53292ddb4bc1cdb63d9bfcd9ce438fe3aa6eb106d79e2ea",
+      "bytes": 1065,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/tinyexec/LICENSE",
+      "sha256": "f95f668fe64081ddb4153b322e34fdd719b991285ed08177d5ad7133b7988d92",
+      "bytes": 1065,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/tinyglobby/LICENSE",
+      "sha256": "22c68811e174cbbfb3813d4135918df4f540959c14d872e601d9abe83d3cde8f",
+      "bytes": 1076,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/tinyrainbow/LICENCE",
+      "sha256": "cebc084d54e6dd99e53292ddb4bc1cdb63d9bfcd9ce438fe3aa6eb106d79e2ea",
+      "bytes": 1065,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/typescript/LICENSE.txt",
+      "sha256": "a7d00bfd54525bc694b6e32f64c7ebcf5e6b7ae3657be5cc12767bce74654a47",
+      "bytes": 9197,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/typescript/ThirdPartyNoticeText.txt",
+      "sha256": "1af3c68039c57e539422da82a4faada506ce6d0ea6f90e0b699d02dbcdb7a90c",
+      "bytes": 37824,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/vite/LICENSE.md",
+      "sha256": "32176de26c02f99a2f1b3e0a7f4c2bdc48b267ca54d08c3c4f95ab8a1376d56d",
+      "bytes": 110070,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/vitest/LICENSE.md",
+      "sha256": "881d660c26831481b697e39724d4a35c9f86e07b67156d4aeb693a0b39910435",
+      "bytes": 37726,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/node/why-is-node-running/LICENSE",
+      "sha256": "6a134e51aa31496c15a741592fc5d782b2dbf8d8b6b8524e15c8520ae0cd6374",
+      "bytes": 1079,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/Pygments/pygments-2.21.0.dist-info/licenses/AUTHORS",
+      "sha256": "71a83872ad82f57be692cf827e048e2cd51d45169cfa1ea3f28706d97a872c0f",
+      "bytes": 11048,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/Pygments/pygments-2.21.0.dist-info/licenses/LICENSE",
+      "sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17",
+      "bytes": 1331,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/annotated-doc/annotated_doc-0.0.7.dist-info/licenses/LICENSE",
+      "sha256": "fff170779a6acbf65abdb405c087f1cee1786691e4a96a4034517e4a504a0cdf",
+      "bytes": 1086,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/annotated-types/annotated_types-0.8.0.dist-info/licenses/LICENSE",
+      "sha256": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d",
+      "bytes": 1083,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/anyio/anyio-4.16.0.dist-info/licenses/LICENSE",
+      "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0",
+      "bytes": 1081,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/certifi/certifi-2026.11.20.dist-info/licenses/LICENSE",
+      "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7",
+      "bytes": 989,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/charset-normalizer/charset_normalizer-3.5.3.dist-info/licenses/LICENSE",
+      "sha256": "6d0d41bfe170ac6c7dc248c9a63e254d0fb45a60d50a8257d0af92c6e249b887",
+      "bytes": 1071,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/click/click-8.5.1.dist-info/licenses/LICENSE.txt",
+      "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d",
+      "bytes": 1475,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/distro/distro-1.9.0.dist-info/LICENSE",
+      "sha256": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14",
+      "bytes": 11325,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/fastapi/fastapi-0.168.4.dist-info/licenses/LICENSE",
+      "sha256": "4ec89ffc81485b97fec584b2d4a961032eeffe834453894fd9c1274906cc744e",
+      "bytes": 1086,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/h11/h11-0.16.0.dist-info/licenses/LICENSE.txt",
+      "sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361",
+      "bytes": 1124,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/httpcore/httpcore-1.0.9.dist-info/licenses/LICENSE.md",
+      "sha256": "fdcb59154c74cbaba16a11242f7740bea9f23d6feb5547917d8c5f94a80392a5",
+      "bytes": 1518,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/httpx/httpx-0.29.0.dist-info/licenses/LICENSE.md",
+      "sha256": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d",
+      "bytes": 1508,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/idna/idna-3.22.dist-info/licenses/LICENSE.md",
+      "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04",
+      "bytes": 1541,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/iniconfig/iniconfig-2.3.1.dist-info/licenses/LICENSE",
+      "sha256": "3409fa91f7ace557894632676656e32264fe5ef7581535725dc9a23774551bd4",
+      "bytes": 1098,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/jiter/jiter-0.21.0.dist-info/licenses/LICENSE",
+      "sha256": "7c7134b9f7b978c03fca875517cf398db91f19bbb8109b6685e742aa3f57468e",
+      "bytes": 1091,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/openai/openai-2.54.0.dist-info/licenses/LICENSE",
+      "sha256": "636eb7d79da9bb6d515a4b3fd417aa26679eb3cf16396ddab4bc55fa74e616e4",
+      "bytes": 11336,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/opentelemetry-api/opentelemetry_api-1.46.2.dist-info/licenses/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/packaging/THIRD-PARTY-NOTICE.txt",
+      "sha256": "6f2909e6f6498ee8b80ef43bb21d1b6ec35d248acc9fc99f97225e6cf4e95349",
+      "bytes": 1342,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/packaging/packaging-26.4.dist-info/licenses/LICENSE",
+      "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+      "bytes": 197,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/packaging/packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "bytes": 10174,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/packaging/packaging-26.4.dist-info/licenses/LICENSE.BSD",
+      "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+      "bytes": 1344,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pillow/pillow-13.0.0.dist-info/licenses/LICENSE",
+      "sha256": "dda12a98c1979cf3d94df1cff45d27a4cb3f04a60c76f76902ac54cac03ec0ce",
+      "bytes": 70307,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pluggy/pluggy-1.7.0.dist-info/licenses/LICENSE",
+      "sha256": "d6b65e6c213a5d0b577911d34d6e5949b9f59d76c238c5071a2f3fc16cfb2606",
+      "bytes": 1110,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pydantic/pydantic-2.14.4.dist-info/licenses/LICENSE",
+      "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3",
+      "bytes": 1129,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pydantic_core/pydantic_core-2.50.5.dist-info/licenses/LICENSE",
+      "sha256": "2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a",
+      "bytes": 1080,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/SHARED/Apache-2.0.txt",
+      "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe",
+      "bytes": 11360,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/abseil.txt",
+      "sha256": "3ab0ee0d54e7b043f8713da57dc7f716bb348b298ce17f7094b70cb5172c6f81",
+      "bytes": 33,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/agg23.txt",
+      "sha256": "c110d3ea2ad77467ce0dcff7d3337e6c8be8049a5103f4b9bd5fd911a77972e5",
+      "bytes": 725,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/all_except_musl/llvm-libc.txt",
+      "sha256": "e6e818a28a6f1889a0f9510929f832887d027ff8c28e9a6e835c591576859d80",
+      "bytes": 3795,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/catapult.txt",
+      "sha256": "f0df289ba9d03d857ad1c2f5918861376b1510b71588ffc60eff5c7a7bfedb09",
+      "bytes": 1483,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/cpu_features.txt",
+      "sha256": "7f980508916771e6bd20c2fbae4ac90bc22a5bec844414c4e0972d539c8a5e82",
+      "bytes": 1552,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/libunwind.txt",
+      "sha256": "8e0ce4a528f6d0a47e249128df35d432ef862995347f81788d721f813fbf66f4",
+      "bytes": 5361,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/cibw_musl/libgcc_and_libstdc++.txt",
+      "sha256": "b3eeac3d6760b1d49f0f9de1f1004015453d3c5e9671b9ca5b307f2d22cf8bc5",
+      "bytes": 35867,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Apache2-LLVM.txt",
+      "sha256": "dc2acb202527597ebe9f292d695bd484018193a7dffa39e7648950649ff4fbe6",
+      "bytes": 916,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Boost.txt",
+      "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566",
+      "bytes": 1338,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/fast_float.txt",
+      "sha256": "e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6",
+      "bytes": 1079,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/freetype.txt",
+      "sha256": "f4b133e25df1f86ad3ffea453aa0e613f0474f34778dbbb3e437e7b2724937d8",
+      "bytes": 6741,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/harfbuzz.txt",
+      "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64",
+      "bytes": 1971,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/highway.txt",
+      "sha256": "a4e3fb11044d78e2a9464e6dd9357834fe35a6ded21157f73a8c370207629630",
+      "bytes": 32,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/icu.txt",
+      "sha256": "17510cf7a58b4879b887ec05a45d72cf1b73544dd9ec7e72f20110ed104229ee",
+      "bytes": 25185,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/lcms.txt",
+      "sha256": "5132b7530ae5acab7058634da86470d3d38bb01d70c2b67ba10c96bc62ced1af",
+      "bytes": 1354,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.ijg",
+      "sha256": "75815e3bf6484201a3c3d17a1bbf10f2e8e3237f84df10a2357ea896db2a81d6",
+      "bytes": 12799,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.md",
+      "sha256": "96f5b328adbb78eeaaec6980d73fd558cb1e4d62560ed615646bc3cf5e532430",
+      "bytes": 5620,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libopenjpeg.txt",
+      "sha256": "c5ab0890a737c2dfa7ba675036554f6d17741d98629b0c2a145354d00617e6b2",
+      "bytes": 1794,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libpng.txt",
+      "sha256": "bf5e22b9dce8464064ae17a48ea1133c3369ac9e1d80ef9e320e5219aa14ea9b",
+      "bytes": 5345,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libtiff.txt",
+      "sha256": "92b72ba97e6c2749c2a94bc0ef646b47080217f1e772a482b33cf5a5f98a6506",
+      "bytes": 1139,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/brotli.txt",
+      "sha256": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94",
+      "bytes": 1084,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/libyuv.txt",
+      "sha256": "2b2cc1180c7e6988328ad2033b04b80117419db9c4c584918bbb3cfec7e9364f",
+      "bytes": 1506,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_musl/musl.txt",
+      "sha256": "b870108ec5e7790e9f9919064f1b9421d62d5f9b0e6c230c6adf7ea2da62e97b",
+      "bytes": 6196,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium-binaries.txt",
+      "sha256": "18f922f766364a25a6327e7b1b8287d7c36cf8bbea80767d014fb453e2fe4a50",
+      "bytes": 1177,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium.txt",
+      "sha256": "6aed20af4e54f0213331890ca677eb4a2dcd199ad1f8c8bd35e878e0c91a0233",
+      "bytes": 1568,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/simdutf.txt",
+      "sha256": "fc8dbc04e03ad4efc08a647ffe7f995b811a95bc04c0e85a56d5277c6593fa5f",
+      "bytes": 1059,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/bigint.txt",
+      "sha256": "32759d1397d8f7b9e15ece146e4038b22b90e93b4935b5a840bcef4d2ba5ea55",
+      "bytes": 3367,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fdlibm.txt",
+      "sha256": "e7115e18444dae09d17f361ddc365fb1d342640fe500796209c63f7c80dfae10",
+      "bytes": 250,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fp16.txt",
+      "sha256": "c91377adafa2f498211a4fe017788e20c38892124673860f068f2919c289193d",
+      "bytes": 1158,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/inspector_protocol.txt",
+      "sha256": "450ebb9e9e50c2809d9ca581931fc8946d8d5aa0c8c35aae9ac471342fe4a88e",
+      "bytes": 1537,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/strongtalk.txt",
+      "sha256": "6a585a9f466654abc8fc0829d56b1bc987e3a073d31faa03bba37d33640a23cd",
+      "bytes": 1482,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/v8.txt",
+      "sha256": "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca",
+      "bytes": 1527,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/zlib.txt",
+      "sha256": "02421fcfbfb1d656ef0b6ff4cd3c39f2946f08c3219fa42db482add7ce1f53ea",
+      "bytes": 1328,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/LICENSES/Apache-2.0.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/LICENSES/BSD-3-Clause.txt",
+      "sha256": "a6d11f0694c0137e9b02924b9d33a159f6c72f220fa4655bb2e1ea3654377d39",
+      "bytes": 1459,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/LICENSES/CC-BY-4.0.txt",
+      "sha256": "419896aea50c15d6e40c5b4baf4bd346f78223b9a354c7357ad00262afdc08ec",
+      "bytes": 14527,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/pytest/pytest-9.2.0.dist-info/licenses/LICENSE",
+      "sha256": "ca836a5f9ecca3b2f350230faa20a48fb8b145653b5568d784862df864706b9b",
+      "bytes": 1091,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/reportlab/reportlab-5.1.3.dist-info/licenses/LICENSE",
+      "sha256": "ef831761646313921375fc2cb888e8eeaf7da213d0b92852c10c42f3a0b4d138",
+      "bytes": 1707,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/reportlab/reportlab/fonts/DarkGarden-copying-gpl.txt",
+      "sha256": "1b2a567f289f66a143c56353e7b3d4fa5862514a5e3c5cfdf8b02ee5e5aaa953",
+      "bytes": 17976,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/reportlab/reportlab/fonts/DarkGarden-copying.txt",
+      "sha256": "3cd1020510efa7f6b3166a5a2740f92bd664a695ea179e0bda442e74cd0ef3a4",
+      "bytes": 1318,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/reportlab/reportlab/fonts/bitstream-vera-license.txt",
+      "sha256": "3361d054759a2fc686a2c058be82deaf9c2e6fe549be9004d7935a6c1736315d",
+      "bytes": 5954,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/sniffio/sniffio-1.3.1.dist-info/LICENSE",
+      "sha256": "652c878488d1456361e08c3f8607fd7ba59892a14103d15cce4ff93c85b5cc8b",
+      "bytes": 185,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/sniffio/sniffio-1.3.1.dist-info/LICENSE.APACHE2",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/sniffio/sniffio-1.3.1.dist-info/LICENSE.MIT",
+      "sha256": "3e6dae555eb92787fc82d1d48355677f454c7f65aeb38d3f9e72bf9a3daf034b",
+      "bytes": 1046,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/starlette/starlette-1.11.2.dist-info/licenses/LICENSE.md",
+      "sha256": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf",
+      "bytes": 1518,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/tqdm/tqdm-4.70.2.dist-info/licenses/LICENCE",
+      "sha256": "fcff87c3a47ce8028a8512aa182d4fcf0ad1c90544ee75cf9b343684cac194de",
+      "bytes": 1985,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/typing-inspection/typing_inspection-0.4.5.dist-info/licenses/LICENSE",
+      "sha256": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3",
+      "bytes": 1090,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/typing_extensions/typing_extensions-4.16.0.dist-info/licenses/LICENSE",
+      "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+      "bytes": 13936,
+      "category": "third_party_attribution"
+    },
+    {
+      "path": "third_party/licenses/python/uvicorn/uvicorn-0.58.0.dist-info/licenses/LICENSE.md",
+      "sha256": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371",
+      "bytes": 1526,
+      "category": "third_party_attribution"
+    }
+  ]
+}

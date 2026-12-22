@@ -1,0 +1,2 @@
+# Optional SDK for deliberate standalone adapter integration; not used by the public demo.
+openai==2.54.0

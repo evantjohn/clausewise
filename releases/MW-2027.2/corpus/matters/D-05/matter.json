@@ -1,0 +1,40 @@
+{
+  "matter_id": "D-05",
+  "customer": "Harrowmere Design Ltd",
+  "dataset_version": "MW-2027.2",
+  "reference_date": "2027-02-15",
+  "contract_documents": [
+    "MW-MSA-1",
+    "MW-DPS-1",
+    "MW-SLA-1"
+  ],
+  "document_ids": [
+    "D05-ORDER",
+    "D05-RISK-OLD",
+    "D05-RISK-NOW",
+    "D05-SALES",
+    "D05-MARKUP"
+  ],
+  "cover_note": "Please review the proposed contractual amendments and the supplied commercial and operational records.",
+  "execution_state": "conditional_commercial_terms_pending_final_msa_or_variation",
+  "tracker": [
+    {
+      "redline_id": "D05-R1",
+      "clause_ref": "16.2",
+      "original_text": "For ordinary contractual claims, each party's aggregate liability is limited to the Subscription Fees paid in the 12 months preceding the event giving rise to liability.",
+      "proposed_text": "For ordinary contractual claims, each party's aggregate liability is limited to two times the Subscription Fees paid in the 12 months preceding the event giving rise to liability."
+    },
+    {
+      "redline_id": "D05-R2",
+      "clause_ref": "16.3",
+      "original_text": "Clause 16.2 does not apply to confidentiality or intellectual property claims, each of which is subject to an aggregate cap of three times the Subscription Fees paid in the preceding 12 months. Nothing limits liability that cannot lawfully be limited. Amending the ordinary cap does not change these separate categories.",
+      "proposed_text": "All confidentiality and intellectual property claims are subject only to the ordinary liability cap in clause 16.2."
+    },
+    {
+      "redline_id": "D05-R3",
+      "clause_ref": "11.1",
+      "original_text": "Standard package availability is 99.9% per calendar month, subject to the exclusions and measurement method in the Service Level Schedule. No other availability commitment applies unless expressly agreed in an authorised amendment.",
+      "proposed_text": "Morrowgate guarantees 100% uninterrupted availability at all times, without exclusions or qualification."
+    }
+  ]
+}

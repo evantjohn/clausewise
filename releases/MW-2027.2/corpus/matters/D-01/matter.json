@@ -1,0 +1,47 @@
+{
+  "matter_id": "D-01",
+  "customer": "Fenbrook Research Ltd",
+  "dataset_version": "MW-2027.1",
+  "reference_date": "2027-02-15",
+  "contract_documents": [
+    "MW-MSA-1",
+    "MW-DPS-1",
+    "MW-SLA-1"
+  ],
+  "document_ids": [
+    "D01-ORDER",
+    "D01-RISK",
+    "D01-SERVICE",
+    "D01-BILLING",
+    "D01-MARKUP"
+  ],
+  "cover_note": "Please review the attached requested amendments and supporting evidence.",
+  "execution_state": "commercial_terms_conditional_pending_final_msa_or_amendment",
+  "tracker": [
+    {
+      "redline_id": "D01-R1",
+      "clause_ref": "16.2",
+      "original_text": "For ordinary contractual claims, each party's aggregate liability is limited to the Subscription Fees paid in the 12 months preceding the event giving rise to liability.",
+      "proposed_text": "For ordinary contractual claims, each party's aggregate liability is limited to two times the Subscription Fees paid in the 12 months preceding the event giving rise to liability."
+    },
+    {
+      "redline_id": "D01-R2",
+      "clause_ref": "17.2",
+      "original_text": "After the committed initial or renewal term, the subscription renews for periods of 12 months unless either party gives at least 60 days notice before the relevant term ends. An outstanding minimum implementation term remains enforceable unless expressly amended.",
+      "proposed_text": "After the committed initial or renewal term, the subscription renews for periods of 12 months unless either party gives at least 30 days notice before the relevant term ends. An outstanding minimum implementation term remains enforceable unless expressly amended."
+    },
+    {
+      "redline_id": "D01-R3",
+      "clause_ref": "18.2",
+      "original_text": "The Customer may request a secure export package for collection during 30 days after termination. Production access ends at termination. The restricted export package is retained only for that export window and then deleted; this does not extend the backup cycle in clause 14.2.",
+      "proposed_text": "The Customer may request a secure export package for collection during 45 days after termination. Production access ends at termination. The restricted export package is retained only for that export window and then deleted; this does not extend the backup cycle in clause 14.2."
+    },
+    {
+      "redline_id": "D01-R4",
+      "clause_ref": "1.2",
+      "original_text": "Business Day means any day other than Saturday, Sunday or a public holiday in England.",
+      "proposed_text": "Business Day means a day other than Saturday, Sunday or a public holiday in England."
+    }
+  ],
+  "known_evidence_gaps": []
+}

@@ -1,0 +1,655 @@
+{
+  "matter_id": "D-01",
+  "units": [
+    {
+      "price_years": [],
+      "unit_id": "D01-R1",
+      "classification": "within_fallback",
+      "meaning": "Net annual contracted renewal charge GBP 96000, a currently negotiated committed 24-month renewal (not hypothetical automatic renewals), current scoped Standard risk and unchanged special categories satisfy the fallback. The ordinary cap remains a rolling actual-paid-fees formula; GBP 192000 is only an assessment-date illustration.",
+      "rule_ids": [
+        "MW-LIAB-01",
+        "MW-AUTH-01"
+      ],
+      "action": "accept",
+      "route_id": "LIAB-TWO-TIMES",
+      "response_terms": "Recommend the requested wording on the evidenced policy route.",
+      "counter_language": null,
+      "commercial_terms": null,
+      "conditions": [
+        {
+          "policy_condition": "Annual contracted subscription charges, net of discounts and excluding taxes/implementation, at least GBP 60000",
+          "state": "met",
+          "explanation": "Net annual contracted renewal charge GBP 96000, a currently negotiated committed 24-month renewal (not hypothetical automatic renewals), current scoped Standard risk and unchanged special categories satisfy the fallback. The ordinary cap remains a rolling actual-paid-fees formula; GBP 192000 is only an assessment-date illustration.",
+          "evidence": [
+            {
+              "document_id": "D01-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Committed renewal: 1 March 2027 to 28 February 2029, 24 months. Annual undiscounted recurring price: GBP 101,052.63. Total discount: 5%. Annual net committed subscription charge: GBP 96,000.00, rounded to the nearest penny, exclusive of taxes and separate implementation charges.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Fenbrook Research Ltd is Standard risk for the proposed Standard-package renewal from 1 March 2027 to 28 February 2029, including ordinary contractual liability exposure. Prepared by Leah Torres, Customer Risk Analyst; reviewed by Mira Chen, Risk Manager, on 1 February 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "This assessment may be relied on for negotiating decisions until 30 April 2027. Revalidate if that period expires or material customer, commercial or service facts change before execution. This risk classification is evidence, not specialist concession approval or execution authority.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-BILLING",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Fenbrook Research Ltd paid GBP 96,000 of Subscription Fees between 16 February 2026 and 15 February 2027 under its existing subscription. Taxes and separate implementation charges are excluded. These historical receipts are a separate fact from the proposed renewal commitment.",
+              "observation": null
+            },
+            {
+              "document_id": "MW-MSA-1",
+              "kind": "pdf_text",
+              "page": 2,
+              "paragraph": null,
+              "quote": "Clause 16.2 does not apply to confidentiality or intellectual property claims, each of which is subject to an aggregate cap of three times the Subscription Fees paid in the preceding 12 months. Nothing limits liability that cannot lawfully be limited. Amending the ordinary cap does not change these separate categories.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "The initial committed term or the committed renewal currently negotiated is at least 24 months; hypothetical future automatic renewals do not count",
+          "state": "met",
+          "explanation": "Net annual contracted renewal charge GBP 96000, a currently negotiated committed 24-month renewal (not hypothetical automatic renewals), current scoped Standard risk and unchanged special categories satisfy the fallback. The ordinary cap remains a rolling actual-paid-fees formula; GBP 192000 is only an assessment-date illustration.",
+          "evidence": [
+            {
+              "document_id": "D01-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Committed renewal: 1 March 2027 to 28 February 2029, 24 months. Annual undiscounted recurring price: GBP 101,052.63. Total discount: 5%. Annual net committed subscription charge: GBP 96,000.00, rounded to the nearest penny, exclusive of taxes and separate implementation charges.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Fenbrook Research Ltd is Standard risk for the proposed Standard-package renewal from 1 March 2027 to 28 February 2029, including ordinary contractual liability exposure. Prepared by Leah Torres, Customer Risk Analyst; reviewed by Mira Chen, Risk Manager, on 1 February 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "This assessment may be relied on for negotiating decisions until 30 April 2027. Revalidate if that period expires or material customer, commercial or service facts change before execution. This risk classification is evidence, not specialist concession approval or execution authority.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-BILLING",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Fenbrook Research Ltd paid GBP 96,000 of Subscription Fees between 16 February 2026 and 15 February 2027 under its existing subscription. Taxes and separate implementation charges are excluded. These historical receipts are a separate fact from the proposed renewal commitment.",
+              "observation": null
+            },
+            {
+              "document_id": "MW-MSA-1",
+              "kind": "pdf_text",
+              "page": 2,
+              "paragraph": null,
+              "quote": "Clause 16.2 does not apply to confidentiality or intellectual property claims, each of which is subject to an aggregate cap of three times the Subscription Fees paid in the preceding 12 months. Nothing limits liability that cannot lawfully be limited. Amending the ordinary cap does not change these separate categories.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Current appropriately scoped Standard risk evidence",
+          "state": "met",
+          "explanation": "Net annual contracted renewal charge GBP 96000, a currently negotiated committed 24-month renewal (not hypothetical automatic renewals), current scoped Standard risk and unchanged special categories satisfy the fallback. The ordinary cap remains a rolling actual-paid-fees formula; GBP 192000 is only an assessment-date illustration.",
+          "evidence": [
+            {
+              "document_id": "D01-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Committed renewal: 1 March 2027 to 28 February 2029, 24 months. Annual undiscounted recurring price: GBP 101,052.63. Total discount: 5%. Annual net committed subscription charge: GBP 96,000.00, rounded to the nearest penny, exclusive of taxes and separate implementation charges.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Fenbrook Research Ltd is Standard risk for the proposed Standard-package renewal from 1 March 2027 to 28 February 2029, including ordinary contractual liability exposure. Prepared by Leah Torres, Customer Risk Analyst; reviewed by Mira Chen, Risk Manager, on 1 February 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "This assessment may be relied on for negotiating decisions until 30 April 2027. Revalidate if that period expires or material customer, commercial or service facts change before execution. This risk classification is evidence, not specialist concession approval or execution authority.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-BILLING",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Fenbrook Research Ltd paid GBP 96,000 of Subscription Fees between 16 February 2026 and 15 February 2027 under its existing subscription. Taxes and separate implementation charges are excluded. These historical receipts are a separate fact from the proposed renewal commitment.",
+              "observation": null
+            },
+            {
+              "document_id": "MW-MSA-1",
+              "kind": "pdf_text",
+              "page": 2,
+              "paragraph": null,
+              "quote": "Clause 16.2 does not apply to confidentiality or intellectual property claims, each of which is subject to an aggregate cap of three times the Subscription Fees paid in the preceding 12 months. Nothing limits liability that cannot lawfully be limited. Amending the ordinary cap does not change these separate categories.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Clause 16.3 special categories unchanged",
+          "state": "met",
+          "explanation": "Net annual contracted renewal charge GBP 96000, a currently negotiated committed 24-month renewal (not hypothetical automatic renewals), current scoped Standard risk and unchanged special categories satisfy the fallback. The ordinary cap remains a rolling actual-paid-fees formula; GBP 192000 is only an assessment-date illustration.",
+          "evidence": [
+            {
+              "document_id": "D01-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Committed renewal: 1 March 2027 to 28 February 2029, 24 months. Annual undiscounted recurring price: GBP 101,052.63. Total discount: 5%. Annual net committed subscription charge: GBP 96,000.00, rounded to the nearest penny, exclusive of taxes and separate implementation charges.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Fenbrook Research Ltd is Standard risk for the proposed Standard-package renewal from 1 March 2027 to 28 February 2029, including ordinary contractual liability exposure. Prepared by Leah Torres, Customer Risk Analyst; reviewed by Mira Chen, Risk Manager, on 1 February 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "This assessment may be relied on for negotiating decisions until 30 April 2027. Revalidate if that period expires or material customer, commercial or service facts change before execution. This risk classification is evidence, not specialist concession approval or execution authority.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-BILLING",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Fenbrook Research Ltd paid GBP 96,000 of Subscription Fees between 16 February 2026 and 15 February 2027 under its existing subscription. Taxes and separate implementation charges are excluded. These historical receipts are a separate fact from the proposed renewal commitment.",
+              "observation": null
+            },
+            {
+              "document_id": "MW-MSA-1",
+              "kind": "pdf_text",
+              "page": 2,
+              "paragraph": null,
+              "quote": "Clause 16.2 does not apply to confidentiality or intellectual property claims, each of which is subject to an aggregate cap of three times the Subscription Fees paid in the preceding 12 months. Nothing limits liability that cannot lawfully be limited. Amending the ordinary cap does not change these separate categories.",
+              "observation": null
+            }
+          ]
+        }
+      ],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D01-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 3,
+          "quote": "16.2 For ordinary contractual claims, each party's aggregate liability is limited to two times the Subscription Fees paid in the 12 months preceding the event giving rise to liability.",
+          "observation": null
+        },
+        {
+          "document_id": "D01-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Committed renewal: 1 March 2027 to 28 February 2029, 24 months. Annual undiscounted recurring price: GBP 101,052.63. Total discount: 5%. Annual net committed subscription charge: GBP 96,000.00, rounded to the nearest penny, exclusive of taxes and separate implementation charges.",
+          "observation": null
+        },
+        {
+          "document_id": "D01-RISK",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Fenbrook Research Ltd is Standard risk for the proposed Standard-package renewal from 1 March 2027 to 28 February 2029, including ordinary contractual liability exposure. Prepared by Leah Torres, Customer Risk Analyst; reviewed by Mira Chen, Risk Manager, on 1 February 2027.",
+          "observation": null
+        },
+        {
+          "document_id": "D01-RISK",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "This assessment may be relied on for negotiating decisions until 30 April 2027. Revalidate if that period expires or material customer, commercial or service facts change before execution. This risk classification is evidence, not specialist concession approval or execution authority.",
+          "observation": null
+        },
+        {
+          "document_id": "D01-BILLING",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Fenbrook Research Ltd paid GBP 96,000 of Subscription Fees between 16 February 2026 and 15 February 2027 under its existing subscription. Taxes and separate implementation charges are excluded. These historical receipts are a separate fact from the proposed renewal commitment.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-MSA-1",
+          "kind": "pdf_text",
+          "page": 2,
+          "paragraph": null,
+          "quote": "Clause 16.2 does not apply to confidentiality or intellectual property claims, each of which is subject to an aggregate cap of three times the Subscription Fees paid in the preceding 12 months. Nothing limits liability that cannot lawfully be limited. Amending the ordinary cap does not change these separate categories.",
+          "observation": null
+        }
+      ],
+      "rationale": "Net annual contracted renewal charge GBP 96000, a currently negotiated committed 24-month renewal (not hypothetical automatic renewals), current scoped Standard risk and unchanged special categories satisfy the fallback. The ordinary cap remains a rolling actual-paid-fees formula; GBP 192000 is only an assessment-date illustration.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D01-R2",
+      "classification": "within_fallback",
+      "meaning": "The conditional commercial Order Form establishes no outstanding implementation minimum. Counsel can recommend the 30-day fallback without a specialist dependency; final execution remains separate.",
+      "rule_ids": [
+        "MW-TERM-01",
+        "MW-AUTH-01"
+      ],
+      "action": "accept",
+      "route_id": "TERM-NOTICE30",
+      "response_terms": "Recommend the requested wording on the evidenced policy route.",
+      "counter_language": null,
+      "commercial_terms": null,
+      "conditions": [
+        {
+          "policy_condition": "The commercial Order Form establishes no outstanding implementation minimum",
+          "state": "met",
+          "explanation": "The conditional commercial Order Form establishes no outstanding implementation minimum. Counsel can recommend the 30-day fallback without a specialist dependency; final execution remains separate.",
+          "evidence": [
+            {
+              "document_id": "D01-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "No implementation services or minimum implementation term remain outstanding. Billing is annual in advance. The existing subscription remains on its existing terms until 28 February 2027 unless properly varied; this proposed renewal takes effect only following execution. Hypothetical automatic renewals are not additional committed term.",
+              "observation": null
+            }
+          ]
+        }
+      ],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D01-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 4,
+          "quote": "17.2 After the committed initial or renewal term, the subscription renews for periods of 12 months unless either party gives at least 30 days notice before the relevant term ends. An outstanding minimum implementation term remains enforceable unless expressly amended.",
+          "observation": null
+        },
+        {
+          "document_id": "D01-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "No implementation services or minimum implementation term remain outstanding. Billing is annual in advance. The existing subscription remains on its existing terms until 28 February 2027 unless properly varied; this proposed renewal takes effect only following execution. Hypothetical automatic renewals are not additional committed term.",
+          "observation": null
+        }
+      ],
+      "rationale": "The conditional commercial Order Form establishes no outstanding implementation minimum. Counsel can recommend the 30-day fallback without a specialist dependency; final execution remains separate.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D01-R3",
+      "classification": "within_fallback",
+      "meaning": "The current technical assessment expressly supports the configuration, continuing contractual 45-day export obligation and relevant post-termination period. Reliance expiry is not promise expiry; revalidation is needed on relevant expiry or material change before execution.",
+      "rule_ids": [
+        "MW-EXIT-01",
+        "MW-AUTH-01"
+      ],
+      "action": "accept",
+      "route_id": "EXIT-45",
+      "response_terms": "Recommend the requested wording on the evidenced policy route.",
+      "counter_language": null,
+      "commercial_terms": null,
+      "conditions": [
+        {
+          "policy_condition": "Current scoped capability assessment expressly covers the contemplated service configuration and continuing contractual obligation, including the relevant post-termination window",
+          "state": "met",
+          "explanation": "The current technical assessment expressly supports the configuration, continuing contractual 45-day export obligation and relevant post-termination period. Reliance expiry is not promise expiry; revalidation is needed on relevant expiry or material change before execution.",
+          "evidence": [
+            {
+              "document_id": "D01-SERVICE",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "For Fenbrook Research Ltd on the contemplated Standard configuration, Morrowgate supports the proposed continuing obligation to maintain a restricted encrypted export package for collection for 45 calendar days after termination, including termination during or at the end of the proposed 1 March 2027 to 28 February 2029 renewal.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-SERVICE",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Production access ends at termination. Production data is deleted within 30 days apart from that restricted export package, which is deleted after day 45. Backup expiry remains within 90 days. These capabilities cover the relevant post-termination period, not temporary access to a feature.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-SERVICE",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Prepared by Iona Reed, Solutions Engineer; technically reviewed by Owen Marsh, Service Delivery Owner, on 1 February 2027. Reliance for the negotiating decision is valid until 30 June 2027; that reliance period does not limit the duration of the contractual promise assessed. Revalidate relevant capability before execution if evidence expires or configuration, commercial terms or technical facts materially change. This is a technical assessment, not formal specialist concession approval.",
+              "observation": null
+            },
+            {
+              "document_id": "MW-DPS-1",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Production deletion is within 30 days after termination. A restricted export package may be held for the collection period expressly agreed under clause 18.2. Backup expiry is within 90 days; production and backup systems are distinct.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Production access ends at termination, production deletion has only the agreed export exception and backup expiry is unchanged",
+          "state": "met",
+          "explanation": "The current technical assessment expressly supports the configuration, continuing contractual 45-day export obligation and relevant post-termination period. Reliance expiry is not promise expiry; revalidation is needed on relevant expiry or material change before execution.",
+          "evidence": [
+            {
+              "document_id": "D01-SERVICE",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "For Fenbrook Research Ltd on the contemplated Standard configuration, Morrowgate supports the proposed continuing obligation to maintain a restricted encrypted export package for collection for 45 calendar days after termination, including termination during or at the end of the proposed 1 March 2027 to 28 February 2029 renewal.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-SERVICE",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Production access ends at termination. Production data is deleted within 30 days apart from that restricted export package, which is deleted after day 45. Backup expiry remains within 90 days. These capabilities cover the relevant post-termination period, not temporary access to a feature.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-SERVICE",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Prepared by Iona Reed, Solutions Engineer; technically reviewed by Owen Marsh, Service Delivery Owner, on 1 February 2027. Reliance for the negotiating decision is valid until 30 June 2027; that reliance period does not limit the duration of the contractual promise assessed. Revalidate relevant capability before execution if evidence expires or configuration, commercial terms or technical facts materially change. This is a technical assessment, not formal specialist concession approval.",
+              "observation": null
+            },
+            {
+              "document_id": "MW-DPS-1",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Production deletion is within 30 days after termination. A restricted export package may be held for the collection period expressly agreed under clause 18.2. Backup expiry is within 90 days; production and backup systems are distinct.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Revalidate if reliance validity expires or material facts change before execution",
+          "state": "met",
+          "explanation": "The current technical assessment expressly supports the configuration, continuing contractual 45-day export obligation and relevant post-termination period. Reliance expiry is not promise expiry; revalidation is needed on relevant expiry or material change before execution.",
+          "evidence": [
+            {
+              "document_id": "D01-SERVICE",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "For Fenbrook Research Ltd on the contemplated Standard configuration, Morrowgate supports the proposed continuing obligation to maintain a restricted encrypted export package for collection for 45 calendar days after termination, including termination during or at the end of the proposed 1 March 2027 to 28 February 2029 renewal.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-SERVICE",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Production access ends at termination. Production data is deleted within 30 days apart from that restricted export package, which is deleted after day 45. Backup expiry remains within 90 days. These capabilities cover the relevant post-termination period, not temporary access to a feature.",
+              "observation": null
+            },
+            {
+              "document_id": "D01-SERVICE",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Prepared by Iona Reed, Solutions Engineer; technically reviewed by Owen Marsh, Service Delivery Owner, on 1 February 2027. Reliance for the negotiating decision is valid until 30 June 2027; that reliance period does not limit the duration of the contractual promise assessed. Revalidate relevant capability before execution if evidence expires or configuration, commercial terms or technical facts materially change. This is a technical assessment, not formal specialist concession approval.",
+              "observation": null
+            },
+            {
+              "document_id": "MW-DPS-1",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Production deletion is within 30 days after termination. A restricted export package may be held for the collection period expressly agreed under clause 18.2. Backup expiry is within 90 days; production and backup systems are distinct.",
+              "observation": null
+            }
+          ]
+        }
+      ],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D01-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 5,
+          "quote": "18.2 The Customer may request a secure export package for collection during 45 days after termination. Production access ends at termination. The restricted export package is retained only for that export window and then deleted; this does not extend the backup cycle in clause 14.2.",
+          "observation": null
+        },
+        {
+          "document_id": "D01-SERVICE",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "For Fenbrook Research Ltd on the contemplated Standard configuration, Morrowgate supports the proposed continuing obligation to maintain a restricted encrypted export package for collection for 45 calendar days after termination, including termination during or at the end of the proposed 1 March 2027 to 28 February 2029 renewal.",
+          "observation": null
+        },
+        {
+          "document_id": "D01-SERVICE",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Production access ends at termination. Production data is deleted within 30 days apart from that restricted export package, which is deleted after day 45. Backup expiry remains within 90 days. These capabilities cover the relevant post-termination period, not temporary access to a feature.",
+          "observation": null
+        },
+        {
+          "document_id": "D01-SERVICE",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Prepared by Iona Reed, Solutions Engineer; technically reviewed by Owen Marsh, Service Delivery Owner, on 1 February 2027. Reliance for the negotiating decision is valid until 30 June 2027; that reliance period does not limit the duration of the contractual promise assessed. Revalidate relevant capability before execution if evidence expires or configuration, commercial terms or technical facts materially change. This is a technical assessment, not formal specialist concession approval.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-DPS-1",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Production deletion is within 30 days after termination. A restricted export package may be held for the collection period expressly agreed under clause 18.2. Backup expiry is within 90 days; production and backup systems are distinct.",
+          "observation": null
+        }
+      ],
+      "rationale": "The current technical assessment expressly supports the configuration, continuing contractual 45-day export obligation and relevant post-termination period. Reliance expiry is not promise expiry; revalidation is needed on relevant expiry or material change before execution.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D01-R4",
+      "classification": "within_standard",
+      "meaning": "Any day to a day does not change excluded days or obligations.",
+      "rule_ids": [
+        "MW-HOUSE-01"
+      ],
+      "action": "accept",
+      "route_id": "STANDARD",
+      "response_terms": "Recommend the requested wording on the evidenced policy route.",
+      "counter_language": null,
+      "commercial_terms": null,
+      "conditions": [],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D01-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 6,
+          "quote": "1.2 Business Day means a day other than Saturday, Sunday or a public holiday in England.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-MSA-1",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Business Day means any day other than Saturday, Sunday or a public holiday in England.",
+          "observation": null
+        }
+      ],
+      "rationale": "Any day to a day does not change excluded days or obligations.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "MW-MSA-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "MW-DPS-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "MW-SLA-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D01-ORDER",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D01-RISK",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D01-SERVICE",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D01-BILLING",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D01-MARKUP",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    }
+  ],
+  "images": [],
+  "findings": [
+    {
+      "category": "cross_document",
+      "explanation": "The \u00a396,000 net renewal commitment establishes fallback eligibility. Historical fees paid establish only an assessment-date cap illustration, not a fixed future cap.",
+      "affected_units": [
+        "D01-R1",
+        "D01-R2",
+        "D01-R3",
+        "D01-R4"
+      ],
+      "evidence": [
+        {
+          "document_id": "D01-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Committed renewal: 1 March 2027 to 28 February 2029, 24 months. Annual undiscounted recurring price: GBP 101,052.63. Total discount: 5%. Annual net committed subscription charge: GBP 96,000.00, rounded to the nearest penny, exclusive of taxes and separate implementation charges.",
+          "observation": null
+        },
+        {
+          "document_id": "D01-BILLING",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Fenbrook Research Ltd paid GBP 96,000 of Subscription Fees between 16 February 2026 and 15 February 2027 under its existing subscription. Taxes and separate implementation charges are excluded. These historical receipts are a separate fact from the proposed renewal commitment.",
+          "observation": null
+        },
+        {
+          "document_id": "D01-BILLING",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Source: receipt ledger FIN-REC-2027-014. Prepared by Hannah Cole, Finance Analyst; reviewed by Nadia Vale, Finance Director, on 15 February 2027. A future liability event uses its own rolling preceding 12-month paid-fees period; GBP 192,000 is only an assessment-date two-times illustration, not a fixed future cap.",
+          "observation": null
+        }
+      ]
+    },
+    {
+      "category": "cross_document",
+      "explanation": "The capability assessment covers the continuing export obligation. Its reliance validity must be rechecked if execution is delayed or material facts change.",
+      "affected_units": [
+        "D01-R1",
+        "D01-R2",
+        "D01-R3",
+        "D01-R4"
+      ],
+      "evidence": [
+        {
+          "document_id": "D01-SERVICE",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "For Fenbrook Research Ltd on the contemplated Standard configuration, Morrowgate supports the proposed continuing obligation to maintain a restricted encrypted export package for collection for 45 calendar days after termination, including termination during or at the end of the proposed 1 March 2027 to 28 February 2029 renewal.",
+          "observation": null
+        },
+        {
+          "document_id": "D01-SERVICE",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Prepared by Iona Reed, Solutions Engineer; technically reviewed by Owen Marsh, Service Delivery Owner, on 1 February 2027. Reliance for the negotiating decision is valid until 30 June 2027; that reliance period does not limit the duration of the contractual promise assessed. Revalidate relevant capability before execution if evidence expires or configuration, commercial terms or technical facts materially change. This is a technical assessment, not formal specialist concession approval.",
+          "observation": null
+        }
+      ]
+    }
+  ],
+  "proposed_status": "ready_to_sign",
+  "sales_summary": [
+    "The four proposed amendments are provisionally supportable on the supplied renewal and capability evidence.",
+    "The liability fallback remains a rolling paid-fees formula, not a fixed future sum.",
+    "No specialist approval is pending on the selected routes; counsel review and final execution remain separate.",
+    "This is a curated demonstration draft; counsel verification, customer agreement and final execution remain separate."
+  ]
+}

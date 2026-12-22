@@ -1,0 +1,52 @@
+{
+  "scope": "Credential-free source-only public candidate; not independent model/legal assurance.",
+  "environment": {
+    "os": "macOS 26.2 ARM64",
+    "python": "3.12.16",
+    "node": "26.5.0",
+    "npm": "11.17.0"
+  },
+  "python": {
+    "passed": 152,
+    "failed": 0,
+    "warnings_reported": 0,
+    "elapsed_seconds": 44.25,
+    "copied_package_after_frontend_build": true,
+    "fresh_runtime": true,
+    "fresh_test_tools": false,
+    "test_tool_qualification": "Existing pytest/ReportLab/HTTPX tools used after fresh runtime site-packages; additional tool install approval timed out."
+  },
+  "frontend": {
+    "passed": 31,
+    "typecheck": "passed",
+    "build": "passed",
+    "fresh_dependencies": "npm ci from public cache, no lifecycle scripts"
+  },
+  "browser": {
+    "twelve_curated_packages": "passed before final cosmetic wording/wordmark refinements",
+    "final_build_screenshot_refresh": "completed: owner supplied eight manual captures; four selected with identical pixels and capture metadata removed",
+    "viewports": [
+      "1366x768",
+      "1440x900"
+    ],
+    "model_calls": 0,
+    "manual_screenshot_scope": [
+      "matter register visible rows",
+      "Ternhaven preferred assessment",
+      "recorded supplementary-amendment Reject override with stale Sales warning",
+      "Cairnwell source viewer page selections 1, 2 and 3"
+    ],
+    "manual_screenshot_limit": "Not an independently measured browser/environment, health endpoint, fresh install or comprehensive interaction test."
+  },
+  "socket_startup": "new listener verification blocked; in-process HTTP and earlier owner baseline launch passed",
+  "runtime_openai_sdk_installed": false,
+  "public_api_live_enable": "rejected",
+  "curated_packages": 12,
+  "matters": 8,
+  "tracker_entries": 28,
+  "supplementary_amendments": 2,
+  "distinct_supporting_sources": 49,
+  "published_model_performance_results": false,
+  "privacy_scan": "No high-confidence secret patterns or original named material markers in explicit candidate allowlist; heuristic only.",
+  "approval": "Public title approved and MIT/CC BY 4.0 approved in principle. Owner publication-rights confirmation and approval of final manifest remain required before push."
+}

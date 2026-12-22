@@ -1,0 +1,308 @@
+{
+  "matter_id": "D-06",
+  "units": [
+    {
+      "price_years": [],
+      "unit_id": "D06-R1",
+      "classification": "outside_playbook",
+      "meaning": "The outstanding implementation minimum makes this fallback unavailable. Retain the baseline notice and separate minimum rather than assume payment of one milestone completes the whole SOW.",
+      "rule_ids": [
+        "MW-TERM-01",
+        "MW-AUTH-01"
+      ],
+      "action": "counter",
+      "route_id": "STANDARD",
+      "response_terms": "After the committed initial or renewal term, the subscription renews for periods of 12 months unless either party gives at least 60 days notice before the relevant term ends. An outstanding minimum implementation term remains enforceable unless expressly amended.",
+      "counter_language": "After the committed initial or renewal term, the subscription renews for periods of 12 months unless either party gives at least 60 days notice before the relevant term ends. An outstanding minimum implementation term remains enforceable unless expressly amended.",
+      "commercial_terms": null,
+      "conditions": [],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D06-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 3,
+          "quote": "17.2 After the committed initial or renewal term, the subscription renews for periods of 12 months unless either party gives at least 30 days notice before the relevant term ends. An outstanding minimum implementation term remains enforceable unless expressly amended.",
+          "observation": null
+        },
+        {
+          "document_id": "D06-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "A separate implementation minimum continues to 31 August 2029 under SOW-26-061. Renewal or termination notice does not itself discharge that minimum.",
+          "observation": null
+        },
+        {
+          "document_id": "D06-SOW",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "SOW-26-061 commits implementation services with a minimum GBP 18000 through 31 August 2029. Milestone A is completed and GBP 6000 has been paid. Phase B remains uncompleted; the remaining GBP 12000 minimum is not discharged.",
+          "observation": null
+        }
+      ],
+      "rationale": "The outstanding implementation minimum makes this fallback unavailable. Retain the baseline notice and separate minimum rather than assume payment of one milestone completes the whole SOW.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D06-R2",
+      "classification": "outside_playbook",
+      "meaning": "No release of the remaining minimum is supplied or authorised by the notice fallback. Restore the clause preserving separately ordered implementation commitments.",
+      "rule_ids": [
+        "MW-TERM-01",
+        "MW-AUTH-01"
+      ],
+      "action": "counter",
+      "route_id": "STANDARD",
+      "response_terms": "The Customer may use the Services during the subscription term for its internal business operations. Implementation services and any minimum implementation term apply only where expressly stated in the Order Form.",
+      "counter_language": "The Customer may use the Services during the subscription term for its internal business operations. Implementation services and any minimum implementation term apply only where expressly stated in the Order Form.",
+      "commercial_terms": null,
+      "conditions": [],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D06-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 4,
+          "quote": "2.1 All minimum implementation commitments are discharged if the Customer terminates or does not renew the subscription.",
+          "observation": null
+        },
+        {
+          "document_id": "D06-SOW",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "SOW-26-061 commits implementation services with a minimum GBP 18000 through 31 August 2029. Milestone A is completed and GBP 6000 has been paid. Phase B remains uncompleted; the remaining GBP 12000 minimum is not discharged.",
+          "observation": null
+        },
+        {
+          "document_id": "D06-SOW",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Prepared by Priya Shaw, Implementation Manager, and reviewed by Joel Mercer on 12 February 2027. There is no release or completed buyout of the remaining minimum in this record.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-MSA-1",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "The Customer may use the Services during the subscription term for its internal business operations. Implementation services and any minimum implementation term apply only where expressly stated in the Order Form.",
+          "observation": null
+        }
+      ],
+      "rationale": "No release of the remaining minimum is supplied or authorised by the notice fallback. Restore the clause preserving separately ordered implementation commitments.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D06-R3",
+      "classification": "outside_playbook",
+      "meaning": "The current S4 evidence supports restricted 30-day export only. An expired S3 note cannot support a 45-day S4 promise or live production access.",
+      "rule_ids": [
+        "MW-EXIT-01",
+        "MW-AUTH-01"
+      ],
+      "action": "counter",
+      "route_id": "STANDARD",
+      "response_terms": "The Customer may request a secure export package for collection during 30 days after termination. Production access ends at termination. The restricted export package is retained only for that export window and then deleted; this does not extend the backup cycle in clause 14.2.",
+      "counter_language": "The Customer may request a secure export package for collection during 30 days after termination. Production access ends at termination. The restricted export package is retained only for that export window and then deleted; this does not extend the backup cycle in clause 14.2.",
+      "commercial_terms": null,
+      "conditions": [],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D06-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 5,
+          "quote": "18.2 The Customer may request a secure export package for collection during 45 days after termination. Production access continues throughout the export collection window. The restricted export package is retained only for that export window and then deleted; this does not extend the backup cycle in clause 14.2.",
+          "observation": null
+        },
+        {
+          "document_id": "D06-TECH-OLD",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "A 45-day restricted export package was assessed for earlier tenant S3 by Iona Reed on 10 December 2026. Reliance ended 31 January 2027. It does not describe tenant S4.",
+          "observation": null
+        },
+        {
+          "document_id": "D06-TECH-NOW",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Iona Reed assessed Standard tenant S4 for the contemplated renewal and relevant post-termination obligations on 12 February 2027; Owen Marsh technically reviewed it. It supports a restricted 30-day export package, no production access after termination, production deletion within 30 days and backup expiry within 90 days.",
+          "observation": null
+        },
+        {
+          "document_id": "D06-TECH-NOW",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "The old tenant S3 archive process is not available for S4. No scoped 45-day export capability or continuing live access has been established. Reliance valid to 30 June 2027; revalidate relevant expiry/material changes before execution. This is capability evidence, not concession approval.",
+          "observation": null
+        }
+      ],
+      "rationale": "The current S4 evidence supports restricted 30-day export only. An expired S3 note cannot support a 45-day S4 promise or live production access.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "MW-MSA-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "MW-DPS-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "MW-SLA-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D06-ORDER",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D06-SOW",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D06-TECH-OLD",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D06-TECH-NOW",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D06-SALES",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D06-MARKUP",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    }
+  ],
+  "images": [],
+  "findings": [
+    {
+      "category": "cross_document",
+      "explanation": "Payment of one \u00a36,000 milestone does not discharge the \u00a312,000 implementation minimum that continues through August 2029.",
+      "affected_units": [
+        "D06-R1",
+        "D06-R2",
+        "D06-R3"
+      ],
+      "evidence": [
+        {
+          "document_id": "D06-SOW",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "SOW-26-061 commits implementation services with a minimum GBP 18000 through 31 August 2029. Milestone A is completed and GBP 6000 has been paid. Phase B remains uncompleted; the remaining GBP 12000 minimum is not discharged.",
+          "observation": null
+        },
+        {
+          "document_id": "D06-SOW",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Prepared by Priya Shaw, Implementation Manager, and reviewed by Joel Mercer on 12 February 2027. There is no release or completed buyout of the remaining minimum in this record.",
+          "observation": null
+        },
+        {
+          "document_id": "D06-SALES",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Sales to Legal, 12 February 2027: onboarding was paid, so we should be able to let the customer leave on 30 days notice and waive implementation commitments. The old export note should cover 45 days of live access for migration.",
+          "observation": null
+        }
+      ]
+    },
+    {
+      "category": "cross_document",
+      "explanation": "The expired S3 export assessment does not cover tenant S4. Current evidence supports restricted 30-day exports only.",
+      "affected_units": [
+        "D06-R1",
+        "D06-R2",
+        "D06-R3"
+      ],
+      "evidence": [
+        {
+          "document_id": "D06-TECH-OLD",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "A 45-day restricted export package was assessed for earlier tenant S3 by Iona Reed on 10 December 2026. Reliance ended 31 January 2027. It does not describe tenant S4.",
+          "observation": null
+        },
+        {
+          "document_id": "D06-TECH-NOW",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Iona Reed assessed Standard tenant S4 for the contemplated renewal and relevant post-termination obligations on 12 February 2027; Owen Marsh technically reviewed it. It supports a restricted 30-day export package, no production access after termination, production deletion within 30 days and backup expiry within 90 days.",
+          "observation": null
+        }
+      ]
+    },
+    {
+      "category": "cross_document",
+      "explanation": "Production access, restricted export collection, backup expiry and implementation payments are distinct obligations. The proposed exit package cannot merge or waive them.",
+      "affected_units": [
+        "D06-R1",
+        "D06-R2",
+        "D06-R3"
+      ],
+      "evidence": [
+        {
+          "document_id": "D06-TECH-NOW",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Iona Reed assessed Standard tenant S4 for the contemplated renewal and relevant post-termination obligations on 12 February 2027; Owen Marsh technically reviewed it. It supports a restricted 30-day export package, no production access after termination, production deletion within 30 days and backup expiry within 90 days.",
+          "observation": null
+        },
+        {
+          "document_id": "D06-SALES",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Sales to Legal, 12 February 2027: onboarding was paid, so we should be able to let the customer leave on 30 days notice and waive implementation commitments. The old export note should cover 45 days of live access for migration.",
+          "observation": null
+        }
+      ]
+    }
+  ],
+  "proposed_status": "negotiate",
+  "sales_summary": [
+    "The renewal, implementation and exit amendments require protective counters.",
+    "The \u00a312,000 implementation minimum remains outstanding, and current tenant evidence supports restricted 30-day exports rather than continuing production access.",
+    "No release or additional export capability should be inferred from the paid milestone or expired assessment.",
+    "This is a curated demonstration draft; counsel verification, customer agreement and final execution remain separate."
+  ]
+}

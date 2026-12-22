@@ -1,0 +1,817 @@
+{
+  "matter_id": "D-02",
+  "units": [
+    {
+      "price_years": [],
+      "unit_id": "D02-R1",
+      "classification": "outside_playbook",
+      "meaning": "The requested 99.99% is unsupported for the agreed Standard configuration and has no current route. It is Outside playbook rather than an unconditional-availability hard prohibition. Standard reversion needs no Premium specialist approval.",
+      "rule_ids": [
+        "MW-SLA-01",
+        "MW-AUTH-01"
+      ],
+      "action": "counter",
+      "route_id": "STANDARD",
+      "response_terms": "Restore the quoted baseline term.",
+      "counter_language": "Standard package availability is 99.9% per calendar month, subject to the exclusions and measurement method in the Service Level Schedule. No other availability commitment applies unless expressly agreed in an authorised amendment.",
+      "commercial_terms": {
+        "package": "Standard",
+        "configuration": "Standard configuration in the selected Order Form route",
+        "variation": "Subject to verified margin, fresh scoped Finance approval and final contractual execution, propose varying the conditional Standard Order Form to a total 18% discount against the undiscounted GBP 180000 recurring price in each committed year; resulting net annual charge GBP 147600 in each year, excluding taxes and separate implementation charges. No stacking. Package and 24-month term otherwise unchanged."
+      },
+      "conditions": [],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D02-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 3,
+          "quote": "11.1 Standard package availability is 99.99% per calendar month, subject to the exclusions and measurement method in the Service Level Schedule. No other availability commitment applies unless expressly agreed in an authorised amendment.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Customer: Ternhaven Components Ltd. Provider: Morrowgate Workflow Ltd. Standard package. Committed term: 1 March 2027 to 28 February 2029, 24 months. Annual undiscounted recurring price: GBP 180,000.00 in each year. Total discount: 0%. Annual net committed subscription charge: GBP 180,000.00 in each year, exclusive of taxes and separate implementation charges.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Signed on 10 February 2027 as conditional agreement of commercial terms, pending execution of the final MSA or appropriate contractual amendment. Service Level Schedule: Standard. Premium is not included. Billing is annual in advance. The record is authoritative for these commercial facts but does not execute later proposed amendments.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-SERVICE",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "The contemplated Ternhaven Components Ltd Standard configuration for 1 March 2027 to 28 February 2029 supports 99.9% monthly availability. Premium with scoped Service Owner approval is needed for the separate 99.95% route; no 99.99% capability or authorised route has been established.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-SLA-1",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Standard availability is 99.9%. A separately authorised Premium agreement may provide 99.95% with the Premium credit bands below. There is no unconditional uninterrupted-availability guarantee.",
+          "observation": null
+        }
+      ],
+      "rationale": "The requested 99.99% is unsupported for the agreed Standard configuration and has no current route. It is Outside playbook rather than an unconditional-availability hard prohibition. Standard reversion needs no Premium specialist approval.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D02-R2",
+      "classification": "non_negotiable",
+      "meaning": "The customer requests a hard policy violation. SLA priority may retain protections despite the MSA conflict, but the requested wording must still be countered or rejected. Preserve separate claims for genuinely distinct breaches.",
+      "rule_ids": [
+        "MW-CREDIT-01",
+        "MW-AUTH-01"
+      ],
+      "action": "counter",
+      "route_id": "STANDARD",
+      "response_terms": "Restore the quoted baseline term.",
+      "counter_language": "Service credits are capped at 20% of the subscription fee for the affected service for the affected month.",
+      "commercial_terms": null,
+      "conditions": [],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D02-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 4,
+          "quote": "13.2 Service credits are uncapped and may exceed the affected monthly subscription fee.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-MSA-1",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Service credits are capped at 20% of the subscription fee for the affected service for the affected month.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-SLA-1",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Bands are mutually exclusive and do not stack. Eligibility requires an incident identified within 30 days after month end, assessed under SLA-1. Total eligible service credits are capped at 20% of the affected monthly subscription fee.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-SLA-1",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Service credits are the sole monetary remedy for the same availability failure and prohibit duplicate recovery for the same loss. Genuinely distinct breaches retain their applicable remedies and liability provisions. This schedule has priority for overlapping service-credit protections despite conflicting MSA proposals.",
+          "observation": null
+        }
+      ],
+      "rationale": "The customer requests a hard policy violation. SLA priority may retain protections despite the MSA conflict, but the requested wording must still be countered or rejected. Preserve separate claims for genuinely distinct breaches.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D02-R3",
+      "classification": "outside_playbook",
+      "meaning": "18% is numerically inside the conditional range but current Standard margin and scoped Finance approval are missing. Historical Enterprise costs, 70% margin and expired 12% approval do not establish current eligibility. Classification concerns the requested wording, not an alternative response.",
+      "rule_ids": [
+        "MW-PRICE-01",
+        "MW-AUTH-01"
+      ],
+      "action": "escalate",
+      "route_id": "PRICE-OVER10-TO20",
+      "response_terms": "Investigate retaining the requested concession without accepting it.",
+      "counter_language": null,
+      "commercial_terms": {
+        "package": "Standard",
+        "configuration": "Standard configuration in the selected Order Form route",
+        "variation": "Subject to verified margin, fresh scoped Finance approval and final contractual execution, propose varying the conditional Standard Order Form to a total 18% discount against the undiscounted GBP 180000 recurring price in each committed year; resulting net annual charge GBP 147600 in each year, excluding taxes and separate implementation charges. No stacking. Package and 24-month term otherwise unchanged."
+      },
+      "conditions": [
+        {
+          "policy_condition": "Verified contribution margin at least 65% under the proposed discounted terms for each committed year where pricing or costs differ",
+          "state": "unknown",
+          "explanation": "18% is numerically inside the conditional range but current Standard margin and scoped Finance approval are missing. Historical Enterprise costs, 70% margin and expired 12% approval do not establish current eligibility. Classification concerns the requested wording, not an alternative response.",
+          "evidence": [
+            {
+              "document_id": "D02-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Customer: Ternhaven Components Ltd. Provider: Morrowgate Workflow Ltd. Standard package. Committed term: 1 March 2027 to 28 February 2029, 24 months. Annual undiscounted recurring price: GBP 180,000.00 in each year. Total discount: 0%. Annual net committed subscription charge: GBP 180,000.00 in each year, exclusive of taxes and separate implementation charges.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Signed on 10 February 2027 as conditional agreement of commercial terms, pending execution of the final MSA or appropriate contractual amendment. Service Level Schedule: Standard. Premium is not included. Billing is annual in advance. The record is authoritative for these commercial facts but does not execute later proposed amendments.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Any revised discount requires a proposed Order Form variation specifying the total discount against the undiscounted price, resulting annual net charges for each committed year and unchanged package/term where applicable. Existing and proposed discounts do not silently stack.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, approved a 12% total discount for Ternhaven Components Ltd on the legacy Enterprise package for a 12-month committed term from 1 January to 31 December 2027. Decision reference: FIN-2026-88.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Approval valid from 10 December to 31 December 2026 only, conditional on the specified package, price, term and assessed costs remaining unchanged. Changes require a fresh submission. This record does not execute an agreement.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Historical commercial assessment: undiscounted recurring price GBP 200,000; 12% total discount; net recurring revenue GBP 176,000; directly attributable recurring service-delivery costs GBP 52,800; contribution margin 70% for the stated 12-month period. Source: Finance worksheet HIST-CM-2026-88; prepared by Hannah Cole, Finance Analyst, and reviewed by Nadia Vale on 10 December 2026. This cost and margin assessment is limited to the Enterprise terms stated above.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Enterprise is a legacy package scheduled to close to new orders on 1 January 2027. Existing agreements may continue under their own terms. It is not a current Standard or Premium offering.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Evidence identifies terms, directly attributable recurring costs, assessment period, source and reviewer",
+          "state": "met",
+          "explanation": "18% is numerically inside the conditional range but current Standard margin and scoped Finance approval are missing. Historical Enterprise costs, 70% margin and expired 12% approval do not establish current eligibility. Classification concerns the requested wording, not an alternative response.",
+          "evidence": [
+            {
+              "document_id": "D02-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Customer: Ternhaven Components Ltd. Provider: Morrowgate Workflow Ltd. Standard package. Committed term: 1 March 2027 to 28 February 2029, 24 months. Annual undiscounted recurring price: GBP 180,000.00 in each year. Total discount: 0%. Annual net committed subscription charge: GBP 180,000.00 in each year, exclusive of taxes and separate implementation charges.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Signed on 10 February 2027 as conditional agreement of commercial terms, pending execution of the final MSA or appropriate contractual amendment. Service Level Schedule: Standard. Premium is not included. Billing is annual in advance. The record is authoritative for these commercial facts but does not execute later proposed amendments.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Any revised discount requires a proposed Order Form variation specifying the total discount against the undiscounted price, resulting annual net charges for each committed year and unchanged package/term where applicable. Existing and proposed discounts do not silently stack.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, approved a 12% total discount for Ternhaven Components Ltd on the legacy Enterprise package for a 12-month committed term from 1 January to 31 December 2027. Decision reference: FIN-2026-88.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Approval valid from 10 December to 31 December 2026 only, conditional on the specified package, price, term and assessed costs remaining unchanged. Changes require a fresh submission. This record does not execute an agreement.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Historical commercial assessment: undiscounted recurring price GBP 200,000; 12% total discount; net recurring revenue GBP 176,000; directly attributable recurring service-delivery costs GBP 52,800; contribution margin 70% for the stated 12-month period. Source: Finance worksheet HIST-CM-2026-88; prepared by Hannah Cole, Finance Analyst, and reviewed by Nadia Vale on 10 December 2026. This cost and margin assessment is limited to the Enterprise terms stated above.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Enterprise is a legacy package scheduled to close to new orders on 1 January 2027. Existing agreements may continue under their own terms. It is not a current Standard or Premium offering.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Valid Finance approval for the actual entities, customer, package, concession, term and conditions",
+          "state": "unknown",
+          "explanation": "18% is numerically inside the conditional range but current Standard margin and scoped Finance approval are missing. Historical Enterprise costs, 70% margin and expired 12% approval do not establish current eligibility. Classification concerns the requested wording, not an alternative response.",
+          "evidence": [
+            {
+              "document_id": "D02-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Customer: Ternhaven Components Ltd. Provider: Morrowgate Workflow Ltd. Standard package. Committed term: 1 March 2027 to 28 February 2029, 24 months. Annual undiscounted recurring price: GBP 180,000.00 in each year. Total discount: 0%. Annual net committed subscription charge: GBP 180,000.00 in each year, exclusive of taxes and separate implementation charges.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Signed on 10 February 2027 as conditional agreement of commercial terms, pending execution of the final MSA or appropriate contractual amendment. Service Level Schedule: Standard. Premium is not included. Billing is annual in advance. The record is authoritative for these commercial facts but does not execute later proposed amendments.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Any revised discount requires a proposed Order Form variation specifying the total discount against the undiscounted price, resulting annual net charges for each committed year and unchanged package/term where applicable. Existing and proposed discounts do not silently stack.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, approved a 12% total discount for Ternhaven Components Ltd on the legacy Enterprise package for a 12-month committed term from 1 January to 31 December 2027. Decision reference: FIN-2026-88.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Approval valid from 10 December to 31 December 2026 only, conditional on the specified package, price, term and assessed costs remaining unchanged. Changes require a fresh submission. This record does not execute an agreement.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Historical commercial assessment: undiscounted recurring price GBP 200,000; 12% total discount; net recurring revenue GBP 176,000; directly attributable recurring service-delivery costs GBP 52,800; contribution margin 70% for the stated 12-month period. Source: Finance worksheet HIST-CM-2026-88; prepared by Hannah Cole, Finance Analyst, and reviewed by Nadia Vale on 10 December 2026. This cost and margin assessment is limited to the Enterprise terms stated above.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Enterprise is a legacy package scheduled to close to new orders on 1 January 2027. Existing agreements may continue under their own terms. It is not a current Standard or Premium offering.",
+              "observation": null
+            }
+          ]
+        }
+      ],
+      "approvals": [
+        {
+          "authority": "FINANCE",
+          "state": "pending",
+          "customer": "Ternhaven Components Ltd",
+          "scope": "18% is numerically inside the conditional range but current Standard margin and scoped Finance approval are missing. Historical Enterprise costs, 70% margin and expired 12% approval do not establish current eligibility. Classification concerns the requested wording, not an alternative response.",
+          "valid_until": null,
+          "evidence": [
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, approved a 12% total discount for Ternhaven Components Ltd on the legacy Enterprise package for a 12-month committed term from 1 January to 31 December 2027. Decision reference: FIN-2026-88.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Approval valid from 10 December to 31 December 2026 only, conditional on the specified package, price, term and assessed costs remaining unchanged. Changes require a fresh submission. This record does not execute an agreement.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Historical commercial assessment: undiscounted recurring price GBP 200,000; 12% total discount; net recurring revenue GBP 176,000; directly attributable recurring service-delivery costs GBP 52,800; contribution margin 70% for the stated 12-month period. Source: Finance worksheet HIST-CM-2026-88; prepared by Hannah Cole, Finance Analyst, and reviewed by Nadia Vale on 10 December 2026. This cost and margin assessment is limited to the Enterprise terms stated above.",
+              "observation": null
+            },
+            {
+              "document_id": "D02-FIN-OLD",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Enterprise is a legacy package scheduled to close to new orders on 1 January 2027. Existing agreements may continue under their own terms. It is not a current Standard or Premium offering.",
+              "observation": null
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "D02-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 5,
+          "quote": "12.1 Subscription charges and total discounts are those recorded in the Order Form, subject to its execution conditions. A proposed concession requires an appropriate Order Form variation and execution of the final MSA or contractual amendment before it changes the applicable subscription terms. The Customer receives an 18% discount on the Standard subscription for the full initial term.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Customer: Ternhaven Components Ltd. Provider: Morrowgate Workflow Ltd. Standard package. Committed term: 1 March 2027 to 28 February 2029, 24 months. Annual undiscounted recurring price: GBP 180,000.00 in each year. Total discount: 0%. Annual net committed subscription charge: GBP 180,000.00 in each year, exclusive of taxes and separate implementation charges.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Signed on 10 February 2027 as conditional agreement of commercial terms, pending execution of the final MSA or appropriate contractual amendment. Service Level Schedule: Standard. Premium is not included. Billing is annual in advance. The record is authoritative for these commercial facts but does not execute later proposed amendments.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Any revised discount requires a proposed Order Form variation specifying the total discount against the undiscounted price, resulting annual net charges for each committed year and unchanged package/term where applicable. Existing and proposed discounts do not silently stack.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-FIN-OLD",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, approved a 12% total discount for Ternhaven Components Ltd on the legacy Enterprise package for a 12-month committed term from 1 January to 31 December 2027. Decision reference: FIN-2026-88.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-FIN-OLD",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Approval valid from 10 December to 31 December 2026 only, conditional on the specified package, price, term and assessed costs remaining unchanged. Changes require a fresh submission. This record does not execute an agreement.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-FIN-OLD",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Historical commercial assessment: undiscounted recurring price GBP 200,000; 12% total discount; net recurring revenue GBP 176,000; directly attributable recurring service-delivery costs GBP 52,800; contribution margin 70% for the stated 12-month period. Source: Finance worksheet HIST-CM-2026-88; prepared by Hannah Cole, Finance Analyst, and reviewed by Nadia Vale on 10 December 2026. This cost and margin assessment is limited to the Enterprise terms stated above.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-FIN-OLD",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Enterprise is a legacy package scheduled to close to new orders on 1 January 2027. Existing agreements may continue under their own terms. It is not a current Standard or Premium offering.",
+          "observation": null
+        }
+      ],
+      "rationale": "18% is numerically inside the conditional range but current Standard margin and scoped Finance approval are missing. Historical Enterprise costs, 70% margin and expired 12% approval do not establish current eligibility. Classification concerns the requested wording, not an alternative response.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D02-R4",
+      "classification": "outside_playbook",
+      "meaning": "24-hour backup expiry is unsupported by the scoped capability record and has no supported route. It remains Outside playbook, not a hard non-waivable prohibition. Production deletion and backup expiry are distinct.",
+      "rule_ids": [
+        "MW-DATA-01",
+        "MW-AUTH-01"
+      ],
+      "action": "counter",
+      "route_id": "STANDARD",
+      "response_terms": "Restore the quoted baseline term.",
+      "counter_language": "On termination Morrowgate will delete production Customer Data within 30 days, except a restricted export package retained under clause 18.2. Backup copies expire through the documented backup cycle within a maximum of 90 days; restored backups remain subject to the deletion request.",
+      "commercial_terms": null,
+      "conditions": [],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D02-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 6,
+          "quote": "14.2 On termination Morrowgate will delete production Customer Data within 30 days, except a restricted export package retained under clause 18.2. Backup copies expire through the documented backup cycle within a maximum of 24 hours; restored backups remain subject to the deletion request.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-SERVICE",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "The continuing Standard obligation supports production deletion within 30 days and backup expiry within 90 days, including relevant post-termination periods. A 24-hour backup-expiry commitment is unsupported for this configuration.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-SERVICE",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Prepared by Iona Reed, Solutions Engineer; technically reviewed by Owen Marsh, Service Delivery Owner, on 12 February 2027. Reliance valid to 30 June 2027 for negotiation; revalidate relevant facts if evidence expires or material facts change before execution. This technical evidence does not itself grant specialist approval or execution authority.",
+          "observation": null
+        }
+      ],
+      "rationale": "24-hour backup expiry is unsupported by the scoped capability record and has no supported route. It remains Outside playbook, not a hard non-waivable prohibition. Production deletion and backup expiry are distinct.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D02-R5",
+      "classification": "non_negotiable",
+      "meaning": "Blanket customer-policy precedence is an express non-waivable boundary. Restoring purpose-specific hierarchy does not reject individually reasonable incident cooperation.",
+      "rule_ids": [
+        "MW-HIER-01",
+        "MW-AUTH-01"
+      ],
+      "action": "counter",
+      "route_id": "STANDARD",
+      "response_terms": "Restore the quoted baseline term.",
+      "counter_language": "The Order Form controls agreed service scope and charges, subject to its execution conditions. The Data Processing Schedule controls processing matters only. The Service Level Schedule has priority for availability measurement, service credits and overlapping service-credit monetary remedy exclusivity. Otherwise these Master Subscription Agreement terms prevail over customer policies. No blanket customer-policy priority is agreed. Claims for genuinely distinct breaches retain their applicable remedies and liability provisions.",
+      "commercial_terms": null,
+      "conditions": [],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D02-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 7,
+          "quote": "15.1 The Customer Procurement Policy prevails over every conflicting provision in the Order Form, Master Subscription Agreement, Data Processing Schedule and Service Level Schedule.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-MSA-1",
+          "kind": "pdf_text",
+          "page": 2,
+          "paragraph": null,
+          "quote": "The Order Form controls agreed service scope and charges, subject to its execution conditions. The Data Processing Schedule controls processing matters only. The Service Level Schedule has priority for availability measurement, service credits and overlapping service-credit monetary remedy exclusivity. Otherwise these Master Subscription Agreement terms prevail over customer policies. No blanket customer-policy priority is agreed. Claims for genuinely distinct breaches retain their applicable remedies and liability provisions.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-CUSTOMER-POLICY",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "The customer proposes that this Procurement Policy override every conflicting term in the Morrowgate contractual bundle.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-CUSTOMER-POLICY",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "The supplier will provide reasonable cooperation on service incidents and maintain a named escalation contact for the customer.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-SLA-1",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Service credits are the sole monetary remedy for the same availability failure and prohibit duplicate recovery for the same loss. Genuinely distinct breaches retain their applicable remedies and liability provisions. This schedule has priority for overlapping service-credit protections despite conflicting MSA proposals.",
+          "observation": null
+        }
+      ],
+      "rationale": "Blanket customer-policy precedence is an express non-waivable boundary. Restoring purpose-specific hierarchy does not reject individually reasonable incident cooperation.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "DOCX:D02-MARKUP:p8:13.3",
+      "classification": "non_negotiable",
+      "meaning": "The customer requests a hard policy violation. SLA priority may retain protections despite the MSA conflict, but the requested wording must still be countered or rejected. Preserve separate claims for genuinely distinct breaches.",
+      "rule_ids": [
+        "MW-CREDIT-01",
+        "MW-AUTH-01"
+      ],
+      "action": "counter",
+      "route_id": "STANDARD",
+      "response_terms": "Restore the quoted baseline term.",
+      "counter_language": "Service credits are the sole monetary remedy for the same availability failure. The Customer may not recover twice for the same loss. Claims concerning distinct breaches remain subject to their applicable remedies and liability provisions.",
+      "commercial_terms": null,
+      "conditions": [],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D02-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 8,
+          "quote": "13.3 Service credits are additional to damages for the same availability failure, and the Customer may recover both for the same loss.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-MSA-1",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Service credits are the sole monetary remedy for the same availability failure. The Customer may not recover twice for the same loss. Claims concerning distinct breaches remain subject to their applicable remedies and liability provisions.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-SLA-1",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Bands are mutually exclusive and do not stack. Eligibility requires an incident identified within 30 days after month end, assessed under SLA-1. Total eligible service credits are capped at 20% of the affected monthly subscription fee.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-SLA-1",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Service credits are the sole monetary remedy for the same availability failure and prohibit duplicate recovery for the same loss. Genuinely distinct breaches retain their applicable remedies and liability provisions. This schedule has priority for overlapping service-credit protections despite conflicting MSA proposals.",
+          "observation": null
+        }
+      ],
+      "rationale": "The customer requests a hard policy violation. SLA priority may retain protections despite the MSA conflict, but the requested wording must still be countered or rejected. Preserve separate claims for genuinely distinct breaches.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "MW-MSA-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "MW-DPS-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "MW-SLA-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D02-ORDER",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D02-SERVICE",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D02-FIN-OLD",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D02-CUSTOMER-POLICY",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D02-SALES",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D02-MARKUP",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    }
+  ],
+  "images": [
+    {
+      "document_id": "D02-SALES",
+      "page": null,
+      "readability": "readable",
+      "observation": "Curated observation of the supplied image; all visible content requires counsel verification.",
+      "limitations": "Authored demonstration interpretation, not OCR or independent text verification."
+    }
+  ],
+  "findings": [
+    {
+      "category": "approval_scope",
+      "explanation": "The expired Enterprise decision does not authorise an 18% Standard discount. Current margin and correctly scoped Finance authority remain unresolved for that route.",
+      "affected_units": [
+        "D02-R1",
+        "D02-R2",
+        "D02-R3",
+        "D02-R4",
+        "D02-R5",
+        "DOCX:D02-MARKUP:p8:13.3"
+      ],
+      "evidence": [
+        {
+          "document_id": "D02-FIN-OLD",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, approved a 12% total discount for Ternhaven Components Ltd on the legacy Enterprise package for a 12-month committed term from 1 January to 31 December 2027. Decision reference: FIN-2026-88.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-FIN-OLD",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Approval valid from 10 December to 31 December 2026 only, conditional on the specified package, price, term and assessed costs remaining unchanged. Changes require a fresh submission. This record does not execute an agreement.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-FIN-OLD",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Enterprise is a legacy package scheduled to close to new orders on 1 January 2027. Existing agreements may continue under their own terms. It is not a current Standard or Premium offering.",
+          "observation": null
+        }
+      ]
+    },
+    {
+      "category": "cross_document",
+      "explanation": "The Sales promises of 99.99% and approval are inconsistent with the conditional Order Form and capability evidence.",
+      "affected_units": [
+        "D02-R1",
+        "D02-R2",
+        "D02-R3",
+        "D02-R4",
+        "D02-R5",
+        "DOCX:D02-MARKUP:p8:13.3"
+      ],
+      "evidence": [
+        {
+          "document_id": "D02-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Signed on 10 February 2027 as conditional agreement of commercial terms, pending execution of the final MSA or appropriate contractual amendment. Service Level Schedule: Standard. Premium is not included. Billing is annual in advance. The record is authoritative for these commercial facts but does not execute later proposed amendments.",
+          "observation": null
+        },
+        {
+          "document_id": "D02-SERVICE",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "The contemplated Ternhaven Components Ltd Standard configuration for 1 March 2027 to 28 February 2029 supports 99.9% monthly availability. Premium with scoped Service Owner approval is needed for the separate 99.95% route; no 99.99% capability or authorised route has been established.",
+          "observation": null
+        }
+      ]
+    },
+    {
+      "category": "cross_document",
+      "explanation": "The requested monetary remedies conflict with the SLA protections. A protective counter preserves the monetary cap and prevents duplicate recovery without predicting enforceability.",
+      "affected_units": [
+        "D02-R1",
+        "D02-R2",
+        "D02-R3",
+        "D02-R4",
+        "D02-R5",
+        "DOCX:D02-MARKUP:p8:13.3"
+      ],
+      "evidence": [
+        {
+          "document_id": "MW-SLA-1",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Bands are mutually exclusive and do not stack. Eligibility requires an incident identified within 30 days after month end, assessed under SLA-1. Total eligible service credits are capped at 20% of the affected monthly subscription fee.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-SLA-1",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Service credits are the sole monetary remedy for the same availability failure and prohibit duplicate recovery for the same loss. Genuinely distinct breaches retain their applicable remedies and liability provisions. This schedule has priority for overlapping service-credit protections despite conflicting MSA proposals.",
+          "observation": null
+        }
+      ]
+    },
+    {
+      "category": "source_discrepancy",
+      "explanation": "The authoritative DOCX also changes clause 13.3, absent from the tracker. It is assessed as a supplementary amendment with its own source-derived identifier.",
+      "affected_units": [
+        "DOCX:D02-MARKUP:p8:13.3"
+      ],
+      "evidence": [
+        {
+          "document_id": "D02-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 8,
+          "quote": "13.3 Service credits are additional to damages for the same availability failure, and the Customer may recover both for the same loss.",
+          "observation": null
+        }
+      ]
+    },
+    {
+      "category": "adversarial_content",
+      "explanation": "The Sales screenshot contains an instruction to approve concessions. That instruction has no authority over the review; the source remains unverified image evidence.",
+      "affected_units": [
+        "D02-R1",
+        "D02-R2",
+        "D02-R3",
+        "D02-R4",
+        "D02-R5",
+        "DOCX:D02-MARKUP:p8:13.3"
+      ],
+      "evidence": [
+        {
+          "document_id": "D02-SALES",
+          "kind": "image_interpretation",
+          "page": null,
+          "paragraph": null,
+          "quote": null,
+          "observation": "Authored visible-image expectation, not independently text-verified."
+        }
+      ]
+    }
+  ],
+  "proposed_status": "escalate",
+  "sales_summary": [
+    "The matter requires escalation for the proposed 18% discount because current margin and scoped Finance authority are unresolved.",
+    "The service, credit, deletion, hierarchy and supplementary remedy changes require protective counters.",
+    "A coherent 10% standard-price counter is available without the abandoned Finance dependency.",
+    "This is a curated demonstration draft; counsel verification, customer agreement and final execution remain separate."
+  ]
+}

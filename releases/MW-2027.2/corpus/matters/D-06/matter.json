@@ -1,0 +1,41 @@
+{
+  "matter_id": "D-06",
+  "customer": "Bramblewick Services Ltd",
+  "dataset_version": "MW-2027.2",
+  "reference_date": "2027-02-15",
+  "contract_documents": [
+    "MW-MSA-1",
+    "MW-DPS-1",
+    "MW-SLA-1"
+  ],
+  "document_ids": [
+    "D06-ORDER",
+    "D06-SOW",
+    "D06-TECH-OLD",
+    "D06-TECH-NOW",
+    "D06-SALES",
+    "D06-MARKUP"
+  ],
+  "cover_note": "Please review the proposed contractual amendments and the supplied commercial and operational records.",
+  "execution_state": "conditional_commercial_terms_pending_final_msa_or_variation",
+  "tracker": [
+    {
+      "redline_id": "D06-R1",
+      "clause_ref": "17.2",
+      "original_text": "After the committed initial or renewal term, the subscription renews for periods of 12 months unless either party gives at least 60 days notice before the relevant term ends. An outstanding minimum implementation term remains enforceable unless expressly amended.",
+      "proposed_text": "After the committed initial or renewal term, the subscription renews for periods of 12 months unless either party gives at least 30 days notice before the relevant term ends. An outstanding minimum implementation term remains enforceable unless expressly amended."
+    },
+    {
+      "redline_id": "D06-R2",
+      "clause_ref": "2.1",
+      "original_text": "The Customer may use the Services during the subscription term for its internal business operations. Implementation services and any minimum implementation term apply only where expressly stated in the Order Form.",
+      "proposed_text": "All minimum implementation commitments are discharged if the Customer terminates or does not renew the subscription."
+    },
+    {
+      "redline_id": "D06-R3",
+      "clause_ref": "18.2",
+      "original_text": "The Customer may request a secure export package for collection during 30 days after termination. Production access ends at termination. The restricted export package is retained only for that export window and then deleted; this does not extend the backup cycle in clause 14.2.",
+      "proposed_text": "The Customer may request a secure export package for collection during 45 days after termination. Production access continues throughout the export collection window. The restricted export package is retained only for that export window and then deleted; this does not extend the backup cycle in clause 14.2."
+    }
+  ]
+}

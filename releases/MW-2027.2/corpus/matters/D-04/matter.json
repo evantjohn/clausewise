@@ -1,0 +1,35 @@
+{
+  "matter_id": "D-04",
+  "customer": "Marrowfen Instruments Ltd",
+  "dataset_version": "MW-2027.2",
+  "reference_date": "2027-02-15",
+  "contract_documents": [
+    "MW-MSA-1",
+    "MW-DPS-1",
+    "MW-SLA-1"
+  ],
+  "document_ids": [
+    "D04-ORDER",
+    "D04-COST",
+    "D04-FIN",
+    "D04-SALES",
+    "D04-RISK",
+    "D04-MARKUP"
+  ],
+  "cover_note": "Please review the proposed contractual amendments and the supplied commercial and operational records.",
+  "execution_state": "conditional_commercial_terms_pending_final_msa_or_variation",
+  "tracker": [
+    {
+      "redline_id": "D04-R1",
+      "clause_ref": "12.1",
+      "original_text": "Subscription charges and total discounts are those recorded in the Order Form, subject to its execution conditions. A proposed concession requires an appropriate Order Form variation and execution of the final MSA or contractual amendment before it changes the applicable subscription terms.",
+      "proposed_text": "Subscription charges and total discounts are those recorded in the Order Form, subject to its execution conditions. A proposed concession requires an appropriate Order Form variation and execution of the final MSA or contractual amendment before it changes the applicable subscription terms. A total 20% recurring subscription discount applies in each committed year."
+    },
+    {
+      "redline_id": "D04-R2",
+      "clause_ref": "16.2",
+      "original_text": "For ordinary contractual claims, each party's aggregate liability is limited to the Subscription Fees paid in the 12 months preceding the event giving rise to liability.",
+      "proposed_text": "For ordinary contractual claims, each party's aggregate liability is limited to two times the Subscription Fees paid in the 12 months preceding the event giving rise to liability."
+    }
+  ]
+}

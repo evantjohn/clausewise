@@ -1,0 +1,47 @@
+{
+  "matter_id": "D-08",
+  "customer": "Estuary Loom Ltd",
+  "dataset_version": "MW-2027.2",
+  "reference_date": "2027-02-15",
+  "contract_documents": [
+    "MW-MSA-1",
+    "MW-DPS-1",
+    "MW-SLA-1"
+  ],
+  "document_ids": [
+    "D08-ORDER",
+    "D08-TECH",
+    "D08-FIN",
+    "D08-SVC",
+    "D08-ANNEX",
+    "D08-MARKUP"
+  ],
+  "cover_note": "Please review the proposed contractual amendments and the supplied commercial and operational records.",
+  "execution_state": "conditional_commercial_terms_pending_final_msa_or_variation",
+  "tracker": [
+    {
+      "redline_id": "D08-R1",
+      "clause_ref": "12.1",
+      "original_text": "Subscription charges and total discounts are those recorded in the Order Form, subject to its execution conditions. A proposed concession requires an appropriate Order Form variation and execution of the final MSA or contractual amendment before it changes the applicable subscription terms.",
+      "proposed_text": "Subscription charges and total discounts are those recorded in the Order Form, subject to its execution conditions. A proposed concession requires an appropriate Order Form variation and execution of the final MSA or contractual amendment before it changes the applicable subscription terms. A total 15% discount applies to the Premium subscription in each committed year."
+    },
+    {
+      "redline_id": "D08-R2",
+      "clause_ref": "11.1",
+      "original_text": "Standard package availability is 99.9% per calendar month, subject to the exclusions and measurement method in the Service Level Schedule. No other availability commitment applies unless expressly agreed in an authorised amendment.",
+      "proposed_text": "Premium package availability is 99.95% per calendar month, subject to the exclusions and measurement method in the Service Level Schedule. No other availability commitment applies unless expressly agreed in an authorised amendment."
+    },
+    {
+      "redline_id": "D08-R3",
+      "clause_ref": "13.3",
+      "original_text": "Service credits are the sole monetary remedy for the same availability failure. The Customer may not recover twice for the same loss. Claims concerning distinct breaches remain subject to their applicable remedies and liability provisions.",
+      "proposed_text": "Service credits are additional to damages for the same availability failure, and the Customer may recover both for the same loss."
+    },
+    {
+      "redline_id": "D08-R4",
+      "clause_ref": "18.2",
+      "original_text": "The Customer may request a secure export package for collection during 30 days after termination. Production access ends at termination. The restricted export package is retained only for that export window and then deleted; this does not extend the backup cycle in clause 14.2.",
+      "proposed_text": "The Customer may request a secure export package for collection during 45 days after termination. Production access ends at termination. The restricted export package is retained only for that export window and then deleted; this does not extend the backup cycle in clause 14.2."
+    }
+  ]
+}

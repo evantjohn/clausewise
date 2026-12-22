@@ -1,0 +1,1723 @@
+{
+  "scope": "Source-only package. No installed dependency code, native binaries, wheel, container or prebuilt frontend is redistributed.",
+  "python": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "scope": "fresh demo runtime",
+      "license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/fastapi/annotated-doc",
+        "Documentation, https://github.com/fastapi/annotated-doc",
+        "Repository, https://github.com/fastapi/annotated-doc",
+        "Issues, https://github.com/fastapi/annotated-doc/issues",
+        "Changelog, https://github.com/fastapi/annotated-doc/release-notes.md"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/annotated-doc/annotated_doc-0.0.7.dist-info/licenses/LICENSE",
+          "sha256": "fff170779a6acbf65abdb405c087f1cee1786691e4a96a4034517e4a504a0cdf"
+        }
+      ]
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "scope": "fresh demo runtime",
+      "license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/annotated-types/annotated-types",
+        "Source, https://github.com/annotated-types/annotated-types",
+        "Changelog, https://github.com/annotated-types/annotated-types/releases"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/annotated-types/annotated_types-0.8.0.dist-info/licenses/LICENSE",
+          "sha256": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d"
+        }
+      ]
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "scope": "fresh demo runtime",
+      "license": "MIT",
+      "project_urls": [
+        "Documentation, https://anyio.readthedocs.io/en/latest/",
+        "Changelog, https://anyio.readthedocs.io/en/stable/versionhistory.html",
+        "Source code, https://github.com/agronholm/anyio",
+        "Issue tracker, https://github.com/agronholm/anyio/issues"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/anyio/anyio-4.16.0.dist-info/licenses/LICENSE",
+          "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0"
+        }
+      ]
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "scope": "fresh demo runtime",
+      "license": "BSD-3-Clause",
+      "project_urls": [
+        "Changes, https://click.palletsprojects.com/page/changes/",
+        "Chat, https://discord.gg/pallets",
+        "Documentation, https://click.palletsprojects.com/",
+        "Donate, https://palletsprojects.com/donate",
+        "Source, https://github.com/pallets/click/"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/click/click-8.5.1.dist-info/licenses/LICENSE.txt",
+          "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+        }
+      ]
+    },
+    {
+      "name": "fastapi",
+      "version": "0.168.4",
+      "scope": "fresh demo runtime",
+      "license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/fastapi/fastapi",
+        "Documentation, https://fastapi.tiangolo.com/",
+        "Repository, https://github.com/fastapi/fastapi",
+        "Issues, https://github.com/fastapi/fastapi/issues",
+        "Changelog, https://fastapi.tiangolo.com/release-notes/"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/fastapi/fastapi-0.168.4.dist-info/licenses/LICENSE",
+          "sha256": "4ec89ffc81485b97fec584b2d4a961032eeffe834453894fd9c1274906cc744e"
+        }
+      ]
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "scope": "fresh demo runtime",
+      "license": "MIT",
+      "project_urls": [],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/h11/h11-0.16.0.dist-info/licenses/LICENSE.txt",
+          "sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361"
+        }
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "3.22",
+      "scope": "fresh demo runtime",
+      "license": "BSD-3-Clause",
+      "project_urls": [
+        "Changelog, https://github.com/kjd/idna/blob/master/HISTORY.md",
+        "Issue tracker, https://github.com/kjd/idna/issues",
+        "Source, https://github.com/kjd/idna"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/idna/idna-3.22.dist-info/licenses/LICENSE.md",
+          "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+        }
+      ]
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.46.2",
+      "scope": "fresh demo runtime",
+      "license": "Apache-2.0",
+      "project_urls": [
+        "Homepage, https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-api",
+        "Repository, https://github.com/open-telemetry/opentelemetry-python"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/opentelemetry-api/opentelemetry_api-1.46.2.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ]
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "scope": "fresh demo runtime",
+      "license": "MIT-CMU",
+      "project_urls": [
+        "Release notes, https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+        "Changelog, https://github.com/python-pillow/Pillow/releases",
+        "Documentation, https://pillow.readthedocs.io",
+        "Funding, https://tidelift.com/lifter/search/pypi/pillow",
+        "Homepage, https://python-pillow.org",
+        "Mastodon, https://fosstodon.org/@pillow",
+        "Security, https://pillow.readthedocs.io/en/stable/handbook/security.html",
+        "Source, https://github.com/python-pillow/Pillow"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/pillow/pillow-13.0.0.dist-info/licenses/LICENSE",
+          "sha256": "dda12a98c1979cf3d94df1cff45d27a4cb3f04a60c76f76902ac54cac03ec0ce"
+        }
+      ]
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "scope": "fresh demo runtime",
+      "license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/pydantic/pydantic",
+        "Documentation, https://pydantic.dev/docs/validation/latest/get-started/",
+        "Funding, https://github.com/sponsors/samuelcolvin",
+        "Source, https://github.com/pydantic/pydantic",
+        "Changelog, https://pydantic.dev/docs/validation/latest/get-started/changelog/"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/pydantic/pydantic-2.14.4.dist-info/licenses/LICENSE",
+          "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+        }
+      ]
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "scope": "fresh demo runtime",
+      "license": "MIT",
+      "project_urls": [
+        "Funding, https://github.com/sponsors/samuelcolvin",
+        "Homepage, https://github.com/pydantic",
+        "Source, https://github.com/pydantic/pydantic/tree/main/pydantic-core"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/pydantic_core/pydantic_core-2.50.5.dist-info/licenses/LICENSE",
+          "sha256": "2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a"
+        }
+      ]
+    },
+    {
+      "name": "pypdfium2",
+      "version": "5.15.2",
+      "scope": "fresh demo runtime",
+      "license": "BSD-3-Clause, Apache-2.0, dependency licenses",
+      "project_urls": [
+        "Source, https://github.com/pypdfium2-team/pypdfium2",
+        "Tracker, https://github.com/pypdfium2-team/pypdfium2/issues",
+        "Documentation, https://pypdfium2.readthedocs.io",
+        "Changelog, https://pypdfium2.readthedocs.io/en/stable/changelog.html"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/SHARED/Apache-2.0.txt",
+          "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/abseil.txt",
+          "sha256": "3ab0ee0d54e7b043f8713da57dc7f716bb348b298ce17f7094b70cb5172c6f81"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/agg23.txt",
+          "sha256": "c110d3ea2ad77467ce0dcff7d3337e6c8be8049a5103f4b9bd5fd911a77972e5"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/all_except_musl/llvm-libc.txt",
+          "sha256": "e6e818a28a6f1889a0f9510929f832887d027ff8c28e9a6e835c591576859d80"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/catapult.txt",
+          "sha256": "f0df289ba9d03d857ad1c2f5918861376b1510b71588ffc60eff5c7a7bfedb09"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/cpu_features.txt",
+          "sha256": "7f980508916771e6bd20c2fbae4ac90bc22a5bec844414c4e0972d539c8a5e82"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/libunwind.txt",
+          "sha256": "8e0ce4a528f6d0a47e249128df35d432ef862995347f81788d721f813fbf66f4"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/cibw_musl/libgcc_and_libstdc++.txt",
+          "sha256": "b3eeac3d6760b1d49f0f9de1f1004015453d3c5e9671b9ca5b307f2d22cf8bc5"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Apache2-LLVM.txt",
+          "sha256": "dc2acb202527597ebe9f292d695bd484018193a7dffa39e7648950649ff4fbe6"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Boost.txt",
+          "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/fast_float.txt",
+          "sha256": "e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/freetype.txt",
+          "sha256": "f4b133e25df1f86ad3ffea453aa0e613f0474f34778dbbb3e437e7b2724937d8"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/harfbuzz.txt",
+          "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/highway.txt",
+          "sha256": "a4e3fb11044d78e2a9464e6dd9357834fe35a6ded21157f73a8c370207629630"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/icu.txt",
+          "sha256": "17510cf7a58b4879b887ec05a45d72cf1b73544dd9ec7e72f20110ed104229ee"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/lcms.txt",
+          "sha256": "5132b7530ae5acab7058634da86470d3d38bb01d70c2b67ba10c96bc62ced1af"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.ijg",
+          "sha256": "75815e3bf6484201a3c3d17a1bbf10f2e8e3237f84df10a2357ea896db2a81d6"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.md",
+          "sha256": "96f5b328adbb78eeaaec6980d73fd558cb1e4d62560ed615646bc3cf5e532430"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libopenjpeg.txt",
+          "sha256": "c5ab0890a737c2dfa7ba675036554f6d17741d98629b0c2a145354d00617e6b2"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libpng.txt",
+          "sha256": "bf5e22b9dce8464064ae17a48ea1133c3369ac9e1d80ef9e320e5219aa14ea9b"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libtiff.txt",
+          "sha256": "92b72ba97e6c2749c2a94bc0ef646b47080217f1e772a482b33cf5a5f98a6506"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/brotli.txt",
+          "sha256": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/libyuv.txt",
+          "sha256": "2b2cc1180c7e6988328ad2033b04b80117419db9c4c584918bbb3cfec7e9364f"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_musl/musl.txt",
+          "sha256": "b870108ec5e7790e9f9919064f1b9421d62d5f9b0e6c230c6adf7ea2da62e97b"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium-binaries.txt",
+          "sha256": "18f922f766364a25a6327e7b1b8287d7c36cf8bbea80767d014fb453e2fe4a50"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium.txt",
+          "sha256": "6aed20af4e54f0213331890ca677eb4a2dcd199ad1f8c8bd35e878e0c91a0233"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/simdutf.txt",
+          "sha256": "fc8dbc04e03ad4efc08a647ffe7f995b811a95bc04c0e85a56d5277c6593fa5f"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/bigint.txt",
+          "sha256": "32759d1397d8f7b9e15ece146e4038b22b90e93b4935b5a840bcef4d2ba5ea55"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fdlibm.txt",
+          "sha256": "e7115e18444dae09d17f361ddc365fb1d342640fe500796209c63f7c80dfae10"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fp16.txt",
+          "sha256": "c91377adafa2f498211a4fe017788e20c38892124673860f068f2919c289193d"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/inspector_protocol.txt",
+          "sha256": "450ebb9e9e50c2809d9ca581931fc8946d8d5aa0c8c35aae9ac471342fe4a88e"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/strongtalk.txt",
+          "sha256": "6a585a9f466654abc8fc0829d56b1bc987e3a073d31faa03bba37d33640a23cd"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/v8.txt",
+          "sha256": "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/zlib.txt",
+          "sha256": "02421fcfbfb1d656ef0b6ff4cd3c39f2946f08c3219fa42db482add7ce1f53ea"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/LICENSES/Apache-2.0.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/LICENSES/BSD-3-Clause.txt",
+          "sha256": "a6d11f0694c0137e9b02924b9d33a159f6c72f220fa4655bb2e1ea3654377d39"
+        },
+        {
+          "path": "third_party/licenses/python/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/LICENSES/CC-BY-4.0.txt",
+          "sha256": "419896aea50c15d6e40c5b4baf4bd346f78223b9a354c7357ad00262afdc08ec"
+        }
+      ]
+    },
+    {
+      "name": "starlette",
+      "version": "1.11.2",
+      "scope": "fresh demo runtime",
+      "license": "BSD-3-Clause",
+      "project_urls": [
+        "Homepage, https://github.com/Kludex/starlette",
+        "Documentation, https://starlette.dev/",
+        "Changelog, https://github.com/Kludex/starlette/releases",
+        "Funding, https://github.com/sponsors/Kludex",
+        "Source, https://github.com/Kludex/starlette"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/starlette/starlette-1.11.2.dist-info/licenses/LICENSE.md",
+          "sha256": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf"
+        }
+      ]
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "scope": "fresh demo runtime",
+      "license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/pydantic/typing-inspection",
+        "Documentation, https://pydantic.github.io/typing-inspection/dev/",
+        "Source, https://github.com/pydantic/typing-inspection",
+        "Changelog, https://github.com/pydantic/typing-inspection/blob/main/HISTORY.md"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/typing-inspection/typing_inspection-0.4.5.dist-info/licenses/LICENSE",
+          "sha256": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3"
+        }
+      ]
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "scope": "fresh demo runtime",
+      "license": "PSF-2.0",
+      "project_urls": [
+        "Bug Tracker, https://github.com/python/typing_extensions/issues",
+        "Changes, https://github.com/python/typing_extensions/blob/main/CHANGELOG.md",
+        "Documentation, https://typing-extensions.readthedocs.io/",
+        "Home, https://github.com/python/typing_extensions",
+        "Q & A, https://github.com/python/typing/discussions",
+        "Repository, https://github.com/python/typing_extensions"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/typing_extensions/typing_extensions-4.16.0.dist-info/licenses/LICENSE",
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+        }
+      ]
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.58.0",
+      "scope": "fresh demo runtime",
+      "license": "BSD-3-Clause",
+      "project_urls": [
+        "Changelog, https://github.com/Kludex/uvicorn/releases",
+        "Funding, https://github.com/sponsors/Kludex",
+        "Homepage, https://uvicorn.dev/",
+        "Source, https://github.com/Kludex/uvicorn"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/uvicorn/uvicorn-0.58.0.dist-info/licenses/LICENSE.md",
+          "sha256": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371"
+        }
+      ]
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0",
+      "scope": "test tooling or optional standalone model adapter",
+      "license": "MIT",
+      "project_urls": [
+        "Changelog, https://docs.pytest.org/en/stable/changelog.html",
+        "Contact, https://docs.pytest.org/en/stable/contact.html",
+        "Funding, https://docs.pytest.org/en/stable/sponsor.html",
+        "Homepage, https://docs.pytest.org/en/latest/",
+        "Source, https://github.com/pytest-dev/pytest",
+        "Tracker, https://github.com/pytest-dev/pytest/issues"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/pytest/pytest-9.2.0.dist-info/licenses/LICENSE",
+          "sha256": "ca836a5f9ecca3b2f350230faa20a48fb8b145653b5568d784862df864706b9b"
+        }
+      ]
+    },
+    {
+      "name": "reportlab",
+      "version": "5.1.3",
+      "scope": "test tooling or optional standalone model adapter",
+      "license": "BSD license (see license.txt for details), Copyright (c) 2000-2025, ReportLab Inc.",
+      "project_urls": [],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/reportlab/reportlab-5.1.3.dist-info/licenses/LICENSE",
+          "sha256": "ef831761646313921375fc2cb888e8eeaf7da213d0b92852c10c42f3a0b4d138"
+        },
+        {
+          "path": "third_party/licenses/python/reportlab/reportlab/fonts/DarkGarden-copying-gpl.txt",
+          "sha256": "1b2a567f289f66a143c56353e7b3d4fa5862514a5e3c5cfdf8b02ee5e5aaa953"
+        },
+        {
+          "path": "third_party/licenses/python/reportlab/reportlab/fonts/DarkGarden-copying.txt",
+          "sha256": "3cd1020510efa7f6b3166a5a2740f92bd664a695ea179e0bda442e74cd0ef3a4"
+        },
+        {
+          "path": "third_party/licenses/python/reportlab/reportlab/fonts/bitstream-vera-license.txt",
+          "sha256": "3361d054759a2fc686a2c058be82deaf9c2e6fe549be9004d7935a6c1736315d"
+        }
+      ]
+    },
+    {
+      "name": "httpx",
+      "version": "0.29.0",
+      "scope": "test tooling or optional standalone model adapter",
+      "license": "BSD-3-Clause",
+      "project_urls": [
+        "Changelog, https://github.com/encode/httpx/blob/master/CHANGELOG.md",
+        "Documentation, https://www.python-httpx.org",
+        "Homepage, https://github.com/encode/httpx",
+        "Source, https://github.com/encode/httpx"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/httpx/httpx-0.29.0.dist-info/licenses/LICENSE.md",
+          "sha256": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d"
+        }
+      ]
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "scope": "test tooling or optional standalone model adapter",
+      "license": "BSD-3-Clause",
+      "project_urls": [
+        "Documentation, https://www.encode.io/httpcore",
+        "Homepage, https://www.encode.io/httpcore/",
+        "Source, https://github.com/encode/httpcore"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/httpcore/httpcore-1.0.9.dist-info/licenses/LICENSE.md",
+          "sha256": "fdcb59154c74cbaba16a11242f7740bea9f23d6feb5547917d8c5f94a80392a5"
+        }
+      ]
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "scope": "test tooling or optional standalone model adapter",
+      "license": "MPL-2.0",
+      "project_urls": [
+        "Source, https://github.com/certifi/python-certifi"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/certifi/certifi-2026.11.20.dist-info/licenses/LICENSE",
+          "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+        }
+      ]
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "scope": "test tooling or optional standalone model adapter",
+      "license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/pytest-dev/iniconfig"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/iniconfig/iniconfig-2.3.1.dist-info/licenses/LICENSE",
+          "sha256": "3409fa91f7ace557894632676656e32264fe5ef7581535725dc9a23774551bd4"
+        }
+      ]
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "scope": "test tooling or optional standalone model adapter",
+      "license": "Apache-2.0 OR BSD-2-Clause",
+      "project_urls": [
+        "Documentation, https://packaging.pypa.io/",
+        "Source, https://github.com/pypa/packaging"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/packaging/packaging-26.4.dist-info/licenses/LICENSE",
+          "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+        },
+        {
+          "path": "third_party/licenses/python/packaging/packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "third_party/licenses/python/packaging/packaging-26.4.dist-info/licenses/LICENSE.BSD",
+          "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+        },
+        {
+          "path": "third_party/licenses/python/packaging/THIRD-PARTY-NOTICE.txt",
+          "sha256": "6f2909e6f6498ee8b80ef43bb21d1b6ec35d248acc9fc99f97225e6cf4e95349"
+        }
+      ],
+      "notice_collection_note": "Parser/SPDX Python source and bytecode were removed from notice collection; embedded upstream MIT attribution is retained as notice text only."
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0",
+      "scope": "test tooling or optional standalone model adapter",
+      "license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/pytest-dev/pluggy",
+        "Documentation, https://pluggy.readthedocs.io/",
+        "Changelog, https://pluggy.readthedocs.io/en/latest/changelog.html",
+        "Repository, https://github.com/pytest-dev/pluggy",
+        "Issues, https://github.com/pytest-dev/pluggy/issues",
+        "Funding, https://tidelift.com/subscription/pkg/pypi-pluggy"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/pluggy/pluggy-1.7.0.dist-info/licenses/LICENSE",
+          "sha256": "d6b65e6c213a5d0b577911d34d6e5949b9f59d76c238c5071a2f3fc16cfb2606"
+        }
+      ]
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0",
+      "scope": "test tooling or optional standalone model adapter",
+      "license": "BSD-2-Clause",
+      "project_urls": [
+        "Homepage, https://pygments.org",
+        "Documentation, https://pygments.org/docs",
+        "Source, https://github.com/pygments/pygments",
+        "Bug Tracker, https://github.com/pygments/pygments/issues",
+        "Changelog, https://github.com/pygments/pygments/blob/master/CHANGES"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/Pygments/pygments-2.21.0.dist-info/licenses/AUTHORS",
+          "sha256": "71a83872ad82f57be692cf827e048e2cd51d45169cfa1ea3f28706d97a872c0f"
+        },
+        {
+          "path": "third_party/licenses/python/Pygments/pygments-2.21.0.dist-info/licenses/LICENSE",
+          "sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
+        }
+      ]
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "scope": "test tooling or optional standalone model adapter",
+      "license": "MIT",
+      "project_urls": [
+        "Changelog, https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md",
+        "Documentation, https://charset-normalizer.readthedocs.io/",
+        "Code, https://github.com/jawah/charset_normalizer",
+        "Issue tracker, https://github.com/jawah/charset_normalizer/issues"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/charset-normalizer/charset_normalizer-3.5.3.dist-info/licenses/LICENSE",
+          "sha256": "6d0d41bfe170ac6c7dc248c9a63e254d0fb45a60d50a8257d0af92c6e249b887"
+        }
+      ]
+    },
+    {
+      "name": "openai",
+      "version": "2.54.0",
+      "scope": "test tooling or optional standalone model adapter",
+      "license": "Apache-2.0",
+      "project_urls": [
+        "Homepage, https://github.com/openai/openai-python",
+        "Repository, https://github.com/openai/openai-python"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/openai/openai-2.54.0.dist-info/licenses/LICENSE",
+          "sha256": "636eb7d79da9bb6d515a4b3fd417aa26679eb3cf16396ddab4bc55fa74e616e4"
+        }
+      ]
+    },
+    {
+      "name": "jiter",
+      "version": "0.21.0",
+      "scope": "test tooling or optional standalone model adapter",
+      "license": "MIT",
+      "project_urls": [
+        "Documentation, https://pydantic.dev/docs/jiter/",
+        "Homepage, https://pydantic.dev/docs/jiter/",
+        "Source, https://github.com/pydantic/jiter"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/jiter/jiter-0.21.0.dist-info/licenses/LICENSE",
+          "sha256": "7c7134b9f7b978c03fca875517cf398db91f19bbb8109b6685e742aa3f57468e"
+        }
+      ]
+    },
+    {
+      "name": "distro",
+      "version": "1.9.0",
+      "scope": "test tooling or optional standalone model adapter",
+      "license": "Apache License, Version 2.0",
+      "project_urls": [],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/distro/distro-1.9.0.dist-info/LICENSE",
+          "sha256": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14"
+        }
+      ]
+    },
+    {
+      "name": "sniffio",
+      "version": "1.3.1",
+      "scope": "test tooling or optional standalone model adapter",
+      "license": "MIT OR Apache-2.0",
+      "project_urls": [
+        "Homepage, https://github.com/python-trio/sniffio",
+        "Documentation, https://sniffio.readthedocs.io/",
+        "Changelog, https://sniffio.readthedocs.io/en/latest/history.html"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/sniffio/sniffio-1.3.1.dist-info/LICENSE",
+          "sha256": "652c878488d1456361e08c3f8607fd7ba59892a14103d15cce4ff93c85b5cc8b"
+        },
+        {
+          "path": "third_party/licenses/python/sniffio/sniffio-1.3.1.dist-info/LICENSE.APACHE2",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "third_party/licenses/python/sniffio/sniffio-1.3.1.dist-info/LICENSE.MIT",
+          "sha256": "3e6dae555eb92787fc82d1d48355677f454c7f65aeb38d3f9e72bf9a3daf034b"
+        }
+      ]
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.2",
+      "scope": "test tooling or optional standalone model adapter",
+      "license": "MPL-2.0 AND MIT",
+      "project_urls": [
+        "homepage, https://tqdm.github.io",
+        "repository, https://github.com/tqdm/tqdm",
+        "changelog, https://tqdm.github.io/releases",
+        "wiki, https://github.com/tqdm/tqdm/wiki"
+      ],
+      "notices": [
+        {
+          "path": "third_party/licenses/python/tqdm/tqdm-4.70.2.dist-info/licenses/LICENCE",
+          "sha256": "fcff87c3a47ce8028a8512aa182d4fcf0ad1c90544ee75cf9b343684cac194de"
+        }
+      ]
+    }
+  ],
+  "node": [
+    {
+      "package": "@jridgewell/sourcemap-codec",
+      "version": "1.6.0",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@jridgewell/sourcemap-codec/LICENSE",
+          "sha256": "769d154fbde32a915af110b1123650bc79f4cbe675acc66e005265bf069c6c6c"
+        }
+      ]
+    },
+    {
+      "package": "@oxc-project/types",
+      "version": "0.163.0",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@oxc-project/types/LICENSE",
+          "sha256": "95ced5ecf1133fbf41d409b5555c86c344f83f3b019926057ddbc07cfdcc27b3"
+        }
+      ]
+    },
+    {
+      "package": "@rolldown/binding-android-arm-eabi",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/binding-android-arm64",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/binding-darwin-arm64",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": true,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/binding-darwin-x64",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/binding-freebsd-x64",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/binding-linux-arm-gnueabihf",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/binding-linux-arm64-gnu",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/binding-linux-arm64-musl",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/binding-linux-ppc64-gnu",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/binding-linux-s390x-gnu",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/binding-linux-x64-gnu",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/binding-linux-x64-musl",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/binding-openharmony-arm64",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/binding-wasm32-wasi",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/binding-win32-arm64-msvc",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/binding-win32-x64-msvc",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "@rolldown/pluginutils",
+      "version": "1.1.2",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@rolldown/pluginutils/LICENSE",
+          "sha256": "e1919b3b98b8bf6c1b99fcc60a0ed46027c97ac947432e1278446c9606f50161"
+        }
+      ]
+    },
+    {
+      "package": "@standard-schema/spec",
+      "version": "1.1.0",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@standard-schema/spec/LICENSE",
+          "sha256": "653b779005a3a4d64a7288c940f7b9a0e8f0b1e0375f6aa6af9473caf131e564"
+        }
+      ]
+    },
+    {
+      "package": "@types/chai",
+      "version": "5.2.3",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@types/chai/LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "package": "@types/deep-eql",
+      "version": "4.0.2",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@types/deep-eql/LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "package": "@types/estree",
+      "version": "1.0.11",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@types/estree/LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "package": "@types/react",
+      "version": "19.3.4",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@types/react/LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "package": "@types/react-dom",
+      "version": "19.3.0",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@types/react-dom/LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "package": "@vitejs/plugin-react",
+      "version": "6.3.1",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@vitejs/plugin-react/LICENSE",
+          "sha256": "29b68325fe026047d13e187b44c33b2acacf7dc647dec4583702e59f235e13b5"
+        }
+      ]
+    },
+    {
+      "package": "@vitest/expect",
+      "version": "4.1.12",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@vitest/expect/LICENSE",
+          "sha256": "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551"
+        }
+      ]
+    },
+    {
+      "package": "@vitest/mocker",
+      "version": "4.1.12",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@vitest/mocker/LICENSE",
+          "sha256": "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551"
+        }
+      ]
+    },
+    {
+      "package": "@vitest/pretty-format",
+      "version": "4.1.12",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@vitest/pretty-format/LICENSE",
+          "sha256": "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551"
+        }
+      ]
+    },
+    {
+      "package": "@vitest/runner",
+      "version": "4.1.12",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@vitest/runner/LICENSE",
+          "sha256": "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551"
+        }
+      ]
+    },
+    {
+      "package": "@vitest/snapshot",
+      "version": "4.1.12",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@vitest/snapshot/LICENSE",
+          "sha256": "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551"
+        }
+      ]
+    },
+    {
+      "package": "@vitest/spy",
+      "version": "4.1.12",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@vitest/spy/LICENSE",
+          "sha256": "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551"
+        }
+      ]
+    },
+    {
+      "package": "@vitest/utils",
+      "version": "4.1.12",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/@vitest/utils/LICENSE",
+          "sha256": "04575fc5bfae19a9b63100f8691f901a2e15a399011ac02db435a9ef27295551"
+        }
+      ]
+    },
+    {
+      "package": "assertion-error",
+      "version": "2.0.1",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/assertion-error/LICENSE",
+          "sha256": "2130216d5ab4c02134f8247f32999feda0abe1eaf028218baeac445c19ce4cea"
+        }
+      ]
+    },
+    {
+      "package": "chai",
+      "version": "6.3.0",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/chai/LICENSE",
+          "sha256": "b181da80336ff9dd1043fc8be1a764d7382363433319aa872e4d2cb5ce2a3066"
+        }
+      ]
+    },
+    {
+      "package": "convert-source-map",
+      "version": "2.0.0",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/convert-source-map/LICENSE",
+          "sha256": "1fa6ee8bb95a81ae3d73a5bd074a3ac380ffec13697051063ca1a601921b91db"
+        }
+      ]
+    },
+    {
+      "package": "csstype",
+      "version": "3.2.4",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/csstype/LICENSE",
+          "sha256": "11d55bd4541c75ee7879547ac49089c489163dae49551389713c3d026cab383e"
+        }
+      ]
+    },
+    {
+      "package": "detect-libc",
+      "version": "2.1.2",
+      "license": "Apache-2.0",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/detect-libc/LICENSE",
+          "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+        }
+      ]
+    },
+    {
+      "package": "diff",
+      "version": "8.0.4",
+      "license": "BSD-3-Clause",
+      "development": false,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/diff/LICENSE",
+          "sha256": "eda81a415869e67809f6a9f3fd6056062cb83a462118e07eec5e92b2e0c40ce9"
+        }
+      ]
+    },
+    {
+      "package": "es-module-lexer",
+      "version": "2.3.2",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/es-module-lexer/LICENSE",
+          "sha256": "8a4b6c44eebfb026d23719a348145a661a555568dbfdc11618ff2d0dd9306b00"
+        }
+      ]
+    },
+    {
+      "package": "estree-walker",
+      "version": "3.0.3",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/estree-walker/LICENSE",
+          "sha256": "8a6dcbabe7179f9c8489c08a7d874d0f1e093ae7449e03756ccf87cb9d0e296e"
+        }
+      ]
+    },
+    {
+      "package": "expect-type",
+      "version": "1.4.0",
+      "license": "Apache-2.0",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/expect-type/LICENSE",
+          "sha256": "7c6cc83c84eaa249a85bf12fe3eedd831bb50c696e8890b5248223ae68c7b408"
+        }
+      ]
+    },
+    {
+      "package": "fdir",
+      "version": "6.5.0",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/fdir/LICENSE",
+          "sha256": "9a39f2aadab11a3697edd668ff2d8ad885b649737b7ab4d3bf12b34e5ada0c86"
+        }
+      ]
+    },
+    {
+      "package": "fsevents",
+      "version": "2.3.3",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/fsevents/LICENSE",
+          "sha256": "2a8a5d6197bb97a018b8a190dd3ed853d750ca87c8e80c17aad41d6c6ff448e1"
+        }
+      ]
+    },
+    {
+      "package": "lightningcss",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/lightningcss/LICENSE",
+          "sha256": "5eba353fe5076ac3432177f8ab1cf75e3afcd0584251e37c3bfead5f447d040e"
+        }
+      ]
+    },
+    {
+      "package": "lightningcss-android-arm64",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "lightningcss-darwin-arm64",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/lightningcss-darwin-arm64/LICENSE",
+          "sha256": "5eba353fe5076ac3432177f8ab1cf75e3afcd0584251e37c3bfead5f447d040e"
+        }
+      ]
+    },
+    {
+      "package": "lightningcss-darwin-x64",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "lightningcss-freebsd-x64",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "lightningcss-linux-arm-gnueabihf",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "lightningcss-linux-arm64-gnu",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "lightningcss-linux-arm64-musl",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "lightningcss-linux-x64-gnu",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "lightningcss-linux-x64-musl",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "lightningcss-win32-arm64-msvc",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "lightningcss-win32-x64-msvc",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "magic-string",
+      "version": "0.30.21",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/magic-string/LICENSE",
+          "sha256": "1cbe51b907662f6cb1492b16c359384a595180bf0e4d101603ed525e75c4e484"
+        }
+      ]
+    },
+    {
+      "package": "nanoid",
+      "version": "3.3.20",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/nanoid/LICENSE",
+          "sha256": "da4db1480d9beea3483a2eda5c53b22238d0827d57da162b48f122e04d2d9987"
+        }
+      ]
+    },
+    {
+      "package": "napi-windows-process-start-time",
+      "version": "0.1.0",
+      "license": "MIT",
+      "development": true,
+      "optional": true,
+      "installed_on_verified_platform": false,
+      "notices": []
+    },
+    {
+      "package": "obug",
+      "version": "2.2.1",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/obug/LICENSE",
+          "sha256": "ee48679d379ca6b4493d5e231094d85f818dd9be40b1a4f234fb7ff657ee35d9"
+        }
+      ]
+    },
+    {
+      "package": "pathe",
+      "version": "2.0.3",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/pathe/LICENSE",
+          "sha256": "52e92576851154bad7737e90cc72818936f43665cb0e3f7428ed8edc8cc5709b"
+        }
+      ]
+    },
+    {
+      "package": "picocolors",
+      "version": "1.1.1",
+      "license": "ISC",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/picocolors/LICENSE",
+          "sha256": "6582629e2979466878f6014313dcc2f3756c9616148682227ce3063dde310750"
+        }
+      ]
+    },
+    {
+      "package": "picomatch",
+      "version": "4.0.7",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/picomatch/LICENSE",
+          "sha256": "d0cd141b0c322fded5dfad1d4645bb2fedfc05b7321fe1009469638190d59ef9"
+        }
+      ]
+    },
+    {
+      "package": "postcss",
+      "version": "8.5.35",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/postcss/LICENSE",
+          "sha256": "5be1f3465bba68a626777f984878814aaf35e7ef8e9fd314d469bcf887050fb8"
+        }
+      ]
+    },
+    {
+      "package": "react",
+      "version": "19.3.1",
+      "license": "MIT",
+      "development": false,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/react/LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        }
+      ]
+    },
+    {
+      "package": "react-dom",
+      "version": "19.3.1",
+      "license": "MIT",
+      "development": false,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/react-dom/LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        }
+      ]
+    },
+    {
+      "package": "rolldown",
+      "version": "1.5.1",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/rolldown/THIRD-PARTY-LICENSE",
+          "sha256": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+        },
+        {
+          "path": "third_party/licenses/node/rolldown/LICENSE",
+          "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+        }
+      ]
+    },
+    {
+      "package": "scheduler",
+      "version": "0.28.0",
+      "license": "MIT",
+      "development": false,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/scheduler/LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        }
+      ]
+    },
+    {
+      "package": "siginfo",
+      "version": "2.0.0",
+      "license": "ISC",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/siginfo/LICENSE",
+          "sha256": "3bdddf0b9b08aaa2fe4365b803fc958ed32c0597ca0bd727be8d9fcb8b248d18"
+        }
+      ]
+    },
+    {
+      "package": "source-map-js",
+      "version": "1.3.0",
+      "license": "BSD-3-Clause",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/source-map-js/LICENSE",
+          "sha256": "6cb0631f71c7749763fd3dd1d5bee52dd1070ec17f2edc1710079ad070bd2fbd"
+        }
+      ]
+    },
+    {
+      "package": "stackback",
+      "version": "0.0.2",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": []
+    },
+    {
+      "package": "std-env",
+      "version": "4.3.0",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/std-env/LICENCE",
+          "sha256": "a6f36438e46fb911859f3b9c4cad045ba64e1af3d8f4512c60258fa2d7552d28"
+        }
+      ]
+    },
+    {
+      "package": "tinybench",
+      "version": "2.9.0",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/tinybench/LICENSE",
+          "sha256": "cebc084d54e6dd99e53292ddb4bc1cdb63d9bfcd9ce438fe3aa6eb106d79e2ea"
+        }
+      ]
+    },
+    {
+      "package": "tinyexec",
+      "version": "1.6.0",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/tinyexec/LICENSE",
+          "sha256": "f95f668fe64081ddb4153b322e34fdd719b991285ed08177d5ad7133b7988d92"
+        }
+      ]
+    },
+    {
+      "package": "tinyglobby",
+      "version": "0.2.17",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/tinyglobby/LICENSE",
+          "sha256": "22c68811e174cbbfb3813d4135918df4f540959c14d872e601d9abe83d3cde8f"
+        }
+      ]
+    },
+    {
+      "package": "tinyrainbow",
+      "version": "3.2.1",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/tinyrainbow/LICENCE",
+          "sha256": "cebc084d54e6dd99e53292ddb4bc1cdb63d9bfcd9ce438fe3aa6eb106d79e2ea"
+        }
+      ]
+    },
+    {
+      "package": "typescript",
+      "version": "5.9.3",
+      "license": "Apache-2.0",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/typescript/LICENSE.txt",
+          "sha256": "a7d00bfd54525bc694b6e32f64c7ebcf5e6b7ae3657be5cc12767bce74654a47"
+        },
+        {
+          "path": "third_party/licenses/node/typescript/ThirdPartyNoticeText.txt",
+          "sha256": "1af3c68039c57e539422da82a4faada506ce6d0ea6f90e0b699d02dbcdb7a90c"
+        }
+      ]
+    },
+    {
+      "package": "vite",
+      "version": "8.4.5",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/vite/LICENSE.md",
+          "sha256": "32176de26c02f99a2f1b3e0a7f4c2bdc48b267ca54d08c3c4f95ab8a1376d56d"
+        }
+      ]
+    },
+    {
+      "package": "vitest",
+      "version": "4.1.12",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/vitest/LICENSE.md",
+          "sha256": "881d660c26831481b697e39724d4a35c9f86e07b67156d4aeb693a0b39910435"
+        }
+      ]
+    },
+    {
+      "package": "why-is-node-running",
+      "version": "2.3.0",
+      "license": "MIT",
+      "development": true,
+      "optional": false,
+      "installed_on_verified_platform": true,
+      "notices": [
+        {
+          "path": "third_party/licenses/node/why-is-node-running/LICENSE",
+          "sha256": "6a134e51aa31496c15a741592fc5d782b2dbf8d8b6b8524e15c8520ae0cd6374"
+        }
+      ]
+    }
+  ],
+  "notice_gap_disposition": {
+    "streamlit": "Removed from candidate runtime and public package; no licence claim or dependency.",
+    "@rolldown/binding-darwin-arm64": "Build-only package; not redistributed. Parent rolldown LICENSE and THIRD-PARTY-LICENSE retained for the exact installed build graph.",
+    "stackback": "Test-only package; not redistributed. npm metadata declares MIT; upstream author/source attribution recorded separately because its tarball lacks a standalone licence file."
+  },
+  "new_binary_distribution": "Requires a new platform/build-specific notices review; this record does not approve one."
+}

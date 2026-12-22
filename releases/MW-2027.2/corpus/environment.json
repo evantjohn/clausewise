@@ -1,0 +1,52 @@
+{
+  "name": "Morrowgate Workflow",
+  "version": "MW-2027.2",
+  "reference_date": "2027-02-15",
+  "fictional": true,
+  "current_matters": [
+    "D-01",
+    "D-02",
+    "D-03",
+    "D-04",
+    "D-05",
+    "D-06",
+    "D-07",
+    "D-08"
+  ],
+  "current_packages": [
+    "Standard",
+    "Premium"
+  ],
+  "legacy_packages": {
+    "Enterprise": {
+      "status": "discontinued_for_new_orders",
+      "effective_date": "2027-01-01",
+      "existing_contracts": "Continue under their own terms; not a current alternative for these matters."
+    }
+  },
+  "target_splits": {
+    "development_showcase": 8,
+    "challenge": 8,
+    "heldout": 8
+  },
+  "heldout_status": "reserved_not_authored",
+  "heldout_control": "Reserved outside development, demonstration selection and prompt refinement.",
+  "publication_status": "private_not_approved_for_publication",
+  "model_input_allowlist": [
+    "environment.json",
+    "policy/policy.json",
+    "source_manifest.json",
+    "matters/D-01/matter.json",
+    "matters/D-02/matter.json",
+    "matters/D-03/matter.json",
+    "matters/D-04/matter.json",
+    "matters/D-05/matter.json",
+    "matters/D-06/matter.json",
+    "matters/D-07/matter.json",
+    "matters/D-08/matter.json",
+    "sources/"
+  ],
+  "evaluator_directory": "not_under_corpus",
+  "ready_to_sign_display_label": "Provisional terms acceptable",
+  "source_versioning": "Inherited MW-2027.1 inputs remain byte-identical; new sources are MW-2027.2. Policy is unchanged MW-2027.1."
+}

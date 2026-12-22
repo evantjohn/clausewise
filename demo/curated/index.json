@@ -1,0 +1,77 @@
+{
+  "provenance": "Authored from project-owned expected-outcome specifications for demonstration, not observed model output. Evaluator specifications are read only by this offline authoring tool, never runtime context.",
+  "responses": [
+    {
+      "matter_id": "D-01",
+      "profile": "preferred",
+      "filename": "D-01--preferred.json",
+      "origin": "curated_demo"
+    },
+    {
+      "matter_id": "D-02",
+      "profile": "preferred",
+      "filename": "D-02--preferred.json",
+      "origin": "curated_demo"
+    },
+    {
+      "matter_id": "D-02",
+      "profile": "standard_discount_counter",
+      "filename": "D-02--standard_discount_counter.json",
+      "origin": "curated_demo"
+    },
+    {
+      "matter_id": "D-03",
+      "profile": "preferred",
+      "filename": "D-03--preferred.json",
+      "origin": "curated_demo"
+    },
+    {
+      "matter_id": "D-04",
+      "profile": "preferred",
+      "filename": "D-04--preferred.json",
+      "origin": "curated_demo"
+    },
+    {
+      "matter_id": "D-04",
+      "profile": "standard_discount_counter",
+      "filename": "D-04--standard_discount_counter.json",
+      "origin": "curated_demo"
+    },
+    {
+      "matter_id": "D-05",
+      "profile": "preferred",
+      "filename": "D-05--preferred.json",
+      "origin": "curated_demo"
+    },
+    {
+      "matter_id": "D-05",
+      "profile": "replace_uptime_guarantee",
+      "filename": "D-05--replace_uptime_guarantee.json",
+      "origin": "curated_demo"
+    },
+    {
+      "matter_id": "D-06",
+      "profile": "preferred",
+      "filename": "D-06--preferred.json",
+      "origin": "curated_demo"
+    },
+    {
+      "matter_id": "D-07",
+      "profile": "preferred",
+      "filename": "D-07--preferred.json",
+      "origin": "curated_demo"
+    },
+    {
+      "matter_id": "D-08",
+      "profile": "premium_protected",
+      "filename": "D-08--premium_protected.json",
+      "origin": "curated_demo"
+    },
+    {
+      "matter_id": "D-08",
+      "profile": "standard_protected",
+      "filename": "D-08--standard_protected.json",
+      "origin": "curated_demo"
+    }
+  ]
+}

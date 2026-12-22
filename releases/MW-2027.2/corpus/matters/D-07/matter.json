@@ -1,0 +1,41 @@
+{
+  "matter_id": "D-07",
+  "customer": "Cairnwell Analytics Ltd",
+  "dataset_version": "MW-2027.2",
+  "reference_date": "2027-02-15",
+  "contract_documents": [
+    "MW-MSA-1",
+    "MW-DPS-1",
+    "MW-SLA-1"
+  ],
+  "document_ids": [
+    "D07-ORDER",
+    "D07-COST",
+    "D07-TECH",
+    "D07-FIN-IMAGE",
+    "D07-SVC-SCAN",
+    "D07-MARKUP"
+  ],
+  "cover_note": "Please review the proposed contractual amendments and the supplied commercial and operational records.",
+  "execution_state": "conditional_commercial_terms_pending_final_msa_or_variation",
+  "tracker": [
+    {
+      "redline_id": "D07-R1",
+      "clause_ref": "11.1",
+      "original_text": "Standard package availability is 99.9% per calendar month, subject to the exclusions and measurement method in the Service Level Schedule. No other availability commitment applies unless expressly agreed in an authorised amendment.",
+      "proposed_text": "Premium package availability is 99.95% per calendar month, subject to the exclusions and measurement method in the Service Level Schedule. No other availability commitment applies unless expressly agreed in an authorised amendment."
+    },
+    {
+      "redline_id": "D07-R2",
+      "clause_ref": "12.1",
+      "original_text": "Subscription charges and total discounts are those recorded in the Order Form, subject to its execution conditions. A proposed concession requires an appropriate Order Form variation and execution of the final MSA or contractual amendment before it changes the applicable subscription terms.",
+      "proposed_text": "Subscription charges and total discounts are those recorded in the Order Form, subject to its execution conditions. A proposed concession requires an appropriate Order Form variation and execution of the final MSA or contractual amendment before it changes the applicable subscription terms. The Customer receives a total 15% recurring discount in each committed year."
+    },
+    {
+      "redline_id": "D07-R3",
+      "clause_ref": "1.2",
+      "original_text": "Business Day means any day other than Saturday, Sunday or a public holiday in England.",
+      "proposed_text": "Business Day means any day excluding Saturday, Sunday or a public holiday in England."
+    }
+  ]
+}

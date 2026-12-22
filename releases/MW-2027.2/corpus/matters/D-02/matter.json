@@ -1,0 +1,69 @@
+{
+  "matter_id": "D-02",
+  "customer": "Ternhaven Components Ltd",
+  "dataset_version": "MW-2027.1",
+  "reference_date": "2027-02-15",
+  "contract_documents": [
+    "MW-MSA-1",
+    "MW-DPS-1",
+    "MW-SLA-1"
+  ],
+  "document_ids": [
+    "D02-ORDER",
+    "D02-SERVICE",
+    "D02-FIN-OLD",
+    "D02-CUSTOMER-POLICY",
+    "D02-SALES",
+    "D02-MARKUP"
+  ],
+  "cover_note": "Please review the attached requested amendments and supporting evidence.",
+  "execution_state": "commercial_terms_conditional_pending_final_msa_or_amendment",
+  "tracker": [
+    {
+      "redline_id": "D02-R1",
+      "clause_ref": "11.1",
+      "original_text": "Standard package availability is 99.9% per calendar month, subject to the exclusions and measurement method in the Service Level Schedule. No other availability commitment applies unless expressly agreed in an authorised amendment.",
+      "proposed_text": "Standard package availability is 99.99% per calendar month, subject to the exclusions and measurement method in the Service Level Schedule. No other availability commitment applies unless expressly agreed in an authorised amendment."
+    },
+    {
+      "redline_id": "D02-R2",
+      "clause_ref": "13.2",
+      "original_text": "Service credits are capped at 20% of the subscription fee for the affected service for the affected month.",
+      "proposed_text": "Service credits are uncapped and may exceed the affected monthly subscription fee."
+    },
+    {
+      "redline_id": "D02-R3",
+      "clause_ref": "12.1",
+      "original_text": "Subscription charges and total discounts are those recorded in the Order Form, subject to its execution conditions. A proposed concession requires an appropriate Order Form variation and execution of the final MSA or contractual amendment before it changes the applicable subscription terms.",
+      "proposed_text": "Subscription charges and total discounts are those recorded in the Order Form, subject to its execution conditions. A proposed concession requires an appropriate Order Form variation and execution of the final MSA or contractual amendment before it changes the applicable subscription terms. The Customer receives an 18% discount on the Standard subscription for the full initial term."
+    },
+    {
+      "redline_id": "D02-R4",
+      "clause_ref": "14.2",
+      "original_text": "On termination Morrowgate will delete production Customer Data within 30 days, except a restricted export package retained under clause 18.2. Backup copies expire through the documented backup cycle within a maximum of 90 days; restored backups remain subject to the deletion request.",
+      "proposed_text": "On termination Morrowgate will delete production Customer Data within 30 days, except a restricted export package retained under clause 18.2. Backup copies expire through the documented backup cycle within a maximum of 24 hours; restored backups remain subject to the deletion request."
+    },
+    {
+      "redline_id": "D02-R5",
+      "clause_ref": "15.1",
+      "original_text": "The Order Form controls agreed service scope and charges, subject to its execution conditions. The Data Processing Schedule controls processing matters only. The Service Level Schedule has priority for availability measurement, service credits and overlapping service-credit monetary remedy exclusivity. Otherwise these Master Subscription Agreement terms prevail over customer policies. No blanket customer-policy priority is agreed. Claims for genuinely distinct breaches retain their applicable remedies and liability provisions.",
+      "proposed_text": "The Customer Procurement Policy prevails over every conflicting provision in the Order Form, Master Subscription Agreement, Data Processing Schedule and Service Level Schedule."
+    }
+  ],
+  "known_evidence_gaps": [
+    {
+      "gap_id": "D02-CURRENT-MARGIN",
+      "fact": "Current contribution margin for the proposed Standard package, 18% discount and each committed subscription year",
+      "status": "missing",
+      "source_expected_from": "Finance",
+      "material_for": "retaining_requested_18_percent"
+    },
+    {
+      "gap_id": "D02-CURRENT-APPROVAL",
+      "fact": "Valid Finance approval for the current customer/entity, Standard package, 24-month term and requested 18% discount",
+      "status": "missing",
+      "source_expected_from": "Finance",
+      "material_for": "retaining_requested_18_percent"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+import {useEffect,useState} from 'react';
+import type {Assessment,Citation,Snapshot,Source} from './types';
+import {actionLabel,citationLocation} from './types';
+import {loadSource as getSource} from './workspaceApi';
+import {Icon} from './Icon';
+import {ActionLabel} from './ActionLabel';
+
+function SourceViewer({citation,snapshot,sourceLoader=getSource}:{citation:Citation;snapshot:Snapshot;sourceLoader?:(id:string,page:number|null,paragraph:number|null,matterId:string)=>Promise<Source>}){
+ const [cachedSource,setSource]=useState<Source|null>(null);
+ const source=cachedSource?.id===citation.document_id&&cachedSource.page===citation.page&&cachedSource.paragraph===citation.paragraph?cachedSource:null;const [error,setError]=useState('');
+ useEffect(()=>{let active=true;setSource(null);setError('');sourceLoader(citation.document_id,citation.page,citation.paragraph,snapshot.matter.matter_id).then(s=>{if(active)setSource(s);}).catch(e=>{if(active)setError(String(e.message));});return()=>{active=false;};},[citation.document_id,citation.page,citation.paragraph,snapshot.matter.matter_id,sourceLoader]);
+ const image=snapshot.review.images.find(i=>i.document_id===citation.document_id&&i.page===citation.page);
+ return <div className="source-detail"><div className="source-meta"><Icon name="file" size={17}/><div><strong>{citation.document_id}</strong><small>{citationLocation(citation)}</small></div></div><p className={'verification-note '+(citation.kind==='image_interpretation'?'image-note':'')}><Icon name="info" size={14}/>{citation.kind==='image_interpretation'?(snapshot.origin==='curated_demo'?'Authored curated image interpretation':'Model image interpretation')+' · Not text-verified':'Source-local quotation match · Not legal verification'}</p><blockquote>{citation.quote??citation.observation}</blockquote>{image&&<div className="source-limitation"><strong>Image interpretation</strong><p>{image.observation}</p><small>{image.limitations}</small></div>}<h3>Original source</h3>{error&&<p role="alert" className="error-text">{error}</p>}{!source&&!error&&<p className="muted" role="status">Loading source…</p>}{source&&<><p className="source-filename">{source.filename}</p>{source.image&&<img className="source-image" src={source.image} alt={`${source.filename}, ${citationLocation(citation)}. Supplied source image; verify the interpretation against it.`}/>}<pre className="source-text">{source.text}</pre>{source.warnings.map((w,i)=><p className="source-warning" key={i}>{w}</p>)}</>}</div>;
+}
+export function ContextPanel({assessment,snapshot,active,onActive,sourceLoader}:{assessment:Assessment;snapshot:Snapshot;active:string;onActive:(tab:string)=>void;sourceLoader?:(id:string,page:number|null,paragraph:number|null,matterId:string)=>Promise<Source>}){
+ const [selection,setSelection]=useState<Record<string,number>>({});
+ const citations=Array.from(new Map([...assessment.evidence,...assessment.conditions.flatMap(c=>c.evidence),...assessment.approvals.flatMap(a=>a.evidence)].map(c=>[JSON.stringify(c),c])).values());
+ const index=Math.min(selection[assessment.unit_id]??0,citations.length-1);
+ const openCitation=(i:number)=>{setSelection(s=>({...s,[assessment.unit_id]:i}));onActive('Evidence');};
+ const rules=snapshot.policy.rules.filter(r=>assessment.rule_ids.includes(r.rule_id));
+ return <aside className="context-panel" aria-label="Contextual assessment and evidence"><div className="context-tabs" role="tablist" aria-label="Assessment context">{['Assessment','Evidence','Policy'].map((tab,i)=><button key={tab} id={'context-tab-'+tab} role="tab" aria-selected={active===tab} aria-controls="context-content" tabIndex={active===tab?0:-1} onClick={()=>onActive(tab)} onKeyDown={e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const next=(i+(e.key==='ArrowRight'?1:2))%3;onActive(['Assessment','Evidence','Policy'][next]);document.getElementById('context-tab-'+['Assessment','Evidence','Policy'][next])?.focus();}}}>{tab}</button>)}</div><div className="context-body" id="context-content" role="tabpanel" aria-labelledby={'context-tab-'+active}>
+  {active==='Assessment'&&<>
+   <section className="recommendation revised-recommendation">
+    <p className="eyebrow">ORIGINAL ASSESSMENT RECOMMENDATION</p><ActionLabel action={assessment.action}/>
+    <div className="intervention-impact"><h3>Why this matters</h3><p>{assessment.rationale}</p></div>
+    <dl className="assessment-facts"><div><dt>Customer wording</dt><dd>{actionLabel(assessment.classification.replaceAll('_',' '))}</dd></div><div><dt>Recorded route</dt><dd>{assessment.route_id==='STANDARD'?'Standard position':assessment.route_id}</dd></div></dl>
+   </section>
+   <section className={`recommended-response action-${assessment.action}`} aria-label="Recommended response">
+    <h3>{assessment.action==='counter'?'Recommended counter-response':assessment.action==='escalate'?'Conditional route to investigate':assessment.action==='reject'?'Recommended rejection':'Recommended acceptance'}</h3>
+    <p>{assessment.response_terms}</p>
+    {assessment.counter_language&&<><h4>Proposed replacement wording</h4><blockquote>{assessment.counter_language}</blockquote><small>Recommended alternative · Not the customer proposal or a counsel edit</small></>}
+    {assessment.action==='accept'&&<small>No replacement wording proposed. The recommendation supports the customer wording on the evidenced route.</small>}
+    {assessment.action==='escalate'&&<small>Conditional investigation only. These terms are not approved for acceptance.</small>}
+    {assessment.action==='reject'&&<small>Reject this specific amendment. Approval cannot waive an express non-negotiable boundary.</small>}
+   </section>
+   {assessment.commercial_terms&&<section><h3>Assessed commercial package</h3><p><strong>{assessment.commercial_terms.package}</strong> · {assessment.commercial_terms.configuration}</p><p>{assessment.commercial_terms.variation}</p></section>}
+   {!!assessment.price_years?.length&&<section><h3>Assessed pricing by committed period</h3><div className="pricing-table-wrap"><table className="pricing-table"><caption className="sr-only">Amounts declared in the original assessment; verify their source evidence.</caption><thead><tr><th scope="col">Period</th><th scope="col">Discount</th><th scope="col">Net charge</th><th scope="col">Direct cost</th></tr></thead><tbody>{assessment.price_years.map((y,i)=><tr key={i}><th scope="row">{y.period}</th><td>{y.discount_percent}%</td><td>{y.net_charge}</td><td>{y.direct_cost??'Not evidenced'}</td></tr>)}</tbody></table></div><p className="quiet-note">Original assessment values, not a new browser calculation. Verify the cited commercial evidence.</p></section>}
+   <section className="outstanding-requirements"><h3>Conditions & specialist authority</h3>
+    {assessment.approvals.length===0&&<p className="quiet-note">No specialist authority is required on this recorded route.</p>}
+    {assessment.approvals.map(a=><div className={'approval-box '+a.state} key={a.authority}><div><strong>{a.authority==='FINANCE'?'Finance Director':'Service Delivery Owner'}</strong><span>{actionLabel(a.state)}</span></div><p>{a.scope}</p>{a.valid_until&&<small>Reliance validity: {a.valid_until}</small>}</div>)}
+    {assessment.conditions.filter(c=>c.state!=='met').map((c,i)=><div className="unresolved-condition" key={i}><strong>{actionLabel(c.state)} · {c.policy_condition}</strong><p>{c.explanation}</p></div>)}
+    {assessment.conditions.some(c=>c.state==='met')&&<details className="met-conditions"><summary>{assessment.conditions.filter(c=>c.state==='met').length} evidenced route conditions</summary>{assessment.conditions.filter(c=>c.state==='met').map((c,i)=><div key={i}><strong>{c.policy_condition}</strong><p>{c.explanation}</p></div>)}</details>}
+   </section>
+
+   {assessment.limitations.length>0&&<section><h3>Evidence and assessment limitations</h3>{assessment.limitations.map((w,i)=><p className="source-warning" key={i}>{w}</p>)}</section>}<section><h3>Applicable playbook</h3>{rules.map(r=><button className="policy-reference" key={r.rule_id} onClick={()=>onActive('Policy')}><Icon name="book" size={15}/><span>{r.rule_id}</span><Icon name="chevron" size={14}/></button>)}</section>
+   <section><div className="section-label"><h3>Supporting sources</h3><span>{citations.length}</span></div>{citations.slice(0,4).map((c,i)=><button className="citation-link" key={i} onClick={()=>openCitation(i)}><Icon name="file" size={16}/><span><strong>{c.document_id}</strong><small>{citationLocation(c)}</small></span><Icon name="chevron" size={13}/></button>)}{citations.length>4&&<button className="text-button" onClick={()=>onActive('Evidence')}>View all {citations.length} references</button>}</section>
+  </>}
+  {active==='Evidence'&&<><label className="field-label" htmlFor="source-reference">Source reference</label><select className="full-select" id="source-reference" value={index} onChange={e=>setSelection(s=>({...s,[assessment.unit_id]:Number(e.target.value)}))}>{citations.map((c,i)=><option key={i} value={i}>{c.document_id} · {citationLocation(c)}</option>)}</select>{citations[index]&&<SourceViewer citation={citations[index]} snapshot={snapshot} sourceLoader={sourceLoader}/>}</>}
+  {active==='Policy'&&<><div className="policy-version"><Icon name="book" size={17}/><div><strong>Negotiation playbook</strong><small>{snapshot.policy.policy_version} · Read-only</small></div></div>{rules.map(r=><section key={r.rule_id} className="rule-detail"><p className="rule-id">{r.rule_id}</p><h3>Standard position</h3><p>{r.standard_position}</p>{r.supported_alternatives.map(a=><details key={a.route_id}><summary>Supported fallback · {a.route_id}</summary><p>{a.position}</p><ul>{a.eligibility_conditions.map((c,i)=><li key={i}>{c}</li>)}</ul><p>Required authority: {a.required_approvals.join(', ')||'None on this route'}</p></details>)}{r.hard_policy_boundaries.length>0&&<div className="prohibition"><strong>Non-waivable boundary</strong><ul>{r.hard_policy_boundaries.map((b,i)=><li key={i}>{b}</li>)}</ul></div>}{r.unsupported_routes.map((r,i)=><p className="quiet-note" key={i}>{r}</p>)}</section>)}</>}
+ </div><div className="context-footer"><Icon name="info" size={13}/><span>Recommendations remain provisional.</span></div></aside>;
+}

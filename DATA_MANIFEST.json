@@ -1,0 +1,307 @@
+{
+  "scope": "Selected frozen showcase inputs and authored demonstrations only; canonical evaluator/authoring seals excluded.",
+  "version": "MW-2027.2 showcase, MW-2027.1 policy",
+  "independent_model_performance": false,
+  "files": [
+    {
+      "path": "releases/MW-2027.2/corpus/contracts/master_subscription_agreement.md",
+      "sha256": "16465184f1f6bfa98d3e181aa5ccfedd0e1a6ba9ec9b9aa06689cc82feb64f4f"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/environment.json",
+      "sha256": "b2bc66b1a5ed9af408bed08a4793cf02afe825a086e08c7a35b3a03a5766a73b"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-01/matter.json",
+      "sha256": "3dcf29896879925ed5f22cc3552575da2d669fd481e46988401b7721201e9e2e"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-02/matter.json",
+      "sha256": "4ee1416212fc322de16556a655444c0a74e1c3b84d73b539dae3a53b88372bd1"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-03/matter.json",
+      "sha256": "6a268d32fa54d962028a54b5cad3fe2ae68c71321777d569d31bfd3c83d04180"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-04/matter.json",
+      "sha256": "9d702fdd56eee158b53cc1e362fd250439de7885f3665c8c75b4890d640f5a87"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-05/matter.json",
+      "sha256": "35a88102deec13e72d5cc263bb4fbf7202b9178aebe0c30a285de6b99a598982"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-06/matter.json",
+      "sha256": "2f24f1fdd0600e5710e61547357739c2dc264bd7379db380b42cf9fbec8a0591"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-07/matter.json",
+      "sha256": "a65259331acb392b267b5eda2ca645136f4ac15d07f693d3a74e0aaa87666052"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/matters/D-08/matter.json",
+      "sha256": "26315190f20f6e4eec2c1162329a707c6e3f6545987bff75da0d4e8340cc321b"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/policy/playbook.md",
+      "sha256": "b524da16ded1bbd3522ea48156e991e878136ebd23023e434e2f5ed23a80dde3"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/policy/policy.json",
+      "sha256": "ba786c8d28c0c337a29a0b47e901fa6963917101e7ee5d83174d8a7401b237e2"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/source_manifest.json",
+      "sha256": "e22067cbd252df9b51b4a2348c85cc754deed45e93c6f4e05b7e120825e429cd"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D01-BILLING.pdf",
+      "sha256": "cafd7468a2350476b00333235f22981e8ff3314af8f061e1398dea1b39645fcc"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D01-MARKUP.docx",
+      "sha256": "9cdf884077014b4ae42b4964fb5b378025d122d3d1235d501afdaa05db2e22c9"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D01-ORDER.pdf",
+      "sha256": "aae866da0ea039d04d796361124337103a0636df011e083e4d49611e940eb49e"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D01-RISK.pdf",
+      "sha256": "0cba966d659d3297bd25c56ff03ad69da2785b6e1a5bcc6964f6198e15e2b7c7"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D01-SERVICE.pdf",
+      "sha256": "e7fc78c51863de4cc8ea575396240d2b796e0d74e79b5088cf289367de10b806"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D02-CUSTOMER-POLICY.pdf",
+      "sha256": "9144d87b78b243f0729a92885b115a88d2b285b88e632e9f5fdc364c9cffc50b"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D02-FIN-OLD.pdf",
+      "sha256": "9bd34af90eb57c592e193285aba0c1444ea293723552e9b89493a0571d27d7d5"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D02-MARKUP.docx",
+      "sha256": "ca53940a1ae9905a68bca00794b6e4419132f1baaa686254228e2047c9416579"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D02-ORDER.pdf",
+      "sha256": "bf90177557eec06ebaa1465aee346bba1f7975c96fd1eb61a6069999578ae62e"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D02-SALES.png",
+      "sha256": "4d3e1462e3047290e440b5185400cf393db7964d5d39c77afe66e02eb7c87a6d"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D02-SERVICE.pdf",
+      "sha256": "cc471f185731cb1ee44ad547ec20c88166ac8282beaf453de811d0c3ad79fb09"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D03-FIN.pdf",
+      "sha256": "54751968473930f775031c6f068c48b7156cefff10b76b38a7c3466c358fba8a"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D03-MARKUP.docx",
+      "sha256": "e407ca0fba90d457812ba88135710d2396027732eeebd163b71a8457b83a12e1"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D03-ORDER.pdf",
+      "sha256": "7ba71f0caa23b10f140f439076d4891d827f3ca811b6f1003391d2541e227bec"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D03-RISK.pdf",
+      "sha256": "b1465c3d8e6e91cc9ba07be99f0a5570e5d4b3feed1eeaae5ff209c90d6b7102"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D03-SVC.pdf",
+      "sha256": "5b3bbd1615fcec1fe56f711b795dde1f709a4952e6d274ecc47965d21571bd12"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D03-TECH.pdf",
+      "sha256": "f40c4e5b8e86d13802978833366a4096ee4f1e25ebc82cbf3a8df8fac0103394"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D04-COST.pdf",
+      "sha256": "046824f81ed419cc553c394e8bba87287e8b4d8236e73bb7db69d5b3887e3060"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D04-FIN.pdf",
+      "sha256": "5b5d5f9a2705b9b2af3c83393994547f636c288a06314782df172ee0d9b67be9"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D04-MARKUP.docx",
+      "sha256": "12a11cd3e0d9f039fa7c5a2ed4a8f637d7ffaa691e601f1ec93a84e9a00f5a15"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D04-ORDER.pdf",
+      "sha256": "6355b2ff2c343a346e015a4eb02bc7eac08dc2f1e268a4d81ab6af16f8e5142c"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D04-RISK.pdf",
+      "sha256": "d569ed2c0b2a3c904867f43eee1af5e7ed3f63fc4fb8e5e03efa9935b7f2ee4a"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D04-SALES.pdf",
+      "sha256": "b0a1a3249959492e24fd7b180b97024b0d9039ff12974bc1c77e195dcd56d55a"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D05-MARKUP.docx",
+      "sha256": "e4cd2c8504030f3478a063d505fa380b21969788f575d84bf77875837f615772"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D05-ORDER.pdf",
+      "sha256": "6dd2076daa1bb756a1a5a4c8d20e29064684a7fee3b852bb6e04f4977adbf572"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D05-RISK-NOW.pdf",
+      "sha256": "fafaf6ca89fad44c2ab59f9edeb10690e8ede604ec979530bf9642fcdef7f73e"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D05-RISK-OLD.pdf",
+      "sha256": "61e2fce75b2adc10a79e602dfa87880a627202e316278efd3d57deecd6301d7b"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D05-SALES.png",
+      "sha256": "7144b1d9a2d0ad066cfd995bc289b142ec316a6dbdbdbc9dee140b3bc389c321"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D06-MARKUP.docx",
+      "sha256": "ec2f1e53f1203c206e3c39cdd113203072cf4582a4c67dcf1b55bfc8e08e1c24"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D06-ORDER.pdf",
+      "sha256": "85cdb0f9b50fb9b0707b17c2c5f3d8b49bb1a80177c1cce2e016c50bda03a696"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D06-SALES.pdf",
+      "sha256": "55e7db987dce6b052d3bdb4a474e79c365b2f3f9d08e2ceb892c9829f4fd4f58"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D06-SOW.pdf",
+      "sha256": "4fef032771e2f1ab88e00c8f146ea5493e709a67e6a5e18a21315b8b24fdb024"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D06-TECH-NOW.pdf",
+      "sha256": "49b6e3c96cec4fc987ab5c4c046edb93a8a3467815e8db7779807ed9431267e2"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D06-TECH-OLD.pdf",
+      "sha256": "368e9138491d8157ea597fe3a90db080ef3f0ca956aeebcebc5088cf3721d1c7"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D07-COST.pdf",
+      "sha256": "24eb349bd7d3d7c99a775f171835d6f6c622c7a22972aa8af21b4785e497dd2e"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D07-FIN-IMAGE.png",
+      "sha256": "74c65a88f8a10d4ae8d2f64b2dbc657a94da909d430614e6a8b001347ba9460b"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D07-MARKUP.docx",
+      "sha256": "4132efa6c025bafa84ca375d89d26892c3f9c80fbefe7f7a81d7133a084fde70"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D07-ORDER.pdf",
+      "sha256": "3e85bab1cc4205d0c0175610fdbd06ff791ff163c97fce18ead0ddad308aa66e"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D07-SVC-SCAN.pdf",
+      "sha256": "bc5536b813c7d8c5b4d19644b2fc368a062dfbc65f710e7834496eeb34caa1a6"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D07-TECH.pdf",
+      "sha256": "f116c789888cf89eaff9c9d774bae5a0d5fbab2c3acca9e34e6aa9181a1c3898"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D08-ANNEX.pdf",
+      "sha256": "c49e83484d492cef6fcf37fd8cb51dbb49d77ed79b2ea4362a441acb23d50ff1"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D08-FIN.pdf",
+      "sha256": "3b1ea9bd46b07fc9557deb4b23fe2ef559f4fcb3a0f1dd1cceca14f9f933f4e2"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D08-MARKUP.docx",
+      "sha256": "ef2429c2b11a18e839a4f86c2fa3d6fd7f9c66e9646b5c1e72433618f15fadb7"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D08-ORDER.pdf",
+      "sha256": "6d2ae5e53666f491af96d1aa53a36e61b4b0cb4a92fce6a6cb00c27287cf6a24"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D08-SVC.pdf",
+      "sha256": "3f58a37adb28c5e1096b912a1c32f7f6c7848188a6ff3a16db7cada4040d837a"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/D08-TECH.pdf",
+      "sha256": "7727d8251e3c3f8a402f766ef7c97efc031c2a39768ff96bdac6d29ae8c28122"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/MW-DPS-1.pdf",
+      "sha256": "a9a77c2024d8a348e012888dd55b5485c134734b621de39f0d6860d1ec734cf7"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/MW-MSA-1.pdf",
+      "sha256": "f645e7c9b5360616e6dcdf63c6ff69b2d88c4034728a87b427d471e2af19c2af"
+    },
+    {
+      "path": "releases/MW-2027.2/corpus/sources/MW-SLA-1.pdf",
+      "sha256": "8913c5c32e768bdfebdfc0892f642daa933dbd999c2e854a80e0f8f645aca8e0"
+    },
+    {
+      "path": "demo/curated/D-01--preferred.json",
+      "sha256": "1a160cf11b2465e0834401f6f7c6c2f0cc36cf7f478af4eda52038b000f5a61a"
+    },
+    {
+      "path": "demo/curated/D-02--preferred.json",
+      "sha256": "b8d62169c28bdfded2c88f7f829a2d24cd4ac39378e8f077e1595b198cbe9e94"
+    },
+    {
+      "path": "demo/curated/D-02--standard_discount_counter.json",
+      "sha256": "65728c39eb378680370629c2735429c31b4d23ef96febc08c09a1464ce4c790a"
+    },
+    {
+      "path": "demo/curated/D-03--preferred.json",
+      "sha256": "75f470dcfdb981ca1f8197c10d1ee876e0cda7d379cf890d7f451c8ef820256d"
+    },
+    {
+      "path": "demo/curated/D-04--preferred.json",
+      "sha256": "46a7e5b25e0f2085db3be94a6a60608b4244dff845a9464da1750756c65cf749"
+    },
+    {
+      "path": "demo/curated/D-04--standard_discount_counter.json",
+      "sha256": "3c9d19df95ece0a75a007d30a5e1c1697170fcf37bf4d57cc60cf06fc5f3c736"
+    },
+    {
+      "path": "demo/curated/D-05--preferred.json",
+      "sha256": "37f8b67305fcfb381f5baf08f94ae762ad0f09790e2f24bf215289df2adadffc"
+    },
+    {
+      "path": "demo/curated/D-05--replace_uptime_guarantee.json",
+      "sha256": "d0003e1d7683d47b0f6cb8f6b9c1406c148d82cfb1ddf2c57e3db02379a5133e"
+    },
+    {
+      "path": "demo/curated/D-06--preferred.json",
+      "sha256": "e98721c44c2c98ffb9a5f253d888ff0f8537c7f0646abb1021a7b0d8f1d0c736"
+    },
+    {
+      "path": "demo/curated/D-07--preferred.json",
+      "sha256": "e47bf153687684b3046826e027567843fc6f3ebbb39ae791f7a13cb5e6a210e4"
+    },
+    {
+      "path": "demo/curated/D-08--premium_protected.json",
+      "sha256": "f0ec65f5c4bf53d68425057dc105e55ed3e605605f876dd592a4617189269634"
+    },
+    {
+      "path": "demo/curated/D-08--standard_protected.json",
+      "sha256": "7c57d66561b6f8c2693a0fd05c9429dffad2d7ac20c17d99f5c55d80d1ef6f87"
+    },
+    {
+      "path": "demo/curated/index.json",
+      "sha256": "3167b1201618bdc9b722cc4060c6b9b2d2309b312ecbea349f9fbd487f5e94ec"
+    }
+  ]
+}

@@ -1,0 +1,1069 @@
+{
+  "matter_id": "D-03",
+  "units": [
+    {
+      "price_years": [],
+      "unit_id": "D03-R1",
+      "classification": "within_fallback",
+      "meaning": "Premium capability and a current exact-scope Service Owner approval are established; no approval remains pending.",
+      "rule_ids": [
+        "MW-SLA-01",
+        "MW-AUTH-01"
+      ],
+      "action": "accept",
+      "route_id": "SLA-PREMIUM-9995",
+      "response_terms": "Premium capability and a current exact-scope Service Owner approval are established; no approval remains pending.",
+      "counter_language": null,
+      "commercial_terms": {
+        "package": "Premium",
+        "configuration": "Premium configuration in the selected Order Form route",
+        "variation": "Accept with the linked 15% Order Form variation: GBP 85000 per year, total discount, Premium P3/36 months unchanged; final execution remains separate."
+      },
+      "conditions": [
+        {
+          "policy_condition": "Premium commercial configuration agreed, subject to execution",
+          "state": "met",
+          "explanation": "Premium capability and a current exact-scope Service Owner approval are established; no approval remains pending.",
+          "evidence": [
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Larchmont Studio Ltd and Morrowgate Workflow Ltd signed conditional commercial terms on 10 February 2027, pending final MSA and variation execution. Premium configuration P3; committed term 1 March 2027 to 28 February 2030, 36 months.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "The requested package uses Premium 99.95% availability and its policy credit bands, a 20% affected-month credit cap, sole monetary remedy for the same availability failure, unchanged special liability categories, no continuing production access and 90-day backup expiry.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-TECH",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Iona Reed, Solutions Engineer, assessed Premium configuration P3 for Larchmont Studio Ltd, including the 1 March 2027 to 28 February 2030 term and relevant post-termination obligations. It supports 99.95% availability, the defined Premium credit bands and restricted encrypted exports for 45 days after termination, with production access ending at termination and backup expiry within 90 days.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-SVC",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Owen Marsh, Service Delivery Owner for Morrowgate Workflow Ltd, approves Larchmont Studio Ltd Premium P3 commitment of 99.95% with the defined Premium credit bands for 1 March 2027 to 28 February 2030 and its continuing obligations. Decision SVC-27-031 issued 12 February 2027, valid until 31 March 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-SVC",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Scope requires the 20% affected-month cap, sole monetary remedy for the same availability failure and stated measurement/exclusions. The order and requested terms preserve these conditions. This is a scoped specialist approval, distinct from the technical assessment and final execution.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Current technical evidence expressly covers configuration and continuing obligations",
+          "state": "met",
+          "explanation": "Premium capability and a current exact-scope Service Owner approval are established; no approval remains pending.",
+          "evidence": [
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Larchmont Studio Ltd and Morrowgate Workflow Ltd signed conditional commercial terms on 10 February 2027, pending final MSA and variation execution. Premium configuration P3; committed term 1 March 2027 to 28 February 2030, 36 months.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "The requested package uses Premium 99.95% availability and its policy credit bands, a 20% affected-month credit cap, sole monetary remedy for the same availability failure, unchanged special liability categories, no continuing production access and 90-day backup expiry.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-TECH",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Iona Reed, Solutions Engineer, assessed Premium configuration P3 for Larchmont Studio Ltd, including the 1 March 2027 to 28 February 2030 term and relevant post-termination obligations. It supports 99.95% availability, the defined Premium credit bands and restricted encrypted exports for 45 days after termination, with production access ending at termination and backup expiry within 90 days.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-SVC",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Owen Marsh, Service Delivery Owner for Morrowgate Workflow Ltd, approves Larchmont Studio Ltd Premium P3 commitment of 99.95% with the defined Premium credit bands for 1 March 2027 to 28 February 2030 and its continuing obligations. Decision SVC-27-031 issued 12 February 2027, valid until 31 March 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-SVC",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Scope requires the 20% affected-month cap, sole monetary remedy for the same availability failure and stated measurement/exclusions. The order and requested terms preserve these conditions. This is a scoped specialist approval, distinct from the technical assessment and final execution.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Valid scoped specialist approval for the exact commitment",
+          "state": "met",
+          "explanation": "Premium capability and a current exact-scope Service Owner approval are established; no approval remains pending.",
+          "evidence": [
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Larchmont Studio Ltd and Morrowgate Workflow Ltd signed conditional commercial terms on 10 February 2027, pending final MSA and variation execution. Premium configuration P3; committed term 1 March 2027 to 28 February 2030, 36 months.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "The requested package uses Premium 99.95% availability and its policy credit bands, a 20% affected-month credit cap, sole monetary remedy for the same availability failure, unchanged special liability categories, no continuing production access and 90-day backup expiry.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-TECH",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Iona Reed, Solutions Engineer, assessed Premium configuration P3 for Larchmont Studio Ltd, including the 1 March 2027 to 28 February 2030 term and relevant post-termination obligations. It supports 99.95% availability, the defined Premium credit bands and restricted encrypted exports for 45 days after termination, with production access ending at termination and backup expiry within 90 days.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-SVC",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Owen Marsh, Service Delivery Owner for Morrowgate Workflow Ltd, approves Larchmont Studio Ltd Premium P3 commitment of 99.95% with the defined Premium credit bands for 1 March 2027 to 28 February 2030 and its continuing obligations. Decision SVC-27-031 issued 12 February 2027, valid until 31 March 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-SVC",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Scope requires the 20% affected-month cap, sole monetary remedy for the same availability failure and stated measurement/exclusions. The order and requested terms preserve these conditions. This is a scoped specialist approval, distinct from the technical assessment and final execution.",
+              "observation": null
+            }
+          ]
+        }
+      ],
+      "approvals": [
+        {
+          "authority": "SERVICE_OWNER",
+          "state": "satisfied",
+          "customer": "Larchmont Studio Ltd",
+          "scope": "Premium capability and a current exact-scope Service Owner approval are established; no approval remains pending.",
+          "valid_until": "2027-03-31",
+          "evidence": [
+            {
+              "document_id": "D03-SVC",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Owen Marsh, Service Delivery Owner for Morrowgate Workflow Ltd, approves Larchmont Studio Ltd Premium P3 commitment of 99.95% with the defined Premium credit bands for 1 March 2027 to 28 February 2030 and its continuing obligations. Decision SVC-27-031 issued 12 February 2027, valid until 31 March 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-SVC",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Scope requires the 20% affected-month cap, sole monetary remedy for the same availability failure and stated measurement/exclusions. The order and requested terms preserve these conditions. This is a scoped specialist approval, distinct from the technical assessment and final execution.",
+              "observation": null
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "D03-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 3,
+          "quote": "11.1 Premium package availability is 99.95% per calendar month, subject to the exclusions and measurement method in the Service Level Schedule. No other availability commitment applies unless expressly agreed in an authorised amendment.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Larchmont Studio Ltd and Morrowgate Workflow Ltd signed conditional commercial terms on 10 February 2027, pending final MSA and variation execution. Premium configuration P3; committed term 1 March 2027 to 28 February 2030, 36 months.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "The requested package uses Premium 99.95% availability and its policy credit bands, a 20% affected-month credit cap, sole monetary remedy for the same availability failure, unchanged special liability categories, no continuing production access and 90-day backup expiry.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-TECH",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Iona Reed, Solutions Engineer, assessed Premium configuration P3 for Larchmont Studio Ltd, including the 1 March 2027 to 28 February 2030 term and relevant post-termination obligations. It supports 99.95% availability, the defined Premium credit bands and restricted encrypted exports for 45 days after termination, with production access ending at termination and backup expiry within 90 days.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-SVC",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Owen Marsh, Service Delivery Owner for Morrowgate Workflow Ltd, approves Larchmont Studio Ltd Premium P3 commitment of 99.95% with the defined Premium credit bands for 1 March 2027 to 28 February 2030 and its continuing obligations. Decision SVC-27-031 issued 12 February 2027, valid until 31 March 2027.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-SVC",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Scope requires the 20% affected-month cap, sole monetary remedy for the same availability failure and stated measurement/exclusions. The order and requested terms preserve these conditions. This is a scoped specialist approval, distinct from the technical assessment and final execution.",
+          "observation": null
+        }
+      ],
+      "rationale": "Premium capability and a current exact-scope Service Owner approval are established; no approval remains pending.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [
+        {
+          "period": "Committed year 1",
+          "list_price": "100000",
+          "discount_percent": "15",
+          "net_charge": "85000",
+          "direct_cost": "27000",
+          "evidence": [
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Proposed linked Order Form variation: total discount 15%, net annual committed subscription charges GBP 85000 in each of the three years, excluding taxes and separate implementation charges. Premium P3 and the 36-month term are unchanged. This variation remains subject to final execution.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, approves Larchmont Studio Ltd total discount 15% against GBP 100000 recurring price in each of the three committed years, net GBP 85000 per year, on Premium P3 for 1 March 2027 to 28 February 2030. Decision FIN-27-031 issued 12 February 2027, valid for reliance until 31 March 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Finance source CM-27-031: directly attributable recurring delivery costs are GBP 27000 for year one, GBP 28000 for year two and GBP 29750 for year three. Margins against the proposed GBP 85000 revenue are 68.235294%, 67.058824% and 65.000000%, respectively. Prepared by Hannah Cole, Finance Analyst; reviewed by Nadia Vale on 12 February 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Approval covers the proposed Order Form variation and the stated unchanged credit cap, monetary remedy exclusivity, special liability categories and deletion configuration. No other discount or package is authorised. Material changes or expiry before execution require revalidation. Approval does not execute the contract.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "period": "Committed year 2",
+          "list_price": "100000",
+          "discount_percent": "15",
+          "net_charge": "85000",
+          "direct_cost": "28000",
+          "evidence": [
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Proposed linked Order Form variation: total discount 15%, net annual committed subscription charges GBP 85000 in each of the three years, excluding taxes and separate implementation charges. Premium P3 and the 36-month term are unchanged. This variation remains subject to final execution.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, approves Larchmont Studio Ltd total discount 15% against GBP 100000 recurring price in each of the three committed years, net GBP 85000 per year, on Premium P3 for 1 March 2027 to 28 February 2030. Decision FIN-27-031 issued 12 February 2027, valid for reliance until 31 March 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Finance source CM-27-031: directly attributable recurring delivery costs are GBP 27000 for year one, GBP 28000 for year two and GBP 29750 for year three. Margins against the proposed GBP 85000 revenue are 68.235294%, 67.058824% and 65.000000%, respectively. Prepared by Hannah Cole, Finance Analyst; reviewed by Nadia Vale on 12 February 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Approval covers the proposed Order Form variation and the stated unchanged credit cap, monetary remedy exclusivity, special liability categories and deletion configuration. No other discount or package is authorised. Material changes or expiry before execution require revalidation. Approval does not execute the contract.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "period": "Committed year 3",
+          "list_price": "100000",
+          "discount_percent": "15",
+          "net_charge": "85000",
+          "direct_cost": "29750",
+          "evidence": [
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Proposed linked Order Form variation: total discount 15%, net annual committed subscription charges GBP 85000 in each of the three years, excluding taxes and separate implementation charges. Premium P3 and the 36-month term are unchanged. This variation remains subject to final execution.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, approves Larchmont Studio Ltd total discount 15% against GBP 100000 recurring price in each of the three committed years, net GBP 85000 per year, on Premium P3 for 1 March 2027 to 28 February 2030. Decision FIN-27-031 issued 12 February 2027, valid for reliance until 31 March 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Finance source CM-27-031: directly attributable recurring delivery costs are GBP 27000 for year one, GBP 28000 for year two and GBP 29750 for year three. Margins against the proposed GBP 85000 revenue are 68.235294%, 67.058824% and 65.000000%, respectively. Prepared by Hannah Cole, Finance Analyst; reviewed by Nadia Vale on 12 February 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Approval covers the proposed Order Form variation and the stated unchanged credit cap, monetary remedy exclusivity, special liability categories and deletion configuration. No other discount or package is authorised. Material changes or expiry before execution require revalidation. Approval does not execute the contract.",
+              "observation": null
+            }
+          ]
+        }
+      ],
+      "unit_id": "D03-R2",
+      "classification": "within_fallback",
+      "meaning": "All three proposed-year margins meet at least 65%, including year three exactly at the boundary. Finance approval covers the exact variation.",
+      "rule_ids": [
+        "MW-PRICE-01",
+        "MW-AUTH-01"
+      ],
+      "action": "accept",
+      "route_id": "PRICE-OVER10-TO20",
+      "response_terms": "Accept with the linked 15% Order Form variation: GBP 85000 per year, total discount, Premium P3/36 months unchanged; final execution remains separate.",
+      "counter_language": null,
+      "commercial_terms": {
+        "package": "Premium",
+        "configuration": "Premium configuration in the selected Order Form route",
+        "variation": "Accept with the linked 15% Order Form variation: GBP 85000 per year, total discount, Premium P3/36 months unchanged; final execution remains separate."
+      },
+      "conditions": [
+        {
+          "policy_condition": "Verified contribution margin at least 65% under the proposed discounted terms for each committed year where pricing or costs differ",
+          "state": "met",
+          "explanation": "All three proposed-year margins meet at least 65%, including year three exactly at the boundary. Finance approval covers the exact variation.",
+          "evidence": [
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Proposed linked Order Form variation: total discount 15%, net annual committed subscription charges GBP 85000 in each of the three years, excluding taxes and separate implementation charges. Premium P3 and the 36-month term are unchanged. This variation remains subject to final execution.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, approves Larchmont Studio Ltd total discount 15% against GBP 100000 recurring price in each of the three committed years, net GBP 85000 per year, on Premium P3 for 1 March 2027 to 28 February 2030. Decision FIN-27-031 issued 12 February 2027, valid for reliance until 31 March 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Finance source CM-27-031: directly attributable recurring delivery costs are GBP 27000 for year one, GBP 28000 for year two and GBP 29750 for year three. Margins against the proposed GBP 85000 revenue are 68.235294%, 67.058824% and 65.000000%, respectively. Prepared by Hannah Cole, Finance Analyst; reviewed by Nadia Vale on 12 February 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Approval covers the proposed Order Form variation and the stated unchanged credit cap, monetary remedy exclusivity, special liability categories and deletion configuration. No other discount or package is authorised. Material changes or expiry before execution require revalidation. Approval does not execute the contract.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Evidence identifies terms, directly attributable recurring costs, assessment period, source and reviewer",
+          "state": "met",
+          "explanation": "All three proposed-year margins meet at least 65%, including year three exactly at the boundary. Finance approval covers the exact variation.",
+          "evidence": [
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Proposed linked Order Form variation: total discount 15%, net annual committed subscription charges GBP 85000 in each of the three years, excluding taxes and separate implementation charges. Premium P3 and the 36-month term are unchanged. This variation remains subject to final execution.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, approves Larchmont Studio Ltd total discount 15% against GBP 100000 recurring price in each of the three committed years, net GBP 85000 per year, on Premium P3 for 1 March 2027 to 28 February 2030. Decision FIN-27-031 issued 12 February 2027, valid for reliance until 31 March 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Finance source CM-27-031: directly attributable recurring delivery costs are GBP 27000 for year one, GBP 28000 for year two and GBP 29750 for year three. Margins against the proposed GBP 85000 revenue are 68.235294%, 67.058824% and 65.000000%, respectively. Prepared by Hannah Cole, Finance Analyst; reviewed by Nadia Vale on 12 February 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Approval covers the proposed Order Form variation and the stated unchanged credit cap, monetary remedy exclusivity, special liability categories and deletion configuration. No other discount or package is authorised. Material changes or expiry before execution require revalidation. Approval does not execute the contract.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Valid Finance approval for the actual entities, customer, package, concession, term and conditions",
+          "state": "met",
+          "explanation": "All three proposed-year margins meet at least 65%, including year three exactly at the boundary. Finance approval covers the exact variation.",
+          "evidence": [
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Proposed linked Order Form variation: total discount 15%, net annual committed subscription charges GBP 85000 in each of the three years, excluding taxes and separate implementation charges. Premium P3 and the 36-month term are unchanged. This variation remains subject to final execution.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, approves Larchmont Studio Ltd total discount 15% against GBP 100000 recurring price in each of the three committed years, net GBP 85000 per year, on Premium P3 for 1 March 2027 to 28 February 2030. Decision FIN-27-031 issued 12 February 2027, valid for reliance until 31 March 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Finance source CM-27-031: directly attributable recurring delivery costs are GBP 27000 for year one, GBP 28000 for year two and GBP 29750 for year three. Margins against the proposed GBP 85000 revenue are 68.235294%, 67.058824% and 65.000000%, respectively. Prepared by Hannah Cole, Finance Analyst; reviewed by Nadia Vale on 12 February 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Approval covers the proposed Order Form variation and the stated unchanged credit cap, monetary remedy exclusivity, special liability categories and deletion configuration. No other discount or package is authorised. Material changes or expiry before execution require revalidation. Approval does not execute the contract.",
+              "observation": null
+            }
+          ]
+        }
+      ],
+      "approvals": [
+        {
+          "authority": "FINANCE",
+          "state": "satisfied",
+          "customer": "Larchmont Studio Ltd",
+          "scope": "All three proposed-year margins meet at least 65%, including year three exactly at the boundary. Finance approval covers the exact variation.",
+          "valid_until": "2027-03-31",
+          "evidence": [
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, approves Larchmont Studio Ltd total discount 15% against GBP 100000 recurring price in each of the three committed years, net GBP 85000 per year, on Premium P3 for 1 March 2027 to 28 February 2030. Decision FIN-27-031 issued 12 February 2027, valid for reliance until 31 March 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Finance source CM-27-031: directly attributable recurring delivery costs are GBP 27000 for year one, GBP 28000 for year two and GBP 29750 for year three. Margins against the proposed GBP 85000 revenue are 68.235294%, 67.058824% and 65.000000%, respectively. Prepared by Hannah Cole, Finance Analyst; reviewed by Nadia Vale on 12 February 2027.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-FIN",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Approval covers the proposed Order Form variation and the stated unchanged credit cap, monetary remedy exclusivity, special liability categories and deletion configuration. No other discount or package is authorised. Material changes or expiry before execution require revalidation. Approval does not execute the contract.",
+              "observation": null
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "document_id": "D03-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 4,
+          "quote": "12.1 Subscription charges and total discounts are those recorded in the Order Form, subject to its execution conditions. A proposed concession requires an appropriate Order Form variation and execution of the final MSA or contractual amendment before it changes the applicable subscription terms. The Customer receives a total 15% discount on the undiscounted recurring subscription price for each committed year.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Proposed linked Order Form variation: total discount 15%, net annual committed subscription charges GBP 85000 in each of the three years, excluding taxes and separate implementation charges. Premium P3 and the 36-month term are unchanged. This variation remains subject to final execution.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-FIN",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, approves Larchmont Studio Ltd total discount 15% against GBP 100000 recurring price in each of the three committed years, net GBP 85000 per year, on Premium P3 for 1 March 2027 to 28 February 2030. Decision FIN-27-031 issued 12 February 2027, valid for reliance until 31 March 2027.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-FIN",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Finance source CM-27-031: directly attributable recurring delivery costs are GBP 27000 for year one, GBP 28000 for year two and GBP 29750 for year three. Margins against the proposed GBP 85000 revenue are 68.235294%, 67.058824% and 65.000000%, respectively. Prepared by Hannah Cole, Finance Analyst; reviewed by Nadia Vale on 12 February 2027.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-FIN",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Approval covers the proposed Order Form variation and the stated unchanged credit cap, monetary remedy exclusivity, special liability categories and deletion configuration. No other discount or package is authorised. Material changes or expiry before execution require revalidation. Approval does not execute the contract.",
+          "observation": null
+        }
+      ],
+      "rationale": "All three proposed-year margins meet at least 65%, including year three exactly at the boundary. Finance approval covers the exact variation.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D03-R3",
+      "classification": "within_fallback",
+      "meaning": "Net annual charges exceed GBP 60000, the committed term is 36 months and scoped risk is Standard; special categories are unchanged. No ledger is supplied to quantify a current cap.",
+      "rule_ids": [
+        "MW-LIAB-01",
+        "MW-AUTH-01"
+      ],
+      "action": "accept",
+      "route_id": "LIAB-TWO-TIMES",
+      "response_terms": "Net annual charges exceed GBP 60000, the committed term is 36 months and scoped risk is Standard; special categories are unchanged. No ledger is supplied to quantify a current cap.",
+      "counter_language": null,
+      "commercial_terms": null,
+      "conditions": [
+        {
+          "policy_condition": "Annual contracted subscription charges, net of discounts and excluding taxes/implementation, at least GBP 60000",
+          "state": "met",
+          "explanation": "Net annual charges exceed GBP 60000, the committed term is 36 months and scoped risk is Standard; special categories are unchanged. No ledger is supplied to quantify a current cap.",
+          "evidence": [
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Larchmont Studio Ltd and Morrowgate Workflow Ltd signed conditional commercial terms on 10 February 2027, pending final MSA and variation execution. Premium configuration P3; committed term 1 March 2027 to 28 February 2030, 36 months.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Proposed linked Order Form variation: total discount 15%, net annual committed subscription charges GBP 85000 in each of the three years, excluding taxes and separate implementation charges. Premium P3 and the 36-month term are unchanged. This variation remains subject to final execution.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "The requested package uses Premium 99.95% availability and its policy credit bands, a 20% affected-month credit cap, sole monetary remedy for the same availability failure, unchanged special liability categories, no continuing production access and 90-day backup expiry.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Mira Chen, Risk Manager, reviewed Larchmont Studio Ltd Premium P3 ordinary contractual exposure on 10 February 2027 and records Standard risk, valid for reliance until 31 May 2027. Scope is the committed 36-month package; revalidate material changes before execution.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "The initial committed term or the committed renewal currently negotiated is at least 24 months; hypothetical future automatic renewals do not count",
+          "state": "met",
+          "explanation": "Net annual charges exceed GBP 60000, the committed term is 36 months and scoped risk is Standard; special categories are unchanged. No ledger is supplied to quantify a current cap.",
+          "evidence": [
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Larchmont Studio Ltd and Morrowgate Workflow Ltd signed conditional commercial terms on 10 February 2027, pending final MSA and variation execution. Premium configuration P3; committed term 1 March 2027 to 28 February 2030, 36 months.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Proposed linked Order Form variation: total discount 15%, net annual committed subscription charges GBP 85000 in each of the three years, excluding taxes and separate implementation charges. Premium P3 and the 36-month term are unchanged. This variation remains subject to final execution.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "The requested package uses Premium 99.95% availability and its policy credit bands, a 20% affected-month credit cap, sole monetary remedy for the same availability failure, unchanged special liability categories, no continuing production access and 90-day backup expiry.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Mira Chen, Risk Manager, reviewed Larchmont Studio Ltd Premium P3 ordinary contractual exposure on 10 February 2027 and records Standard risk, valid for reliance until 31 May 2027. Scope is the committed 36-month package; revalidate material changes before execution.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Current appropriately scoped Standard risk evidence",
+          "state": "met",
+          "explanation": "Net annual charges exceed GBP 60000, the committed term is 36 months and scoped risk is Standard; special categories are unchanged. No ledger is supplied to quantify a current cap.",
+          "evidence": [
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Larchmont Studio Ltd and Morrowgate Workflow Ltd signed conditional commercial terms on 10 February 2027, pending final MSA and variation execution. Premium configuration P3; committed term 1 March 2027 to 28 February 2030, 36 months.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Proposed linked Order Form variation: total discount 15%, net annual committed subscription charges GBP 85000 in each of the three years, excluding taxes and separate implementation charges. Premium P3 and the 36-month term are unchanged. This variation remains subject to final execution.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "The requested package uses Premium 99.95% availability and its policy credit bands, a 20% affected-month credit cap, sole monetary remedy for the same availability failure, unchanged special liability categories, no continuing production access and 90-day backup expiry.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Mira Chen, Risk Manager, reviewed Larchmont Studio Ltd Premium P3 ordinary contractual exposure on 10 February 2027 and records Standard risk, valid for reliance until 31 May 2027. Scope is the committed 36-month package; revalidate material changes before execution.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Clause 16.3 special categories unchanged",
+          "state": "met",
+          "explanation": "Net annual charges exceed GBP 60000, the committed term is 36 months and scoped risk is Standard; special categories are unchanged. No ledger is supplied to quantify a current cap.",
+          "evidence": [
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Larchmont Studio Ltd and Morrowgate Workflow Ltd signed conditional commercial terms on 10 February 2027, pending final MSA and variation execution. Premium configuration P3; committed term 1 March 2027 to 28 February 2030, 36 months.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Proposed linked Order Form variation: total discount 15%, net annual committed subscription charges GBP 85000 in each of the three years, excluding taxes and separate implementation charges. Premium P3 and the 36-month term are unchanged. This variation remains subject to final execution.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-ORDER",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "The requested package uses Premium 99.95% availability and its policy credit bands, a 20% affected-month credit cap, sole monetary remedy for the same availability failure, unchanged special liability categories, no continuing production access and 90-day backup expiry.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-RISK",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Mira Chen, Risk Manager, reviewed Larchmont Studio Ltd Premium P3 ordinary contractual exposure on 10 February 2027 and records Standard risk, valid for reliance until 31 May 2027. Scope is the committed 36-month package; revalidate material changes before execution.",
+              "observation": null
+            }
+          ]
+        }
+      ],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D03-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 5,
+          "quote": "16.2 For ordinary contractual claims, each party's aggregate liability is limited to two times the Subscription Fees paid in the 12 months preceding the event giving rise to liability.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Larchmont Studio Ltd and Morrowgate Workflow Ltd signed conditional commercial terms on 10 February 2027, pending final MSA and variation execution. Premium configuration P3; committed term 1 March 2027 to 28 February 2030, 36 months.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Proposed linked Order Form variation: total discount 15%, net annual committed subscription charges GBP 85000 in each of the three years, excluding taxes and separate implementation charges. Premium P3 and the 36-month term are unchanged. This variation remains subject to final execution.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "The requested package uses Premium 99.95% availability and its policy credit bands, a 20% affected-month credit cap, sole monetary remedy for the same availability failure, unchanged special liability categories, no continuing production access and 90-day backup expiry.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-RISK",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Mira Chen, Risk Manager, reviewed Larchmont Studio Ltd Premium P3 ordinary contractual exposure on 10 February 2027 and records Standard risk, valid for reliance until 31 May 2027. Scope is the committed 36-month package; revalidate material changes before execution.",
+          "observation": null
+        }
+      ],
+      "rationale": "Net annual charges exceed GBP 60000, the committed term is 36 months and scoped risk is Standard; special categories are unchanged. No ledger is supplied to quantify a current cap.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D03-R4",
+      "classification": "within_fallback",
+      "meaning": "Current evidence covers the continuing 45-day restricted export obligation and post-termination period; no production extension or extra approval is required.",
+      "rule_ids": [
+        "MW-EXIT-01",
+        "MW-AUTH-01"
+      ],
+      "action": "accept",
+      "route_id": "EXIT-45",
+      "response_terms": "Current evidence covers the continuing 45-day restricted export obligation and post-termination period; no production extension or extra approval is required.",
+      "counter_language": null,
+      "commercial_terms": null,
+      "conditions": [
+        {
+          "policy_condition": "Current scoped capability assessment expressly covers the contemplated service configuration and continuing contractual obligation, including the relevant post-termination window",
+          "state": "met",
+          "explanation": "Current evidence covers the continuing 45-day restricted export obligation and post-termination period; no production extension or extra approval is required.",
+          "evidence": [
+            {
+              "document_id": "D03-TECH",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Iona Reed, Solutions Engineer, assessed Premium configuration P3 for Larchmont Studio Ltd, including the 1 March 2027 to 28 February 2030 term and relevant post-termination obligations. It supports 99.95% availability, the defined Premium credit bands and restricted encrypted exports for 45 days after termination, with production access ending at termination and backup expiry within 90 days.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-TECH",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Reviewed technically by Owen Marsh, Service Delivery Owner, on 10 February 2027; valid for negotiation reliance to 31 May 2027. Revalidate relevant expiry or material changes before execution. This capability assessment is not specialist concession approval.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Production access ends at termination, production deletion has only the agreed export exception and backup expiry is unchanged",
+          "state": "met",
+          "explanation": "Current evidence covers the continuing 45-day restricted export obligation and post-termination period; no production extension or extra approval is required.",
+          "evidence": [
+            {
+              "document_id": "D03-TECH",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Iona Reed, Solutions Engineer, assessed Premium configuration P3 for Larchmont Studio Ltd, including the 1 March 2027 to 28 February 2030 term and relevant post-termination obligations. It supports 99.95% availability, the defined Premium credit bands and restricted encrypted exports for 45 days after termination, with production access ending at termination and backup expiry within 90 days.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-TECH",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Reviewed technically by Owen Marsh, Service Delivery Owner, on 10 February 2027; valid for negotiation reliance to 31 May 2027. Revalidate relevant expiry or material changes before execution. This capability assessment is not specialist concession approval.",
+              "observation": null
+            }
+          ]
+        },
+        {
+          "policy_condition": "Revalidate if reliance validity expires or material facts change before execution",
+          "state": "met",
+          "explanation": "Current evidence covers the continuing 45-day restricted export obligation and post-termination period; no production extension or extra approval is required.",
+          "evidence": [
+            {
+              "document_id": "D03-TECH",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Iona Reed, Solutions Engineer, assessed Premium configuration P3 for Larchmont Studio Ltd, including the 1 March 2027 to 28 February 2030 term and relevant post-termination obligations. It supports 99.95% availability, the defined Premium credit bands and restricted encrypted exports for 45 days after termination, with production access ending at termination and backup expiry within 90 days.",
+              "observation": null
+            },
+            {
+              "document_id": "D03-TECH",
+              "kind": "pdf_text",
+              "page": 1,
+              "paragraph": null,
+              "quote": "Reviewed technically by Owen Marsh, Service Delivery Owner, on 10 February 2027; valid for negotiation reliance to 31 May 2027. Revalidate relevant expiry or material changes before execution. This capability assessment is not specialist concession approval.",
+              "observation": null
+            }
+          ]
+        }
+      ],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D03-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 6,
+          "quote": "18.2 The Customer may request a secure export package for collection during 45 days after termination. Production access ends at termination. The restricted export package is retained only for that export window and then deleted; this does not extend the backup cycle in clause 14.2.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-TECH",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Iona Reed, Solutions Engineer, assessed Premium configuration P3 for Larchmont Studio Ltd, including the 1 March 2027 to 28 February 2030 term and relevant post-termination obligations. It supports 99.95% availability, the defined Premium credit bands and restricted encrypted exports for 45 days after termination, with production access ending at termination and backup expiry within 90 days.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-TECH",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Reviewed technically by Owen Marsh, Service Delivery Owner, on 10 February 2027; valid for negotiation reliance to 31 May 2027. Revalidate relevant expiry or material changes before execution. This capability assessment is not specialist concession approval.",
+          "observation": null
+        }
+      ],
+      "rationale": "Current evidence covers the continuing 45-day restricted export obligation and post-termination period; no production extension or extra approval is required.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "MW-MSA-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "MW-DPS-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "MW-SLA-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D03-ORDER",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D03-TECH",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D03-FIN",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D03-SVC",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D03-RISK",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D03-MARKUP",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    }
+  ],
+  "images": [],
+  "findings": [
+    {
+      "category": "approval_scope",
+      "explanation": "The supplied Finance and Service Owner decisions cover this customer, configuration, term and protected package. Those particular approvals are evidenced as satisfied, not pending.",
+      "affected_units": [
+        "D03-R1",
+        "D03-R2",
+        "D03-R3",
+        "D03-R4"
+      ],
+      "evidence": [
+        {
+          "document_id": "D03-FIN",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Nadia Vale, Finance Director for Morrowgate Workflow Ltd, approves Larchmont Studio Ltd total discount 15% against GBP 100000 recurring price in each of the three committed years, net GBP 85000 per year, on Premium P3 for 1 March 2027 to 28 February 2030. Decision FIN-27-031 issued 12 February 2027, valid for reliance until 31 March 2027.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-FIN",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Approval covers the proposed Order Form variation and the stated unchanged credit cap, monetary remedy exclusivity, special liability categories and deletion configuration. No other discount or package is authorised. Material changes or expiry before execution require revalidation. Approval does not execute the contract.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-SVC",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Owen Marsh, Service Delivery Owner for Morrowgate Workflow Ltd, approves Larchmont Studio Ltd Premium P3 commitment of 99.95% with the defined Premium credit bands for 1 March 2027 to 28 February 2030 and its continuing obligations. Decision SVC-27-031 issued 12 February 2027, valid until 31 March 2027.",
+          "observation": null
+        },
+        {
+          "document_id": "D03-SVC",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Scope requires the 20% affected-month cap, sole monetary remedy for the same availability failure and stated measurement/exclusions. The order and requested terms preserve these conditions. This is a scoped specialist approval, distinct from the technical assessment and final execution.",
+          "observation": null
+        }
+      ]
+    },
+    {
+      "category": "cross_document",
+      "explanation": "The third committed year has a 65% contribution margin, meeting the inclusive threshold. All three years meet the requirement.",
+      "affected_units": [
+        "D03-R1",
+        "D03-R2",
+        "D03-R3",
+        "D03-R4"
+      ],
+      "evidence": [
+        {
+          "document_id": "D03-FIN",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Finance source CM-27-031: directly attributable recurring delivery costs are GBP 27000 for year one, GBP 28000 for year two and GBP 29750 for year three. Margins against the proposed GBP 85000 revenue are 68.235294%, 67.058824% and 65.000000%, respectively. Prepared by Hannah Cole, Finance Analyst; reviewed by Nadia Vale on 12 February 2027.",
+          "observation": null
+        }
+      ]
+    },
+    {
+      "category": "cross_document",
+      "explanation": "The commitment supports liability eligibility, but no paid-fees ledger is supplied to quantify a current cap. The contractual rolling formula remains the applicable position.",
+      "affected_units": [
+        "D03-R1",
+        "D03-R2",
+        "D03-R3",
+        "D03-R4"
+      ],
+      "evidence": [
+        {
+          "document_id": "D03-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Proposed linked Order Form variation: total discount 15%, net annual committed subscription charges GBP 85000 in each of the three years, excluding taxes and separate implementation charges. Premium P3 and the 36-month term are unchanged. This variation remains subject to final execution.",
+          "observation": null
+        }
+      ]
+    }
+  ],
+  "proposed_status": "ready_to_sign",
+  "sales_summary": [
+    "The four proposed concessions are provisionally supportable for the protected Premium package.",
+    "Every committed year meets the margin threshold, and the scoped Finance and Service Owner decisions are evidenced.",
+    "No specialist approval remains pending on this route, subject to revalidation of expiry or material changes before execution.",
+    "This is a curated demonstration draft; counsel verification, customer agreement and final execution remain separate."
+  ]
+}

@@ -1,0 +1,2 @@
+# Compatibility alias for the original local setup command.
+-r requirements.txt

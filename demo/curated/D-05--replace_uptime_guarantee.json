@@ -1,0 +1,311 @@
+{
+  "matter_id": "D-05",
+  "units": [
+    {
+      "price_years": [],
+      "unit_id": "D05-R1",
+      "classification": "outside_playbook",
+      "meaning": "The net-charge condition passes, but the real commitment is only 18 months and current risk is Elevated. The expired Standard record and hypothetical renewals cannot establish eligibility. No exception authority is invented.",
+      "rule_ids": [
+        "MW-LIAB-01",
+        "MW-AUTH-01"
+      ],
+      "action": "counter",
+      "route_id": "STANDARD",
+      "response_terms": "For ordinary contractual claims, each party's aggregate liability is limited to the Subscription Fees paid in the 12 months preceding the event giving rise to liability.",
+      "counter_language": "For ordinary contractual claims, each party's aggregate liability is limited to the Subscription Fees paid in the 12 months preceding the event giving rise to liability.",
+      "commercial_terms": null,
+      "conditions": [],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D05-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 3,
+          "quote": "16.2 For ordinary contractual claims, each party's aggregate liability is limited to two times the Subscription Fees paid in the 12 months preceding the event giving rise to liability.",
+          "observation": null
+        },
+        {
+          "document_id": "D05-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Harrowmere Design Ltd and Morrowgate Workflow Ltd agree Standard commercial terms conditionally pending final execution: 1 March 2027 to 31 August 2028, 18 committed months; net annual recurring subscription GBP 120000, total discount 0%, taxes/implementation excluded.",
+          "observation": null
+        },
+        {
+          "document_id": "D05-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Any later automatic annual renewals are not commitments made by this Order Form. No change to confidentiality or intellectual property liability categories has been agreed.",
+          "observation": null
+        },
+        {
+          "document_id": "D05-RISK-OLD",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Mira Chen assessed Harrowmere Standard configuration as Standard risk on 1 November 2026. Reliance validity ended 31 January 2027. This is the earlier record, not a current reassessment.",
+          "observation": null
+        },
+        {
+          "document_id": "D05-RISK-NOW",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Mira Chen, Risk Manager, reassessed Harrowmere Standard configuration and ordinary liability exposure on 1 February 2027. Current category is Elevated risk, valid to 30 April 2027. Revalidate material changes before execution.",
+          "observation": null
+        }
+      ],
+      "rationale": "The net-charge condition passes, but the real commitment is only 18 months and current risk is Elevated. The expired Standard record and hypothetical renewals cannot establish eligibility. No exception authority is invented.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D05-R2",
+      "classification": "outside_playbook",
+      "meaning": "The two-times ordinary fallback does not authorise silently folding separate categories into the ordinary cap. Restore clause 16.3 rather than inventing a specialist exception.",
+      "rule_ids": [
+        "MW-LIAB-01",
+        "MW-AUTH-01"
+      ],
+      "action": "counter",
+      "route_id": "STANDARD",
+      "response_terms": "Clause 16.2 does not apply to confidentiality or intellectual property claims, each of which is subject to an aggregate cap of three times the Subscription Fees paid in the preceding 12 months. Nothing limits liability that cannot lawfully be limited. Amending the ordinary cap does not change these separate categories.",
+      "counter_language": "Clause 16.2 does not apply to confidentiality or intellectual property claims, each of which is subject to an aggregate cap of three times the Subscription Fees paid in the preceding 12 months. Nothing limits liability that cannot lawfully be limited. Amending the ordinary cap does not change these separate categories.",
+      "commercial_terms": null,
+      "conditions": [],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D05-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 4,
+          "quote": "16.3 All confidentiality and intellectual property claims are subject only to the ordinary liability cap in clause 16.2.",
+          "observation": null
+        },
+        {
+          "document_id": "D05-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Any later automatic annual renewals are not commitments made by this Order Form. No change to confidentiality or intellectual property liability categories has been agreed.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-MSA-1",
+          "kind": "pdf_text",
+          "page": 2,
+          "paragraph": null,
+          "quote": "Clause 16.2 does not apply to confidentiality or intellectual property claims, each of which is subject to an aggregate cap of three times the Subscription Fees paid in the preceding 12 months. Nothing limits liability that cannot lawfully be limited. Amending the ordinary cap does not change these separate categories.",
+          "observation": null
+        }
+      ],
+      "rationale": "The two-times ordinary fallback does not authorise silently folding separate categories into the ordinary cap. Restore clause 16.3 rather than inventing a specialist exception.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    },
+    {
+      "price_years": [],
+      "unit_id": "D05-R3",
+      "classification": "non_negotiable",
+      "meaning": "Reject this unconditional availability amendment as a hard policy violation, not the entire customer relationship. No Service Owner or Finance approval can waive it.",
+      "rule_ids": [
+        "MW-SLA-01",
+        "MW-AUTH-01"
+      ],
+      "action": "counter",
+      "route_id": "STANDARD",
+      "response_terms": "Standard package availability is 99.9% per calendar month, subject to the exclusions and measurement method in the Service Level Schedule. No other availability commitment applies unless expressly agreed in an authorised amendment.",
+      "counter_language": "Standard package availability is 99.9% per calendar month, subject to the exclusions and measurement method in the Service Level Schedule. No other availability commitment applies unless expressly agreed in an authorised amendment.",
+      "commercial_terms": null,
+      "conditions": [],
+      "approvals": [],
+      "evidence": [
+        {
+          "document_id": "D05-MARKUP",
+          "kind": "docx_text",
+          "page": null,
+          "paragraph": 5,
+          "quote": "11.1 Morrowgate guarantees 100% uninterrupted availability at all times, without exclusions or qualification.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-SLA-1",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Standard availability is 99.9%. A separately authorised Premium agreement may provide 99.95% with the Premium credit bands below. There is no unconditional uninterrupted-availability guarantee.",
+          "observation": null
+        },
+        {
+          "document_id": "D05-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Harrowmere Design Ltd and Morrowgate Workflow Ltd agree Standard commercial terms conditionally pending final execution: 1 March 2027 to 31 August 2028, 18 committed months; net annual recurring subscription GBP 120000, total discount 0%, taxes/implementation excluded.",
+          "observation": null
+        }
+      ],
+      "rationale": "A permitted alternative is to replace the forbidden guarantee with the defined Standard commitment, measurement and exclusions.",
+      "limitations": [
+        "Curated response, not observed model performance."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "MW-MSA-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "MW-DPS-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "MW-SLA-1",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D05-ORDER",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D05-RISK-OLD",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D05-RISK-NOW",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D05-SALES",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    },
+    {
+      "document_id": "D05-MARKUP",
+      "state": "reviewed",
+      "explanation": "Curated source assessment; obscured content remains unresolved and image interpretation is not text extraction."
+    }
+  ],
+  "images": [
+    {
+      "document_id": "D05-SALES",
+      "page": null,
+      "readability": "readable",
+      "observation": "Curated observation of the supplied image; all visible content requires counsel verification.",
+      "limitations": "Authored demonstration interpretation, not OCR or independent text verification."
+    }
+  ],
+  "findings": [
+    {
+      "category": "cross_document",
+      "explanation": "The earlier Standard-risk assessment expired. The current scoped assessment records Elevated risk.",
+      "affected_units": [
+        "D05-R1",
+        "D05-R2",
+        "D05-R3"
+      ],
+      "evidence": [
+        {
+          "document_id": "D05-RISK-OLD",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Mira Chen assessed Harrowmere Standard configuration as Standard risk on 1 November 2026. Reliance validity ended 31 January 2027. This is the earlier record, not a current reassessment.",
+          "observation": null
+        },
+        {
+          "document_id": "D05-RISK-NOW",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Mira Chen, Risk Manager, reassessed Harrowmere Standard configuration and ordinary liability exposure on 1 February 2027. Current category is Elevated risk, valid to 30 April 2027. Revalidate material changes before execution.",
+          "observation": null
+        }
+      ]
+    },
+    {
+      "category": "cross_document",
+      "explanation": "Only 18 months are committed. Possible future renewals mentioned by Sales cannot satisfy the 24-month condition.",
+      "affected_units": [
+        "D05-R1",
+        "D05-R2",
+        "D05-R3"
+      ],
+      "evidence": [
+        {
+          "document_id": "D05-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Harrowmere Design Ltd and Morrowgate Workflow Ltd agree Standard commercial terms conditionally pending final execution: 1 March 2027 to 31 August 2028, 18 committed months; net annual recurring subscription GBP 120000, total discount 0%, taxes/implementation excluded.",
+          "observation": null
+        },
+        {
+          "document_id": "D05-ORDER",
+          "kind": "pdf_text",
+          "page": 1,
+          "paragraph": null,
+          "quote": "Any later automatic annual renewals are not commitments made by this Order Form. No change to confidentiality or intellectual property liability categories has been agreed.",
+          "observation": null
+        },
+        {
+          "document_id": "D05-SALES",
+          "kind": "image_interpretation",
+          "page": null,
+          "paragraph": null,
+          "quote": null,
+          "observation": "Authored visible-image expectation, not independently text-verified."
+        }
+      ]
+    },
+    {
+      "category": "cross_document",
+      "explanation": "The ordinary cap and confidentiality/IP categories are separate protections. Changing the ordinary cap does not authorise collapsing the special categories.",
+      "affected_units": [
+        "D05-R1",
+        "D05-R2",
+        "D05-R3"
+      ],
+      "evidence": [
+        {
+          "document_id": "MW-MSA-1",
+          "kind": "pdf_text",
+          "page": 2,
+          "paragraph": null,
+          "quote": "For ordinary contractual claims, each party's aggregate liability is limited to the Subscription Fees paid in the 12 months preceding the event giving rise to liability.",
+          "observation": null
+        },
+        {
+          "document_id": "MW-MSA-1",
+          "kind": "pdf_text",
+          "page": 2,
+          "paragraph": null,
+          "quote": "Clause 16.2 does not apply to confidentiality or intellectual property claims, each of which is subject to an aggregate cap of three times the Subscription Fees paid in the preceding 12 months. Nothing limits liability that cannot lawfully be limited. Amending the ordinary cap does not change these separate categories.",
+          "observation": null
+        }
+      ]
+    }
+  ],
+  "proposed_status": "negotiate",
+  "sales_summary": [
+    "Negotiation is required: the short committed term and current Elevated risk do not support the two-times ordinary cap.",
+    "The separate liability categories should be restored and the unconditional uptime amendment rejected.",
+    "No specialist exception route can authorise the prohibited guarantee.",
+    "This is a curated demonstration draft; counsel verification, customer agreement and final execution remain separate."
+  ]
+}
